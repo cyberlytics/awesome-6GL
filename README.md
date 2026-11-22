@@ -399,7 +399,22 @@ agy models |
 		- [The End of Software Engineering (as we know it)](https://www.youtube.com/watch?v=j0XukGlEUTc) von Jan Bosch (2025)
 	- State-of-the-Art: [AI Unified Process](https://unifiedprocess.ai/) (Einstieg: [software-architektur.tv](https://software-architektur.tv/2026/01/16/folge298.html), [Video](https://tube.tchncs.de/w/mUmkL5mEFzYXD8dY4ixrTY)) mit Querbezug zu [Self-contained Systems](https://scs-architecture.org/) (SCS) von Innoq
 	- Weiterführende Quellen: roadmap.sh [Vibe Coding](https://roadmap.sh/vibe-coding) sowie [AI Product Builder](https://roadmap.sh/ai-product-builder) (und allg. [Product Design](https://roadmap.sh/product-design))
+- Spec-driven Development (SDD)
+	- Basis von SDD: #1 Requirements Engineering, #2 Model-Driven Engineering, #3a Test-Driven Development und #3b Behavior-Driven Development (zu diesen klassischen Themen: vgl. Schwesterseite [awesome-basics](https://github.com/cyberlytics/awesome-basics))
+	- Einstieg SDD:
+		- Paper [The Impact of GenAI on the Future of Requirements Engineering](https://arxiv.org/abs/2609.05667) (2026)
+		- Paper [SPECMINE: A Large-Scale Corpus of Spec-Driven Development Artifacts](https://arxiv.org/abs/2608.25202v1) (2026)
+		- Paper [Spec-Driven Development as Prescribed and as Practiced](https://arxiv.org/abs/2608.25202) (2026)
+	- Kontrastpunkt:
+		- Paper [Specification Artifacts in Open-Source Pull Request Workflows Do Not Reduce Defects](https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.ESEM.2026.84) (2026)
+	- Lehrbücher: Buch (€:) [Spec-Driven Development: From Specs to Code with AI Agents](https://link.springer.com/book/10.1007/979-8-8688-2851-5) (2026) von Simon Martinelli (inkl. Einführung in den [AI Unified Process](https://unifiedprocess.ai/))
+	- SDD-Frameworks:
+		- Requirement-centric: **[AI Unified Process](https://unifiedprocess.ai/)** ⭐ ([github](https://github.com/AI-Unified-Process))
+		- Heavyweight: [spec-kit](https://github.com/github/spec-kit), [SpecDD](https://specdd.ai/)
+		- Lean: Amazon **[AWS AI-DLC](https://github.com/awslabs/aidlc-workflows)** ⭐
+		- Lightweight/Agile: **[td](https://github.com/marcus/td/)** ⭐ (= Task management for AI-assisted development)
 - AI Engineering
+	- Was ist AI Engineering? Design, build and ship **AI agents**! (Das ist eine ganz andere Perspektive als das Agentic Engineering von normaler Non-AI-Software!)
 	- vgl. Schwesterseite [awesome-basics](https://github.com/cyberlytics/awesome-basics) zu Machine Learning und Generative AI / LLMs
 	- Weiterführende Quellen: roadmap.sh [AI Agents](https://roadmap.sh/ai-agents) sowie [AI Engineering](https://roadmap.sh/ai-engineer)
 
@@ -509,11 +524,27 @@ agy models |
 	- AI-Coder Model-Benchmark: [Eval Plus](https://evalplus.github.io/leaderboard.html)
 	- Text-to-Image: Artificial Analysis [Image AI Model & Provider Leaderboard](https://artificialanalysis.ai/text-to-image) | [Benchmarking-Awesome-Diffusion-Models](https://github.com/Schuture/Benchmarking-Awesome-Diffusion-Models)
 
-## Office Automation
+## Personal AI Agent
 
-- Voice (clone, design, dub, dictate, transcribe, and narrate) sowie Simultanübersetzung:
-	- [VoiceStudio](https://voicestudio.sh/) ([github](https://github.com/debpalash/VoiceStudio); früher: OmniVoice Studio) \[choco install voicestudio\], basierend auf dem Modell Xiaomi [OmniVoice](https://github.com/k2-fsa/OmniVoice)
-
+- Cowork / Desktop Assistants / Always-on Agents
+	- Vorbild [OpenClaw](https://openclaw.ai/) von Peter Steinberger: Omnichannel-Anbindung, Autonome Trigger, Learning from behaviour, Allround-Assistenz und System-Automatisierung
+	- Marktführer (Commercial/Vendor-lock-in):
+		- Meta [Muse](https://ai.meta.com/muse/) (+HW = [Charm](https://www.meta.com/de/muse-charm/)), xAI [Grok Bot](https://x.ai/bot), OpenAI [Dots](https://chatgpt.com/dots), Google [Gemini Tasks](https://gemini.google/overview/apps/) (früher: Gemini Spark), Anthropic [Claude Duet](https://claude.com/product/claude-duet)
+		- Holographic AI Companions: Razer [AVA](https://www.razer.com/razer-ava) (Weitere: [Gatebox](https://www.gatebox.ai/), [Code27](https://www.code27.co/), Desktop-Roboter wie [Loona](https://keyirobot.com/) oder [Emo](https://living.ai/))
+	- GUI: **[Eigent](https://www.eigent.ai/)** ⭐, **[EasyClaw](https://easyclaw.com/)** ⭐, [OpenClaw](https://openclaw.ai/), [PicoClaw](https://picoclaw.io/download/)
+		- Alle haben umfangreiche Connectoren auf Cloud-Dienste
+		- Eigent hat gute Flow/Automation Integration (Scheduled Jobs und Event-triggered Jobs)
+		- EasyClaw hat die beste Sammlung von Assistenten-Profilen
+	- TUI/CLI: [ZeroClaw](https://www.zeroclaw.com/) sowie [Open Interpreter](https://github.com/OpenInterpreter/open-interpreter) (mit CLI-Modus für direkte Code- & OS-Steuerung) und [Leon](https://getleon.ai/) (Self-Hosted Assistant-Server mit CLI/Web-UI, Offline-Voice & modularen Skills)
+	- Weitere Nennenswerte (Teilweise / Hybrid): [Khoj](https://khoj.dev/), [AnythingLLM](https://anythingllm.com/download), [Conduit](https://github.com/runningpixels/conduit), [Screenpipe](https://screenpi.pe/)
+		- Khoj ist ein Always-on Second-Brain-Companion (Desktop, Web, Obsidian, WhatsApp) mit Scheduled Automations, Custom Agents & tiefem Dokumenten-RAG
+		- AnythingLLM hat einen Meeting Assistant, Desktop Assistant sowie gute Flow-/Automation-Integration inkl. Scheduled Jobs
+		- Conduit hat exzellente Flow-/Automation-Integration (Scheduled Jobs und Event-triggered Jobs)
+		- Screenpipe liefert 24/7 Screen-/Audio-Memory als Kontext-Basis
+- Companions / Social-Bots (Voice & Avatar):
+	- Skizze: Fokus auf Personas, Echtzeit-Voice, 3D-/AR-Avatare & mehrstufiges Langzeitgedächtnis, Vector-RAG & Always-on Social-Bots
+	- Marktführer: [Replika](https://replika.com/), [Kindroid](https://kindroid.ai/), [Nomi AI](https://nomi.ai/), [Tolan](https://www.tolan.ai/), [Animates](https://animates.ai/)
+	- BYOK / Local-AI: [Open-LLM-VTuber](https://github.com/Open-LLM-VTuber/Open-LLM-VTuber) ⭐, [SillyTavern](https://github.com/SillyTavern/SillyTavern), [airi](https://github.com/moeru-ai/airi), [Eliza (elizaOS)](https://github.com/elizaOS/eliza)
 
 ## Vibe Coding Werkzeuge
 
@@ -522,7 +553,7 @@ agy models |
 - RAD: vgl. Schwesterseite [awesome-software-engineering-tools » Rapid Application Development](https://github.com/cyberlytics/awesome-software-engineering-tools#rapid-application-development)
 - Low Code: vgl. Schwesterseite [awesome-bdccai-tools » Low-Code / No-Code](https://github.com/cyberlytics/awesome-bdccai-tools#low-code--no-code)
 - Übersicht/Einstieg: indiehackers [Vibe Coding Tools](https://www.indiehackers.com/vibe-coding-tools) ([free ones](https://www.indiehackers.com/vibe-coding-tools?tags=Free))
-- Vibe Coding via Agentic AI (Full-Stack-Engineering Assistants)
+- Vibe Coding via Agentic AI (Full-Stack Co-Engineering)
 	- Marktführer Coding Harness:
 		- OBACHT: **Commercial/Vendor-lock-in** bei allen, also **KEINE** BYOK Option (Ausnahmen mit BYOK-Option: Claude Code CLI und Codex CLI, bei beiden nur die TUIs) → Studentenfreundlich? Google (Antigravity und AI Studio) sowie GitHub Copilot
 		- TUI/CLI:
@@ -541,7 +572,7 @@ agy models |
 			- WebApps: Vercel [v0](https://v0.dev/chat), StackBlitz [bolt](https://bolt.new/), [loveable](https://lovable.dev/)
 			- Mobile (Android APKs / iPhone): [Rork](https://rork.com), [Fastshot](https://fastshot.ai), [Newly](https://newly.app) (Android-only: [Google AI Studio (Build Mode: Android)](https://aistudio.google.com/docs/aistudio-android))
 	- BYOK Coding Harness:
-		- (bspw. für Bring-Your-Own-Key via [BayernKI/FAU](https://hpc.fau.de/request-llm-api-key/), [GDWG](https://docs.hpc.gwdg.de/services/ai-services/chat-ai/models/index.html) oder Jülich [Blablador](https://blablador.fz-juelich.de/))
+		- (bspw. für BYOK / Bring-Your-Own-Key via [BayernKI/FAU](https://hpc.fau.de/request-llm-api-key/), [GDWG](https://docs.hpc.gwdg.de/services/ai-services/chat-ai/models/index.html) oder Jülich [Blablador](https://blablador.fz-juelich.de/))
 		- GUI: [**VS Code** with GitHub Copilot Harness BYOK](https://code.visualstudio.com/blogs/2026/06/18/byok-vscode) ⭐, [**Hermes** Desktop](https://hermes-agent.nousresearch.com/) ⭐ (Nous Research), **[PiCove](https://github.com/Skitre/PiCove)** ⭐ (formerlly PiDeck), **[OpenCode](https://opencode.ai/)** ⭐, [Cline for Desktop](https://cline.bot/desktop), [AiderDesk](https://github.com/magiksoft/aider-desk), [Factory Desktop](https://factory.com/product/desktop), , 
 			- Special Interest: Cursor/Windsurf-like (Full-IDEs)? ByteDance [**VS Code** with GitHub Copilot Harness BYOK](https://code.visualstudio.com/blogs/2026/06/18/byok-vscode) ⭐, **[Zed](https://zed.dev/docs/ai/agent-panel)** ⭐, [TRAE](https://www.trae.ai/), [PearAI](https://github.com/trypear/pearai-app)
 			- Special Interest: v0/Bolt/Loveable-like (WebApps-0-to-1)? [Dyad](https://github.com/dyad-sh/dyad) ⭐ und [Bolt.DIY](https://github.com/stackblitz-labs/bolt.diy) (Mac-only: [Onlook](https://onlook.com/))
@@ -589,7 +620,7 @@ agy models |
 				- GUI (general-purpose): **[VS Code (BYOK)](https://code.visualstudio.com/)** ⭐ (best overall flexible setup), **[Zed](https://zed.dev/)** (lightweight alternative, `texlab` LSP)
 				- TUI/CLI: **[Claude CLI](https://docs.anthropic.com/en/docs/agents-and-tools/claude-cli)** ⭐ (autonomous multi-file thesis/paper revisions, bibliography maintenance, complex TikZ/PGFPlots work, and iterative compile-fix-review loops), **[OpenCode](https://opencode.ai/)** ⭐ (can be equipped with dedicated [LaTeX writing skills](https://opencodeskills.dev/skills/documentation/latex/) for structured academic documents, bibliography management, and compiler-driven validation)
 				- Nennenswerte Skills: 
-	- BYOK **Spec-driven Dev:**
+	- **Spec-driven Dev:**
 		- **Spec-as-Source** *(treats specs as maintained, versioned artifacts synced bidirectionally with code)*:
 			- Commercial/Vendor-lock-in: AWS **[Kiro](https://kiro.dev/)** ⭐ tied to AWS Builder ID (GUI; native `requirements.md → design.md → tasks.md` spec pipeline with live task tracking and two-way code-to-spec sync)
 			- GUI: no BYOK available
@@ -621,19 +652,12 @@ agy models |
 		- GitHub **[Copilot](https://github.com/copilot/)**
 		- UI-Design: [SuperDesign.Dev](https://www.superdesign.dev/)
 		- Weiterführende Liste: [AI Tools Club](https://aitoolsclub.com/top-50-ai-vibe-coding-tools-for-everyone-in-2025/)
-	- BYOK Cowork
-		- (wie Open Claw: Omnichannel-Anbindung und Autonome Trigger bzw. Allround-Assistenz und System-Automatisierung):
-		- GUI: **[Eigent](https://www.eigent.ai/)** ⭐, **[EasyClaw](https://easyclaw.com/)** ⭐, [OpenClaw](https://openclaw.ai/), [PicoClaw](https://picoclaw.io/download/) (teilweise auch [Conduit](https://github.com/runningpixels/conduit) oder [AnythingLLM](https://anythingllm.com/download))
-			- Alle haben umfangreiche Connectoren auf Cloud-Dienste
-			- Eigent hat gute Flow/Automation Integration (Scheduled Jobs und Event-triggered Jobs)
-			- EasyClaw hat die beste Sammlung von Assistenten-Profilen
-			- Conduit hat exzellente Flow/Automation Integration (Scheduled Jobs und Event-triggered Jobs)
-			- AnythingLLM hat einen Meeting Assistant und Desktop Assistant
-			- AnythingLLM hat gute Flow/Automation Integration sowie Scheduled Jobs
-		- TUI/CLI: [ZeroClaw](https://www.zeroclaw.com/)
-	- Long-Term Memory / Agents that learn and improve over time
-		- Long-Term Context LLM / Personalized AI: [MemGPT](https://memgpt.ai/)
-		- Agent AI: **[Letta](https://github.com/letta-ai/letta)**
+	- Long-Term Memory / Agents that learn and improve over time (Selberbau-Bausteine):
+		- Stateful Agent-Frameworks: **[Letta](https://github.com/letta-ai/letta)** ⭐ (Nachfolger von [MemGPT](https://memgpt.ai/); Agent verwaltet Core-, Recall- & Archival-Memory selbst per Kontext-Editierung & Agent-GUI)
+		- Drop-in Memory-Layer: **[mem0](https://github.com/mem0ai/mem0)** ⭐ (hybrider Vektor+Graph-Layer für Fakten-Extraktion & Deduplizierung), [Zep](https://www.getzep.com/) / [Graphiti](https://github.com/getzep/graphiti) (temporaler Knowledge Graph für zeitliche Änderungen), [LangMem](https://github.com/langchain-ai/langmem) (Procedural Memory zur Prompt-/Regel-Selbstoptimierung), [Cognee](https://github.com/topoteretes/cognee) (modularer Python-Graph-+Vektor-Baustein)
+	- Visuelle Agent-Builder & Orchestrierungs-Plattformen (Low-Code AI):
+		- Commercial / Vendor-lock-in: [Lindy](https://www.lindy.ai/) (proaktive „AI Employees“ mit Multi-Layer-Memory), [Zapier Agents](https://zapier.com/agents) / [Make AI Agents](https://www.make.com/) (event-getrieben mit 10.000+ SaaS-App-Triggern), [Relevance AI](https://relevanceai.com/) (Multi-Agent-Teams), [Gumloop](https://www.gumloop.com/) (Scraping- & Research-Pipelines), [Coze](https://www.coze.com/) (ByteDance; 1-Klick-Social-Bots & Memory)
+		- BYOK / Local-AI: [Dify](https://github.com/langgenius/dify) ⭐ (LLMOps-Plattform mit RAG, Tool-Calling & API/Webhooks), [n8n](https://github.com/n8n-io/n8n) (400+ App-Trigger & proaktive Agent-Nodes), [Flowise](https://github.com/FlowiseAI/Flowise) / [Langflow](https://github.com/langflow-ai/langflow) (Drag-&-Drop-Flows mit Ollama/LocalAI, mem0 & Zep)
 	- Game Engineering:
 		- Unity ⭐ (C#): mit In-Editor AI Assistant, MCP Server, Agent Plugin, Skills
 		- Unreal Engine 😲 (C/C++): erst experimentell / eher nur MCP-basiert
@@ -660,6 +684,7 @@ agy models |
 - Supporting Tools
 	- Pack your codebase into AI-friendly formats: [Repomix](https://repomix.com)
 - Weiterführende Referenzen: [Awesome Vibe Coding](https://github.com/filipecalegario/awesome-vibe-coding), [Awesome Vibe Coding Tools](https://github.com/furudo-erika/awesome-vibe-coding-tools?tab=readme-ov-file) 
+
 
 ## Prompting Recipies
 
@@ -874,6 +899,18 @@ Selbst wenn de Verwendung von generativer KI zur Text-Erstellung Ihrer Abschluss
 	- [Ideogram](https://ideogram.ai/)
 - AI Image Upscaler
 	- **[upscayl](https://upscayl.org/)** ⭐ ([github](https://github.com/upscayl/upscayla)) basierend auf ESRGAN/Real-ESRGAN
+
+## Sprach-Werkzeuge
+
+- Diktate & Transkription:
+	- Commercial/Vendor-lock-in: [Wispr Flow](https://wisprflow.ai/), [Superwhisper](https://superwhisper.com/), [MacWhisper](https://goodsnooze.gumroad.com/l/macwhisper), [Granola](https://www.granola.ai/)
+	- FOSS / Local-AI: **[Handy](https://github.com/cjpais/Handy)** ⭐ (Live-Diktate), **[Buzz](https://github.com/chidiwilliams/buzz)** ⭐ (Datei- & Batch-Transkription)
+- Dubbing & Simultanübersetzung:
+	- Commercial/Vendor-lock-in: [HeyGen](https://www.heygen.com/), [Rask AI](https://www.rask.ai/), [Camb.ai](https://www.camb.ai/), [DeepL Voice](https://www.deepl.com/products/voice)
+	- BYOK / Local-AI: Krillin **[OpenCreator](https://github.com/krillinai/OpenCreator)** ⭐, [VideoLingo](https://github.com/Huanshere/VideoLingo), [pyVideoTrans](https://github.com/jianchang512/pyvideotrans)
+- Voice Studios (Cloning, Design, TTS & Narration):
+	- Commercial/Vendor-lock-in: [ElevenLabs](https://elevenlabs.io/) (u. a. [ElevenLabs Agents](https://elevenlabs.io/app/agents), bspw. Template [Voice Reading Companion](https://elevenlabs.io/app/agents/templates/tmpl_9801kywj08qwfr0s7bn7522efp3t)), [Cartesia](https://cartesia.ai/), [PlayHT](https://play.ht/), [Hume AI](https://www.hume.ai/), [Murf AI](https://murf.ai/)
+	- BYOK / Local-AI: **[VoiceStudio](https://voicestudio.sh/)** ⭐ ([GitHub](https://github.com/debpalash/VoiceStudio); früher: OmniVoice Studio) `[choco install voicestudio]`, basierend auf Xiaomi [OmniVoice](https://github.com/k2-fsa/OmniVoice), **[Voicebox](https://github.com/jamiepine/voicebox)** ⭐, [Applio](https://github.com/IAHispano/Applio) (RVC/Voice Conversion)
 
 ## AI Detectors / High-Tech Plagiarism
 
