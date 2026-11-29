@@ -411,10 +411,21 @@ agy models |
 	- Kontrastpunkt:
 		- Paper [Specification Artifacts in Open-Source Pull Request Workflows Do Not Reduce Defects](https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.ESEM.2026.84) (2026)
 	- Lehrbücher: Buch (€:) [Spec-Driven Development: From Specs to Code with AI Agents](https://link.springer.com/book/10.1007/979-8-8688-2851-5) (2026) von Simon Martinelli (inkl. Einführung in den [AI Unified Process](https://unifiedprocess.ai/))
-	- SDD-Frameworks:
-		- Lean / Change-Centric: **[OpenSpec](https://openspec.dev/)** ⭐ (Delta-Specs `ADDED`/`MODIFIED`/`REMOVED`)
-		- Multi-Phase Orchestrators: **[OpenGSD](https://www.google.com/search?q=https://github.com/opengsd/opengsd)** ⭐ (65+ Commands, Wave-Execution & UAT), [spec-kit](https://github.com/github/spec-kit), [SpecDD](https://specdd.ai/)
-		- Enterprise / Requirement-Centric: **[AI Unified Process](https://unifiedprocess.ai/)** ⭐, [AWS AI-DLC](https://github.com/awslabs/aidlc-workflows)
+	- SDD-Frameworks (By Heaviness):
+		- Lean / Change-Centric: **[OpenSpec](https://openspec.dev/)** ⭐ (Delta-Specs `ADDED`/`MODIFIED`/`REMOVED`, best for brownfield)
+		- Multi-Phase Orchestrators: **[OpenGSD](https://github.com/opengsd/opengsd)** ⭐ (65+ Commands, Wave-Execution & UAT), [spec-kit](https://github.com/github/spec-kit), [SpecDD](https://specdd.ai/)
+		- Enterprise (see below for different sweet spots!): [AWS AI-DLC](https://github.com/awslabs/aidlc-workflows), [AI Unified Process](https://unifiedprocess.ai/), [BMAD-METHOD](https://github.com/bmad-code-org/BMAD-METHOD)
+	- SDD-Frameworks (By Category):
+		- Brownfield & Daily Velocity: **[OpenSpec](https://github.com/Fission-AI/OpenSpec)**: Lightweight, delta-based spec workflow (`changes/` vs. `specs/`) built for existing codebases without rigid phase gates.
+		- Long-Running Builds / Anti-Context-Rot: **[OpenGSD](https://github.com/opengsd/opengsd)**: Multi-phase orchestrator (`discuss → plan → execute → verify → ship`) featuring fresh subagent isolation and parallel brownfield codebase mapping.
+			- (Nennenswerte Alternative: [Taskmaster AI](https://github.com/eyaltoledano/claude-task-master): MCP-driven task and dependency tracker)
+		- Greenfield & Team Standards: **[GitHub Spec Kit](https://github.com/github/spec-kit)**: Standardized `constitution → specify → plan → tasks → implement` workflow anchored by an immutable `constitution.md`.
+		- Enterprise / High-Compliance & -Regulated: **[AWS AI-DLC](https://github.com/awslabs/aidlc-workflows)**: Gated 5-phase, 33-stage delivery lifecycle with 14 domain agents, human approval gates, and full audit-event traceability.
+		- Enterprise / Opinionated Architectural Governance: **[AI Unified Process (AIUP)](https://unifiedprocess.ai/)**: Enterprise spec methodology enforcing stack-specific architectural layer boundaries.
+		- Enterprise / Agile Product-Team Simulation: **[BMAD-METHOD](https://github.com/bmad-code-org/BMAD-METHOD)**: Multi-persona agile lifecycle simulation (Analyst, PM, Architect, Dev, QA) with versioned handoffs and audit trails.
+		- Behavioral & TDD Guardrails: **[Superpowers](https://github.com/obra/superpowers)**: Agent execution harness enforcing mandatory test-first TDD, isolated git worktrees, and pre-completion verification loops.
+		- SDD-Native IDE: **[AWS Kiro](https://kiro.dev)**: ein VS Code fork mit eingebautem 3-Phasen-Workflow (`Requirements → Design → Tasks`).
+		- Spec-as-Source Platforms: **[Tessl](https://tessl.io)**: treating specifications as the primary maintained artifact for code generation.
 - AI Engineering
 	- Was ist AI Engineering? Design, build and ship **AI agents**! (Das ist eine ganz andere Perspektive als das Agentic Engineering von normaler Non-AI-Software!)
 	- vgl. Schwesterseite [awesome-basics](https://github.com/cyberlytics/awesome-basics) zu Machine Learning und Generative AI / LLMs
