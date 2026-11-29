@@ -202,11 +202,14 @@ Dies ist sowohl eine Tool-Sammlung als auch ein digitaler Ressourcen-Pool mit ko
 Isolate subtasks
 * Dann Spec-Driven Development (SDD) aka Agentic Engineering (SW-Technik-Ebene)
 	- SDD-Frameworks:
-		- Lightweight/Agile: **[td](https://github.com/marcus/td/)** ⭐ (= Task management for AI-assisted development)
-		- Lean: Amazon **[AWS AI-DLC](https://github.com/awslabs/aidlc-workflows)** ⭐
-		- Heavyweight: [spec-kit](https://github.com/github/spec-kit), [SpecDD](https://specdd.ai/)
-		- Requirement-centric: **[AI Unified Process](https://unifiedprocess.ai/)** ⭐
-	- Harness: bspw [kiro](https://kiro.dev/) oder [tessl](https://tessl.io/)
+		- Lean / Change-Centric: **[OpenSpec](https://openspec.dev/)** ⭐ (Delta-Specs `ADDED`/`MODIFIED`/`REMOVED`)
+		- Multi-Phase Orchestrators: **[OpenGSD](https://www.google.com/search?q=https://github.com/opengsd/opengsd)** ⭐ (65+ Commands, Wave-Execution & UAT), [spec-kit](https://github.com/github/spec-kit), [SpecDD](https://specdd.ai/)
+		- Enterprise / Requirement-Centric: **[AI Unified Process](https://unifiedprocess.ai/)** ⭐, [AWS AI-DLC](https://github.com/awslabs/aidlc-workflows)
+	- Spec-Native Harnesses / Platforms:
+		- IDE Harness: [Kiro](https://kiro.dev/) (Agentic IDE mit nativen EARS-Specs)
+		- Spec-as-Source Plattform: [Tessl](https://tessl.io/) (Spec-Registry & Code-Generierung)
+	- Companion Tooling (Task- & Session-Memory, kein SDD-Framework):
+		- **[td](https://github.com/marcus/td/)** ⭐ (CLI Task-Management & Agent-Handoffs)
 
 Vibe Coding Referenzprojekt für Einsteiger mit kleinen Projekten (ca. 1-wöchige SW-Prototypen)?
 
@@ -409,10 +412,9 @@ agy models |
 		- Paper [Specification Artifacts in Open-Source Pull Request Workflows Do Not Reduce Defects](https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.ESEM.2026.84) (2026)
 	- Lehrbücher: Buch (€:) [Spec-Driven Development: From Specs to Code with AI Agents](https://link.springer.com/book/10.1007/979-8-8688-2851-5) (2026) von Simon Martinelli (inkl. Einführung in den [AI Unified Process](https://unifiedprocess.ai/))
 	- SDD-Frameworks:
-		- Requirement-centric: **[AI Unified Process](https://unifiedprocess.ai/)** ⭐ ([github](https://github.com/AI-Unified-Process))
-		- Heavyweight: [spec-kit](https://github.com/github/spec-kit), [SpecDD](https://specdd.ai/)
-		- Lean: Amazon **[AWS AI-DLC](https://github.com/awslabs/aidlc-workflows)** ⭐
-		- Lightweight/Agile: **[td](https://github.com/marcus/td/)** ⭐ (= Task management for AI-assisted development)
+		- Lean / Change-Centric: **[OpenSpec](https://openspec.dev/)** ⭐ (Delta-Specs `ADDED`/`MODIFIED`/`REMOVED`)
+		- Multi-Phase Orchestrators: **[OpenGSD](https://www.google.com/search?q=https://github.com/opengsd/opengsd)** ⭐ (65+ Commands, Wave-Execution & UAT), [spec-kit](https://github.com/github/spec-kit), [SpecDD](https://specdd.ai/)
+		- Enterprise / Requirement-Centric: **[AI Unified Process](https://unifiedprocess.ai/)** ⭐, [AWS AI-DLC](https://github.com/awslabs/aidlc-workflows)
 - AI Engineering
 	- Was ist AI Engineering? Design, build and ship **AI agents**! (Das ist eine ganz andere Perspektive als das Agentic Engineering von normaler Non-AI-Software!)
 	- vgl. Schwesterseite [awesome-basics](https://github.com/cyberlytics/awesome-basics) zu Machine Learning und Generative AI / LLMs
@@ -460,7 +462,7 @@ agy models |
 - Text/Coding (with Reasoning and Vision support, for modern coding harnesses)
 	- Int'l (Multilingual):
 		- Entry-Tier/Lightweight: Alibaba [Qwen](https://huggingface.co/Qwen), Google [gemma](https://huggingface.co/google)
-		- Mid-Tier: [DeepSeek](https://huggingface.co/deepseek-ai) (BEWARE: [Z.ai GLM](https://huggingface.co/zai-org) not recommended, because flagship model GLM 5.3 is Text-only/No-Vision!)
+		- Mid-Tier: **[DeepSeek](https://huggingface.co/deepseek-ai)** ⭐ (BEWARE: [Z.ai GLM](https://huggingface.co/zai-org) not recommended, because flagship model GLM 5.3 is Text-only/No-Vision!)
 		- Frontier: Kimi [K3](https://platform.kimi.ai/docs/guide/kimi-k3-quickstart), Mistral [Le Chonk](https://huggingface.co/mistralai)
 	- DE (German-optimized / Bilingual DE-EN):
 		- Entry-Tier/Lightweight: [Soofi S](https://huggingface.co/Soofi-Project) (DE/EN-primary; Text-only/No-Vision)
@@ -469,16 +471,16 @@ agy models |
 - Embeddings / Vector Search (for RAG, Semantic Search & Hybrid Retrieval):
 	- Int'l (Multilingual):
 		- Entry-Tier/Lightweight: Google [EmbeddingGemma 2](https://huggingface.co/google/embeddinggemma-2) (native multimodal text/code/image/audio/video), Jina AI [jina-embeddings-v5-text-small](https://huggingface.co/jinaai/jina-embeddings-v5-text-small) (32k context, beware: non-commercial)
-		- Mid-Tier: BAAI [BGE-M3](https://huggingface.co/BAAI/bge-m3) (100+ langs, dense + sparse + ColBERT multi-vector in one model), NVidia [Nemotron-3-Embed-1B](https://huggingface.co/nvidia/Nemotron-3-Embed-1B-BF16) (strong enterprise/agentic retrieval)
+		- Mid-Tier: BAAI [BGE-M3](https://huggingface.co/BAAI/bge-m3) (100+ langs, dense + sparse + ColBERT multi-vector in one model), NVidia **[Nemotron-3-Embed-1B](https://huggingface.co/nvidia/Nemotron-3-Embed-1B-BF16)** ⭐ (strong enterprise/agentic retrieval)
 		- Frontier: Alibaba [Qwen3-Embedding](https://huggingface.co/collections/Qwen/qwen3-embedding) (119 langs, 32k context, beware: requires English query `Instruct:` prefix), NVidia [Nemotron-3-Embed-8B](https://huggingface.co/collections/nvidia/nemotron-3-embed) (top-tier RTEB retrieval)
 	- DE (German-optimized / Bilingual DE-EN):
 		- Entry-Tier/Lightweight: Jina AI [jina-embeddings-v2-base-de](https://huggingface.co/jinaai/jina-embeddings-v2-base-de) (bilingual DE/EN, 8k context), T-Systems [cross-en-de-roberta-sentence-transformer](https://huggingface.co/T-Systems-onsite/cross-en-de-roberta-sentence-transformer) (classic lightweight DE/EN cross-lingual baseline)
-		- Mid-Tier: malteos [most-embed-de](https://huggingface.co/malteos/most-embed-de) (fine-tune of Nemotron-3-Embed-1B, #1 in 1B class on MTEB/RTEB German Retrieval, 32k context; beware: non-commercial)
+		- Mid-Tier: **malteos [most-embed-de](https://huggingface.co/malteos/most-embed-de)** ⭐ (fine-tune of Nemotron-3-Embed-1B, Best in 1B class on MTEB/RTEB German Retrieval, 32k context; beware: non-commercial)
 		- Frontier: «none« (dedicated DE-only frontier models don't exist; use multilingual Qwen3-Embedding or Nemotron, which lead German RTEB/MTEB benchmarks)
 - Text-to-Speech (TTS) / Audio Synthesis:
 	- Int'l:
 		- Entry-Tier/Lightweight: Hexgrad [Kokoro](https://huggingface.co/hexgrad/) (EN-primary), NVidia [Magpie-Multilingual](https://huggingface.co/nvidia/magpie_tts_multilingual_357m) (multi-lang.)
-		- Mid-Tier: Xiaomi k2-fsa [OmniVoice](https://github.com/k2-fsa/OmniVoice) (multi-lang.), Alibaba [CosyVoice](https://github.com/QwenAudio/CosyVoice) / [Qwen3-TTS](https://huggingface.co/collections/Qwen/qwen3-tts) (multi-lang., strong DE)
+		- Mid-Tier: Xiaomi k2-fsa [OmniVoice](https://github.com/k2-fsa/OmniVoice) (multi-lang.), Alibaba [CosyVoice](https://github.com/QwenAudio/CosyVoice) / **[Qwen3-TTS](https://huggingface.co/collections/Qwen/qwen3-tts)** ⭐ (multi-lang., strong DE)
 		- Frontier: Fish Audio [S2-Pro](https://huggingface.co/fishaudio) (multi-lang.), Mistral [Voxtral-4B-TTS](https://huggingface.co/mistralai/Voxtral-4B-TTS-2603) (multi-lang., strong European)
 	- DE:
 		- Entry-Tier/Lightweight: [Thorsten-Voice](https://github.com/thorstenMueller/Thorsten-Voice) / [Piper DE](https://huggingface.co/rhasspy/piper-voices) (ultra-fast CPU/edge VITS voices, Neutral/Emotional/Hessisch, MIT/CC0 — sounds older, best for Home Assistant/embedded)
@@ -487,11 +489,11 @@ agy models |
 - Speech-to-Text (STT) / ASR / Dictation / Speech Recognition:
 	- Int'l:
 		- Entry-Tier/Lightweight: NVidia [Parakeet](https://huggingface.co/collections/nvidia/parakeet-asr) (both: multi-lang. OR EN-primary), Alibaba [FunASR](https://github.com/modelscope/FunASR) (strong CJK/EN)
-		- Mid-Tier: Qwen [Qwen3-ASR](https://huggingface.co/collections/Qwen/qwen3-asr) (multi-lang.), OpenAI [Whisper large-v3-turbo](https://huggingface.co/openai/whisper-large-v3-turbo) (multi-lang.)
+		- Mid-Tier: Qwen **[Qwen3-ASR](https://huggingface.co/collections/Qwen/qwen3-asr)** ⭐ (multi-lang.), OpenAI [Whisper large-v3-turbo](https://huggingface.co/openai/whisper-large-v3-turbo) (multi-lang.)
 		- Frontier: Mistral [Voxtral Small](https://huggingface.co/collections/mistralai/voxtral) (multi-lang, strong European)
 	- DE:
 		- Entry-Tier/Lightweight: primeLine [whisper-tiny-german-1224](https://huggingface.co/primeline/whisper-tiny-german-1224) (38M, trained on ~6,000h German audio for edge/CPU)
-		- Mid-Tier: primeLine [whisper-large-v3-turbo-german](https://huggingface.co/primeline/whisper-large-v3-turbo-german) (809M, fast DE-tuned Turbo) / [whisper-large-v3-german](https://huggingface.co/primeline/whisper-large-v3-german) (1.54B, ~3.0% WER on Common Voice DE), [BuzzASR/german](https://huggingface.co/BuzzASR/german) (monolingual DE Whisper large-v3 fine-tune)
+		- Mid-Tier: primeLine **[whisper-large-v3-turbo-german](https://huggingface.co/primeline/whisper-large-v3-turbo-german)** ⭐ (809M, fast DE-tuned Turbo) / [whisper-large-v3-german](https://huggingface.co/primeline/whisper-large-v3-german) (1.54B, ~3.0% WER on Common Voice DE), [BuzzASR/german](https://huggingface.co/BuzzASR/german) (monolingual DE Whisper large-v3 fine-tune)
 		- Frontier: «none« (multilingual Voxtral and Qwen3-ASR lead general German benchmarks; DE fine-tunes are mainly worthwhile for low-resource edge hardware or regional dialects like Swiss German)
 - Simultaneous Speech-to-Speech Translation (S2ST):
 	- Entry-Tier/Lightweight: Meta [SeamlessM4T v2](https://huggingface.co/facebook/seamless-m4t-v2-large) (multi-lang., ~100 langs, non-streaming/chunked)
@@ -499,7 +501,7 @@ agy models |
 	- Frontier: Alibaba [Qwen3-Omni](https://huggingface.co/collections/Qwen/qwen3-omni) (multi-lang., native audio-to-audio streaming + full reasoning)
 - Image Generation:
 	- Entry-Tier/Lightweight: Black Forest Labs [FLUX.3 Image Klein](https://huggingface.co/black-forest-labs)
-	- Mid-Tier: Alibaba [Qwen Image 2.1](https://huggingface.co/Qwen)
+	- Mid-Tier: Alibaba **[Qwen Image 2.1](https://huggingface.co/Qwen)** ⭐
 	- Frontier: Black Forest Labs [FLUX.3 dev](https://huggingface.co/black-forest-labs)
 - Music Generation / Song Synthesis (Vocals & Instrumentals):
 	- Entry-Tier/Lightweight: Meta [MusicGen](https://huggingface.co/collections/facebook/musicgen) (classic 30s instrumentals, CC BY-NC), Stability AI [Stable Audio Open](https://huggingface.co/stabilityai/stable-audio-open-1.0) (lightweight stereo loops up to 47s)
@@ -526,7 +528,7 @@ agy models |
 
 ## Personal AI Agent
 
-- Cowork / Desktop Assistants / Always-on Agents
+- Cowork / Desktop Assistants / Always-on Agents / Autonomer Digitaler Mitarbeiter
 	- Vorbild [OpenClaw](https://openclaw.ai/) von Peter Steinberger: Omnichannel-Anbindung, Autonome Trigger, Learning from behaviour, Allround-Assistenz und System-Automatisierung
 	- Marktführer (Commercial/Vendor-lock-in):
 		- Meta [Muse](https://ai.meta.com/muse/) (+HW = [Charm](https://www.meta.com/de/muse-charm/)), xAI [Grok Bot](https://x.ai/bot), OpenAI [Dots](https://chatgpt.com/dots), Google [Gemini Tasks](https://gemini.google/overview/apps/) (früher: Gemini Spark), Anthropic [Claude Duet](https://claude.com/product/claude-duet)
@@ -541,10 +543,13 @@ agy models |
 		- AnythingLLM hat einen Meeting Assistant, Desktop Assistant sowie gute Flow-/Automation-Integration inkl. Scheduled Jobs
 		- Conduit hat exzellente Flow-/Automation-Integration (Scheduled Jobs und Event-triggered Jobs)
 		- Screenpipe liefert 24/7 Screen-/Audio-Memory als Kontext-Basis
-- Companions / Social-Bots (Voice & Avatar):
+- Desktop Kontext-Aufzeichnung (Screen Capture / Timeline / Suche)
+	- Marktführer [Windows Recall](https://support.microsoft.com/en-us/windows/ai/ai-features/retrace-your-steps-with-recall)
+	- GUI: [Screenpipe](https://screenpipe.com/)
+- Companions / Social-Bots (Voice & Avatar) / Cyber Living Beings
 	- Skizze: Fokus auf Personas, Echtzeit-Voice, 3D-/AR-Avatare & mehrstufiges Langzeitgedächtnis, Vector-RAG & Always-on Social-Bots
 	- Marktführer: [Replika](https://replika.com/), [Kindroid](https://kindroid.ai/), [Nomi AI](https://nomi.ai/), [Tolan](https://www.tolan.ai/), [Animates](https://animates.ai/)
-	- BYOK / Local-AI: [Open-LLM-VTuber](https://github.com/Open-LLM-VTuber/Open-LLM-VTuber) ⭐, [SillyTavern](https://github.com/SillyTavern/SillyTavern), [airi](https://github.com/moeru-ai/airi), [Eliza (elizaOS)](https://github.com/elizaOS/eliza)
+	- BYOK / Local-AI: [AIRI](https://github.com/moeru-ai/airi) (Modules: Consciousness/LLM, Speech/TTS, Hearing/STT, Vision/Image-Analysis, Aristry/Image-Generation, Web Search, Long Term Memory, …) [Super Agent Party](https://github.com/heshengtao/super-agent-party) (SAP), [Open-LLM-VTuber](https://github.com/Open-LLM-VTuber/Open-LLM-VTuber), [SillyTavern](https://github.com/SillyTavern/SillyTavern)
 
 ## Vibe Coding Werkzeuge
 
@@ -902,13 +907,13 @@ Selbst wenn de Verwendung von generativer KI zur Text-Erstellung Ihrer Abschluss
 
 ## Sprach-Werkzeuge
 
-- Diktate & Transkription:
+- Diktate & Transkription
 	- Commercial/Vendor-lock-in: [Wispr Flow](https://wisprflow.ai/), [Superwhisper](https://superwhisper.com/), [MacWhisper](https://goodsnooze.gumroad.com/l/macwhisper), [Granola](https://www.granola.ai/)
 	- FOSS / Local-AI: **[Handy](https://github.com/cjpais/Handy)** ⭐ (Live-Diktate), **[Buzz](https://github.com/chidiwilliams/buzz)** ⭐ (Datei- & Batch-Transkription)
-- Dubbing & Simultanübersetzung:
+- Dubbing & Simultanübersetzung
 	- Commercial/Vendor-lock-in: [HeyGen](https://www.heygen.com/), [Rask AI](https://www.rask.ai/), [Camb.ai](https://www.camb.ai/), [DeepL Voice](https://www.deepl.com/products/voice)
 	- BYOK / Local-AI: Krillin **[OpenCreator](https://github.com/krillinai/OpenCreator)** ⭐, [VideoLingo](https://github.com/Huanshere/VideoLingo), [pyVideoTrans](https://github.com/jianchang512/pyvideotrans)
-- Voice Studios (Cloning, Design, TTS & Narration):
+- Voice Studios (Cloning, Design, TTS & Narration)
 	- Commercial/Vendor-lock-in: [ElevenLabs](https://elevenlabs.io/) (u. a. [ElevenLabs Agents](https://elevenlabs.io/app/agents), bspw. Template [Voice Reading Companion](https://elevenlabs.io/app/agents/templates/tmpl_9801kywj08qwfr0s7bn7522efp3t)), [Cartesia](https://cartesia.ai/), [PlayHT](https://play.ht/), [Hume AI](https://www.hume.ai/), [Murf AI](https://murf.ai/)
 	- BYOK / Local-AI: **[VoiceStudio](https://voicestudio.sh/)** ⭐ ([GitHub](https://github.com/debpalash/VoiceStudio); früher: OmniVoice Studio) `[choco install voicestudio]`, basierend auf Xiaomi [OmniVoice](https://github.com/k2-fsa/OmniVoice), **[Voicebox](https://github.com/jamiepine/voicebox)** ⭐, [Applio](https://github.com/IAHispano/Applio) (RVC/Voice Conversion)
 
