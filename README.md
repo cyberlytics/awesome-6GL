@@ -203,7 +203,7 @@ Isolate subtasks
 * Dann Spec-Driven Development (SDD) aka Agentic Engineering (SW-Technik-Ebene)
 	- SDD-Frameworks:
 		- Lean / Change-Centric: **[OpenSpec](https://openspec.dev/)** ⭐ (Delta-Specs `ADDED`/`MODIFIED`/`REMOVED`)
-		- Multi-Phase Orchestrators: **[OpenGSD](https://www.google.com/search?q=https://github.com/opengsd/opengsd)** ⭐ (65+ Commands, Wave-Execution & UAT), [spec-kit](https://github.com/github/spec-kit), [SpecDD](https://specdd.ai/)
+		- Multi-Phase Orchestrators: **[OpenGSD](https://opengsd.net/)** ⭐ (65+ Commands, Wave-Execution & UAT), [spec-kit](https://github.com/github/spec-kit), [SpecDD](https://specdd.ai/)
 		- Enterprise / Requirement-Centric: **[AI Unified Process](https://unifiedprocess.ai/)** ⭐, [AWS AI-DLC](https://github.com/awslabs/aidlc-workflows)
 	- Spec-Native Harnesses / Platforms:
 		- IDE Harness: [Kiro](https://kiro.dev/) (Agentic IDE mit nativen EARS-Specs)
@@ -413,11 +413,11 @@ agy models |
 	- Lehrbücher: Buch (€:) [Spec-Driven Development: From Specs to Code with AI Agents](https://link.springer.com/book/10.1007/979-8-8688-2851-5) (2026) von Simon Martinelli (inkl. Einführung in den [AI Unified Process](https://unifiedprocess.ai/))
 	- SDD-Frameworks (By Heaviness):
 		- Lean / Change-Centric: **[OpenSpec](https://openspec.dev/)** ⭐ (Delta-Specs `ADDED`/`MODIFIED`/`REMOVED`, best for brownfield)
-		- Multi-Phase Orchestrators: **[OpenGSD](https://github.com/opengsd/opengsd)** ⭐ (65+ Commands, Wave-Execution & UAT), [spec-kit](https://github.com/github/spec-kit), [SpecDD](https://specdd.ai/)
+		- Multi-Phase Orchestrators: **[OpenGSD](https://opengsd.net/)** ⭐ (65+ Commands, Wave-Execution & UAT), [spec-kit](https://github.com/github/spec-kit), [SpecDD](https://specdd.ai/)
 		- Enterprise (see below for different sweet spots!): [AWS AI-DLC](https://github.com/awslabs/aidlc-workflows), [AI Unified Process](https://unifiedprocess.ai/), [BMAD-METHOD](https://github.com/bmad-code-org/BMAD-METHOD)
 	- SDD-Frameworks (By Category):
 		- Brownfield & Daily Velocity: **[OpenSpec](https://github.com/Fission-AI/OpenSpec)**: Lightweight, delta-based spec workflow (`changes/` vs. `specs/`) built for existing codebases without rigid phase gates.
-		- Long-Running Builds / Anti-Context-Rot: **[OpenGSD](https://github.com/opengsd/opengsd)**: Multi-phase orchestrator (`discuss → plan → execute → verify → ship`) featuring fresh subagent isolation and parallel brownfield codebase mapping.
+		- Long-Running Builds / Anti-Context-Rot: **[OpenGSD](https://opengsd.net/)**: Multi-phase orchestrator (`discuss → plan → execute → verify → ship`) featuring fresh subagent isolation and parallel brownfield codebase mapping.
 			- (Nennenswerte Alternative: [Taskmaster AI](https://github.com/eyaltoledano/claude-task-master): MCP-driven task and dependency tracker)
 		- Greenfield & Team Standards: **[GitHub Spec Kit](https://github.com/github/spec-kit)**: Standardized `constitution → specify → plan → tasks → implement` workflow anchored by an immutable `constitution.md`.
 		- Enterprise / High-Compliance & -Regulated: **[AWS AI-DLC](https://github.com/awslabs/aidlc-workflows)**: Gated 5-phase, 33-stage delivery lifecycle with 14 domain agents, human approval gates, and full audit-event traceability.
@@ -644,7 +644,7 @@ agy models |
 		- **Spec-Workflow** *(CLI meta-frameworks / slash-command scaffolds enforcing structured `requirements → design → tasks` gates inside existing harnesses — not `SKILL.md` packages; pick one per repo)*:
 			- Commercial/Vendor-lock-in: ByteDance **[TRAE](https://www.trae.ai/)** coupled to ByteDance's hosted model routing (Builder/SOLO mode generates structured technical specs and task plans before multi-file execution),
 			- GUI: **[VS Code (BYOK)](https://code.visualstudio.com/)** (pair with **OpenSpec** / **GitHub Spec Kit** slash commands)
-			- TUI/CLI: **[OpenSpec](https://github.com/Fission-AI/OpenSpec)** ⭐ (lightweight, vendor-neutral delta-spec CLI for brownfield repos across 20+ harnesses including OpenCode, `omp`, Claude CLI, and Cline), **[GitHub Spec Kit (`specify-cli`)](https://github.com/github/spec-kit)** (structured constitution → specify → plan → tasks CLI scaffold), **[GSD (`@opengsd/gsd-core`)](https://github.com/glittercowboy/get-shit-done)** (context-engineered phase/milestone & subagent runner for terminal harnesses)
+			- TUI/CLI: **[OpenSpec](https://github.com/Fission-AI/OpenSpec)** ⭐ (lightweight, vendor-neutral delta-spec CLI for brownfield repos across 20+ harnesses including OpenCode, `omp`, Claude CLI, and Cline), **[GitHub Spec Kit (`specify-cli`)](https://github.com/github/spec-kit)** (structured constitution → specify → plan → tasks CLI scaffold), **[GSD (`@opengsd/gsd-core`)](https://github.com/open-gsd/gsd-core)** (context-engineered phase/milestone & subagent runner for terminal harnesses)
 	- Web-based/Self-Hosted:
 		- WebApps (Alternative zu v0/Bolt/Loveable): [Bolt.DIY](https://github.com/stackblitz-labs/bolt.diy)
 		- Nennenswert:
