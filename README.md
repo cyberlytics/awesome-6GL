@@ -195,10 +195,9 @@ Dies ist sowohl eine Tool-Sammlung als auch ein digitaler Ressourcen-Pool mit ko
 * Dann die richtige Echokammer. (bspw. [Simon Willison](https://simonwillison.net/)!)
 * Dann 6GL aka [Natural Language Programming](https://www.cs.utexas.edu/~EWD/transcriptions/EWD06xx/EWD667.html) (Programmier-Ebene)
 	- Andrej Karpathy betonte „agentic programming as a tool“, bei der Vibe-Coding-Begriffsbildung
-* Dann [Context Engineering](https://www.covasant.com/glossary-of-agentic-ai/context-engineering)) bzw. [Harness Engineering](https://martinfowler.com/articles/harness-engineering.html)
+* Dann [Context Engineering](https://www.covasant.com/glossary-of-agentic-ai/context-engineering) bzw. [Harness Engineering](https://martinfowler.com/articles/harness-engineering.html)
 	- Weitere Infos: Siehe unten bei Lernmaterialien
 	- OBACHT: Wer operationalisiert Context Engineering: Der Mensch oder die Harness? Größtenteils die **Harness** bzw. **Skills** per **runtime curation of context** (auch **operational context engineering**: Tools, Skills, Retrieval, Memory, Compression, Isolation, Feedback // Beispiel: OpenGSD [context engineering per gsd-core](https://github.com/open-gsd/gsd-core/blob/next/docs/explanation/context-engineering.md)) und der Mensch sollte dem v.a. nicht im Weg stehen (**architectural context engineering**: Intent, Policies, Quality Criteria, Accountability)!
-](https://www.anthropic.com/research/equipping-agents-for-the-real-world-with-agent-skills) und [Skill Authoring Best Practices](https://platform.claude.com/docs/en/agents-and-tools/agent-skills/best-practices)
 Isolate subtasks
 * Dann Spec-Driven Development (SDD) aka Agentic Engineering (SW-Technik-Ebene)
 	- SDD-Frameworks:
@@ -391,8 +390,7 @@ agy models |
 	- Praktisches Beispiel: Skill-Framework [OpenGSD](https://opengsd.net/) und dessen **[context engineering per gsd-core](https://github.com/open-gsd/gsd-core/blob/next/docs/explanation/context-engineering.md)** ⭐ (u.a. zur Vermeidung von context rot)
 	- Praktische Design-Prinzipien für SKILLs?
 		- [Luis Chavez-Mattos](https://www.mindstudio.ai/blog/progressive-disclosure-ai-agent-skill-design): (a) Design Skills Around Outputs, Not Inputs. (b) Treat System Prompts as Code, Not Documentation. (c) Version and Test Skills Independently. (d) Use Structured Outputs to Control What Passes Forward.
-		- Anthropic: [Equipping agents for the real world with Agent Skills
-](https://www.anthropic.com/research/equipping-agents-for-the-real-world-with-agent-skills) und [Skill Authoring Best Practices](https://platform.claude.com/docs/en/agents-and-tools/agent-skills/best-practices)
+		- Anthropic: [Equipping agents for the real world with Agent Skills](https://www.anthropic.com/research/equipping-agents-for-the-real-world-with-agent-skills) und [Skill Authoring Best Practices](https://platform.claude.com/docs/en/agents-and-tools/agent-skills/best-practices)
 - Vibe Coding:
 	- Wegbereiter:
 		- Begriff: [Andrej Karpathy](https://x.com/karpathy/status/1886192184808149383) (Feb. 2025)
