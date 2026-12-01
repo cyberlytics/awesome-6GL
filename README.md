@@ -43,188 +43,191 @@ Dies ist sowohl eine Tool-Sammlung als auch ein digitaler Ressourcen-Pool mit ko
 
 ## Prelude
 
-* Eingangsqualifikation: Was ist Vibe Coding?
+- Eingangsqualifikation: Was ist Vibe Coding?
 
-  * Einstieg für Nicht-Informatiker: Webartikel [Vibe Coding: Der größte Durchbruch für nicht-technische Gründer](https://blink.new/de/blog/vibe-coding-for-non-technical-founders) von Blink (Disclosure: Blink verkauft einen GenAI-App-Builder)
-  * Einstieg für Informatiker: Video [Software Is Changing (Again)](https://www.youtube.com/watch?v=LCEmiRjPEtQ) (Juni 2025) von Andrey Karpathy
-  * [Begriffsbildung](https://x.com/karpathy/status/1886192184808149383) durch Andrey Karpathy im Februar 2025
-  * Gegenkonzept zum Vibe Coding: [Ape Coding](https://rsaksida.com/blog/ape-coding/)
+  - Einstieg für Nicht-Informatiker: Webartikel [Vibe Coding: Der größte Durchbruch für nicht-technische Gründer](https://blink.new/de/blog/vibe-coding-for-non-technical-founders) von Blink (Disclosure: Blink verkauft einen GenAI-App-Builder)
+  - Einstieg für Informatiker: Video [Software Is Changing (Again)](https://www.youtube.com/watch?v=LCEmiRjPEtQ) (Juni 2025) von Andrey Karpathy
+  - [Begriffsbildung](https://x.com/karpathy/status/1886192184808149383) durch Andrey Karpathy im Februar 2025
+  - Gegenkonzept zum Vibe Coding: [Ape Coding](https://rsaksida.com/blog/ape-coding/)
 
-* Agentic Engineering vs. Vibe Coding?
+- Agentic Engineering vs. Vibe Coding?
 
-  * Beides zu 80 bis 96% derselbe Werkzeug-Baukasten und Methodenkoffer: Thoughtworks [What is an AI agent harness? A practical guide](https://www.thoughtworks.com/en-de/insights/blog/machine-learning-and-ai/ai-agent-harness)
-    * AI Agent = LLM + Harness = **Brain** + Tool that gives it the environment and ability to **act**
-    * Agent Loop = the model proposes, the harness disposes
-    * KI-progressives Mindset ⭐: "We build a software factory that builds the product. We do not build the product."
-  * Unterschied (vereinfacht):
-    * Vibe Coding: Ein technischer Kontrollverlust ist ggf. kalkuliertes Risiko. Qualität ist abgeschwächtes Ziel.
-    * Agentic Engineering: Technischer Kontrollverlust sollte ausgeschlossen sein. Qualität ist dediziertes Ziel.
+  - Beides zu 80 bis 96% derselbe Werkzeug-Baukasten und Methodenkoffer: Thoughtworks [What is an AI agent harness? A practical guide](https://www.thoughtworks.com/en-de/insights/blog/machine-learning-and-ai/ai-agent-harness)
+    - AI Agent = LLM + Harness = **Brain** + Tool that gives it the environment and ability to **act**
+    - Agent Loop = the model proposes, the harness disposes
+    - KI-progressives Mindset ⭐: "We build a software factory that builds the product. We do not build the product."
+  - Unterschied (vereinfacht):
+    - Vibe Coding: Ein technischer Kontrollverlust ist ggf. kalkuliertes Risiko. Qualität ist abgeschwächtes Ziel.
+    - Agentic Engineering: Technischer Kontrollverlust sollte ausgeschlossen sein. Qualität ist dediziertes Ziel.
 
-* **Programmiersprachengenerationen**
+- **Programmiersprachengenerationen**
 
   Kennt ihr die Entwicklung von **[1GL bis 5GL](https://en.wikipedia.org/wiki/Programming_language_generations)**? ⭐
 
-  * 4GL (deklarativ) und 5GL (logikbasiert) wurden nie ein Massenphänomen und haben 3GL-Hochsprachen nicht verdrängt.
-  * Uncle Bobs Vortrag **„[The Future of Programming](https://www.youtube.com/watch?v=ecIWPzGEbFc)“** ⭐ ist hierzu weiterhin relevant!
-  * Interessanterweise hatte bereits [Dijkstra über Natural Language Programming](https://www.cs.utexas.edu/~EWD/transcriptions/EWD06xx/EWD667.html) ⭐ nachgedacht, aber ausnahmsweise irrte er sich hierzu. Allerdings hatte die breite Öffentlichkeit die Fähigkeiten von großen Sprachmodellen vor November 2022 nicht für möglich gehalten.
-  * Weitere Disruptionen in der Informmatik-Historie: [O'Reilly Artikel](https://www.oreilly.com/radar/where-are-the-killer-apps-of-ai/)
+  - 4GL (deklarativ) und 5GL (logikbasiert) wurden nie ein Massenphänomen und haben 3GL-Hochsprachen nicht verdrängt.
+  - Uncle Bobs Vortrag **„[The Future of Programming](https://www.youtube.com/watch?v=ecIWPzGEbFc)“** ⭐ ist hierzu weiterhin relevant!
+  - Interessanterweise hatte bereits [Dijkstra über Natural Language Programming](https://www.cs.utexas.edu/~EWD/transcriptions/EWD06xx/EWD667.html) ⭐ nachgedacht, aber ausnahmsweise irrte er sich hierzu. Allerdings hatte die breite Öffentlichkeit die Fähigkeiten von großen Sprachmodellen vor November 2022 nicht für möglich gehalten.
+  - Weitere Disruptionen in der Informmatik-Historie: [O'Reilly Artikel](https://www.oreilly.com/radar/where-are-the-killer-apps-of-ai/)
 
-* **Vibe-Coding-Anpassungsstörungen?**
+- **Vibe-Coding-Anpassungsstörungen?**
 
   Die [aktuelle Zerrissenheit](https://writer.com/blog/enterprise-ai-adoption-survey-results-press-release/) erinnert an frühere Paradigmenwechsel:
 
-  * Der Fortran Compiler von John Backus et al. wurde von vielen 50er-Jahre-Programmierer vehement abgelehnt, die manuelle Verwaltung von CPU-Registern, Speicheradressen und Mechanismen auf Bit-Ebene wurde auf eine Weise verteidigt, die uns heute unvorstellbar ist. Fortrans Hochsprachen-Compiler wurde als Demokratisierung der Computertechnik angefeindet bzw. gefeiert.
-  * Dijkstra wurde nicht nur für „[GOTO considered harmful](https://www.perplexity.ai/search/new?q=Wurde+Dijkstra+nicht+nur+gefeiert+für+%22Goto+considered+harmful%22+sondern+auch+angefeindet%3F+Wie+kontrovers+war+die+Modernisierung+zu+seiner+Zeit%3F)“ gefeiert, sondern auch kontrovers diskutiert.
-  * GOTO war nicht „falsch“, sondern Teil des 2GL-Programmierstils. Structured Programming und 3GL haben es lediglich im Mainstream verdrängt.
-  * Ähnlich dürfte es mit 6GL-Techniken laufen.
+  - Der Fortran Compiler von John Backus et al. wurde von vielen 50er-Jahre-Programmierer vehement abgelehnt, die manuelle Verwaltung von CPU-Registern, Speicheradressen und Mechanismen auf Bit-Ebene wurde auf eine Weise verteidigt, die uns heute unvorstellbar ist. Fortrans Hochsprachen-Compiler wurde als Demokratisierung der Computertechnik angefeindet bzw. gefeiert.
+  - Dijkstra wurde nicht nur für „[GOTO considered harmful](https://www.perplexity.ai/search/new?q=Wurde+Dijkstra+nicht+nur+gefeiert+für+%22Goto+considered+harmful%22+sondern+auch+angefeindet%3F+Wie+kontrovers+war+die+Modernisierung+zu+seiner+Zeit%3F)“ gefeiert, sondern auch kontrovers diskutiert.
+  - GOTO war nicht „falsch“, sondern Teil des 2GL-Programmierstils. Structured Programming und 3GL haben es lediglich im Mainstream verdrängt.
+  - Ähnlich dürfte es mit 6GL-Techniken laufen.
 
   Nebenbemerkung: GOTO wird beispielsweise im Linux-Kernel weiterhin intensiv für Cleanup- und Error-Handling-Muster verwendet; ein Grund könnte allerdings sein, dass sich bessere Alternativen wie ein [defer-Konstrukt](https://www.open-std.org/JTC1/SC22/WG14/www/docs/n3734.pdf) noch 2025 im C-Standardisierungsprozess befinden.
 
-* **Vibe Coding als 6GL**
+- **Vibe Coding als 6GL**
 
   Vibe Coding kann als **6GL (Sixth-Generation Programming Language)** i.S.v. **Natural Language Programming** bzw. **Spec-Driven Development** verstanden werden.
-  * 3GL-Programmierer beherrschen heute meist weder 2GL (Assembly) noch 1GL (Maschinensprache) im Alltag.
-  * Jede neue Abstraktion erzeugt eine neue Generation von Entwicklern.
-  * **6GL wird die 3GL nicht „ersetzen“, sondern die nächste dominante Abstraktionsebene bilden.** ⭐
+  - 3GL-Programmierer beherrschen heute meist weder 2GL (Assembly) noch 1GL (Maschinensprache) im Alltag.
+  - Jede neue Abstraktion erzeugt eine neue Generation von Entwicklern.
+  - **6GL wird die 3GL nicht „ersetzen“, sondern die nächste dominante Abstraktionsebene bilden.** ⭐
 
-* **[AI Exposure](https://www.aiexposure.org/)** misst (Messgrößen u.a. per [OECD](https://www.oecd.org/en/publications/2026/05/the-oecd-ai-exposure-measure_489cfd42.html)), inwieweit künstliche Intelligenz Aufgaben innerhalb eines bestimmten Berufsbereichs unterstützen oder automatisieren kann. (Glauben Sie aber nicht, dass Informatiker durch GenAI überflüssig werden!)
-  * Artverwandt zur Informatik: [AI Exposure auf Mathematik](https://teorth.github.io/tao-web/slides/math-2-0-caltech-2026.pdf) (= Terence Tao in his own words)
+- **[AI Exposure](https://www.aiexposure.org/)** misst (Messgrößen u.a. per [OECD](https://www.oecd.org/en/publications/2026/05/the-oecd-ai-exposure-measure_489cfd42.html)), inwieweit künstliche Intelligenz Aufgaben innerhalb eines bestimmten Berufsbereichs unterstützen oder automatisieren kann. (Glauben Sie aber nicht, dass Informatiker durch GenAI überflüssig werden!)
+  - AI Exposure vs. Informatik: bspw. [Reclaiming Software Engineering as the Enabling Technology for the Digital Age](https://dl.acm.org/doi/10.1145/3793657.3793878)
+  - AI Exposure vs. Mathematik: bspw. [Terence Tao](https://teorth.github.io/tao-web/slides/math-2-0-caltech-2026.pdf) in his own words
+  - AI Exposure vs. Bildung/Hochschullehre (Ist Bildung noch etwas wert? Lohnt sich ein Studium?): Positionspapier [Intellektuelle Souveränität: Empfehlungen für die Hochschulbildung in Zeiten von generativer KI](https://www.wissenschaftsrat.de/download/2026/3319-26.pdf) ([kurz](https://www.wissenschaftsrat.de/download/2026/3319-26_K.pdf)) des deutschen Wissenschaftsrat
 
-* [Doomer/Gloomer/Bloomer/Zoomer](https://www.daveduarte.net/blog/doomers-gloomers-bloomers-and-zoomers)
-  * Begriffsherkunft: [Reid Hoffman](https://www.amazon.com/Superagency-Could-Possibly-Right-Future-ebook/dp/B0D886ZQHY)
-  * Reflektierte Doomer am Beispiel Geoffrey Hinton: [in eigenen Worten](https://www.theatlantic.com/podcasts/2026/09/what-the-godfather-of-ai-thinks-we-should-do/688748/)
+- [Doomer/Gloomer/Bloomer/Zoomer](https://www.daveduarte.net/blog/doomers-gloomers-bloomers-and-zoomers)
+  - Begriffsherkunft: [Reid Hoffman](https://www.amazon.com/Superagency-Could-Possibly-Right-Future-ebook/dp/B0D886ZQHY)
+  - Reflektierte Doomer am Beispiel Geoffrey Hinton: [in eigenen Worten](https://www.theatlantic.com/podcasts/2026/09/what-the-godfather-of-ai-thinks-we-should-do/688748/)
 
 ## Agentic Engineering Manifest
 
 \[ aka: Die (merkfähigen) 10 Gebote nach Neumann \]
 
 0. **„KI macht nicht deine Arbeit, sie multipliziert deine Denkqualität.“**
-	* (Ein Grundprinzip, daher als 0. Eintrag vorangestellt. Informatikerhumor: Beginne den Index bei 0 und bringe „heimlich“ ein 11. Gebot unter.)
-	* Im Positiven: KI verstärkt Klarheit, Struktur und Qualität deiner Vorgaben.
-	* Im Negativen: Human Slop → AI Slop (dt. „Müll rein, Müll raus, nur schneller.“ sowie Engineering-Variante: „Vibe Coding: Where 2 engineers can now create the tech debt of at least 50 engineers.“)
-	* **Nebengesetz:** „KI skaliert nicht nur Produktivität, sie skaliert auch schlechte Entscheidungen.“
+	- (Ein Grundprinzip, daher als 0. Eintrag vorangestellt. Informatikerhumor: Beginne den Index bei 0 und bringe „heimlich“ ein 11. Gebot unter.)
+	- Im Positiven: KI verstärkt Klarheit, Struktur und Qualität deiner Vorgaben.
+	- Im Negativen: Human Slop → AI Slop (dt. „Müll rein, Müll raus, nur schneller.“ sowie Engineering-Variante: „Vibe Coding: Where 2 engineers can now create the tech debt of at least 50 engineers.“)
+	- **Nebengesetz:** „KI skaliert nicht nur Produktivität, sie skaliert auch schlechte Entscheidungen.“
 
 1. **„Es liegt stets am Prompt.“**
-	* (Als provokantes 1. Gebot notwendig, insbesondere für Einsteiger.)
-	* Disclaimer: Obwohl Modellgrenzen existieren, Tooling existiert, Kontext existiert, Retrieval existiert, System Prompts existieren.
-	* **Prompt Engineering** ist ein kontinuierlicher Optimierungsprozess aus Hypothese, Test und Verbesserung.
-	* Wichtig: Der **Mensch** verantwortet schlechte Fragen/Aufgaben und schlechte Ergebnisse, nicht das Modell.
-	* **Nebengesetz:** „‚eh klar‘ Annahmen des Menschen sind für das Modell weder automatisch bekannt noch Teil des Auftrags.“
+	- (Als provokantes 1. Gebot notwendig, insbesondere für Einsteiger.)
+	- Disclaimer: Obwohl Modellgrenzen existieren, Tooling existiert, Kontext existiert, Retrieval existiert, System Prompts existieren.
+	- **Prompt Engineering** ist ein kontinuierlicher Optimierungsprozess aus Hypothese, Test und Verbesserung.
+	- Wichtig: Der **Mensch** verantwortet schlechte Fragen/Aufgaben und schlechte Ergebnisse, nicht das Modell.
+	- **Nebengesetz:** „‚eh klar‘ Annahmen des Menschen sind für das Modell weder automatisch bekannt noch Teil des Auftrags.“
 
 2. **„Context is King.“**
-	* Hintergrund: Schlechte Ergebnisse entstehen meist durch fehlenden, falschen oder unstrukturierten Kontext.
-	* **[Context Engineering](https://www.covasant.com/glossary-of-agentic-ai/context-engineering)** umfasst neben dem Prompt zusätzlich die System Instructions, Beispiele, Daten, Tools und Regeln sowie den Gesprächsverlauf aus Prompt-Verlauf und Ergebnis-Verlauf.
-	* Nochmal: Der **Mensch** verantwortet schlechten Kontext und schlechte Ergebnisse, nicht das Modell.
-	* **Nebengesetz**: „Hochwertiger Kontext ist teuer: Daten müssen erzeugt, kuratiert und gepflegt werden.“
+	- Hintergrund: Schlechte Ergebnisse entstehen meist durch fehlenden, falschen oder unstrukturierten Kontext.
+	- **[Context Engineering](https://www.covasant.com/glossary-of-agentic-ai/context-engineering)** umfasst neben dem Prompt zusätzlich die System Instructions, Beispiele, Daten, Tools und Regeln sowie den Gesprächsverlauf aus Prompt-Verlauf und Ergebnis-Verlauf.
+	- Nochmal: Der **Mensch** verantwortet schlechten Kontext und schlechte Ergebnisse, nicht das Modell.
+	- **Nebengesetz**: „Hochwertiger Kontext ist teuer: Daten müssen erzeugt, kuratiert und gepflegt werden.“
 
 3. **„System Prompt vor Modellwahl.“**
-	* In derselben Modellklasse und -generation dominiert häufig der [System Prompt](https://github.com/asgeirtj/system_prompts_leaks) die Ergebnisqualität.
-	* Ein Modell ohne System Design ist nur Rohintelligenz: Das System definiert (ggf. „orchestriert“) das Verhalten, nicht das Modell allein.
-	* Abgrenzung: Nur Foundation Model Provider konkurrieren primär über Modellqualität und Benchmarks, das allerdings lautstark.
-	* Wichtig: Ein durchschnittliches Modell mit gutem System Design kann ein besseres Modell mit schlechtem Kontext schlagen. (vgl. „Modelmaxxing“, u.a. als Gegenkonzept zu „Tokenmaxxing“)
-	* **Nebengesetz:** „Modellqualität ≠ Systemqualität“
+	- In derselben Modellklasse und -generation dominiert häufig der [System Prompt](https://github.com/asgeirtj/system_prompts_leaks) die Ergebnisqualität.
+	- Ein Modell ohne System Design ist nur Rohintelligenz: Das System definiert (ggf. „orchestriert“) das Verhalten, nicht das Modell allein.
+	- Abgrenzung: Nur Foundation Model Provider konkurrieren primär über Modellqualität und Benchmarks, das allerdings lautstark.
+	- Wichtig: Ein durchschnittliches Modell mit gutem System Design kann ein besseres Modell mit schlechtem Kontext schlagen. (vgl. „Modelmaxxing“, u.a. als Gegenkonzept zu „Tokenmaxxing“)
+	- **Nebengesetz:** „Modellqualität ≠ Systemqualität“
 
 4. **„Sprachmodelle lieben Rollenspiele.“**
-	* Eine definierte Rolle verändert Perspektive, Verhalten und Prioritäten des Modells, denn Rollen definieren Bewertungsmaßstäbe.
-	* Wichtig: Methoden wie **[Role Prompting](https://learnprompting.org/docs/advanced/zero_shot/role_prompting)** („Act as ...“) und **Meta Prompting** („Act as a Prompt Engineer ...“) sollten von KI-Benutzern früh ritualisiert werden.
-	* **Nebengesetz:** „Die Frage ‚Wer soll denken?‘ ist oft wichtiger als ‚Was soll gedacht werden?‘“
+	- Eine definierte Rolle verändert Perspektive, Verhalten und Prioritäten des Modells, denn Rollen definieren Bewertungsmaßstäbe.
+	- Wichtig: Methoden wie **[Role Prompting](https://learnprompting.org/docs/advanced/zero_shot/role_prompting)** („Act as ...“) und **Meta Prompting** („Act as a Prompt Engineer ...“) sollten von KI-Benutzern früh ritualisiert werden.
+	- **Nebengesetz:** „Die Frage ‚Wer soll denken?‘ ist oft wichtiger als ‚Was soll gedacht werden?‘“
 
 5. **„Format ist Funktion.“**
-	* Das gewünschte Ausgabeformat bestimmt maßgeblich die Nutzbarkeit des Ergebnisses.
-	* Wichtig: Methoden wie **Output Priming** sollten von KI-Benutzern früh ritualisiert werden.
-	* **Nebengesetz:** „Outputqualität folgt Inputstruktur.“
+	- Das gewünschte Ausgabeformat bestimmt maßgeblich die Nutzbarkeit des Ergebnisses.
+	- Wichtig: Methoden wie **Output Priming** sollten von KI-Benutzern früh ritualisiert werden.
+	- **Nebengesetz:** „Outputqualität folgt Inputstruktur.“
 
 6. **„Kontext ist eine Ressource mit Budget.“**
-	* Hintergrund: (1) Kontext verbraucht Tokens und Tokens sind – je nach Abonnement und Modell – durch Budgets (z. B. Wochenbudget, Tagesbudget oder Cool-down-Mechanismen) begrenzt. (2) Das LLM-Kontextfenster ist ebenfalls begrenzt: Es wird sowohl durch den Eingabetext als auch durch die Ausgabe des Modells belegt.
-	* Kontext ist die Arbeitsumgebung des Modells.
-	* Wichtig: Mehr Kontext bedeutet nicht automatisch besseren Kontext. (Werkzeug: bspw. [Graphify](https://graphify.net/) zur Token-Ökonomie per Knowledge Graph)
-	* **Nebengesetz:** „Der beste Kontext ist nicht der vollständigste, sondern der relevanteste.“
+	- Hintergrund: (1) Kontext verbraucht Tokens und Tokens sind – je nach Abonnement und Modell – durch Budgets (z. B. Wochenbudget, Tagesbudget oder Cool-down-Mechanismen) begrenzt. (2) Das LLM-Kontextfenster ist ebenfalls begrenzt: Es wird sowohl durch den Eingabetext als auch durch die Ausgabe des Modells belegt.
+	- Kontext ist die Arbeitsumgebung des Modells.
+	- Wichtig: Mehr Kontext bedeutet nicht automatisch besseren Kontext. (Werkzeug: bspw. [Graphify](https://graphify.net/) zur Token-Ökonomie per Knowledge Graph)
+	- **Nebengesetz:** „Der beste Kontext ist nicht der vollständigste, sondern der relevanteste.“
 
 7. **„Skills sind Bausteine agentischer Software.“**
-	* Hintergrund: Agent Skills sind als [SKILL.md technisch normiert](https://agentskills.io/specification) und bilden ein eigenes Ökosystem.
-	* Der Wettbewerb verschiebt sich von der Implementierung einzelner Funktionen zur Gestaltung wiederverwendbarer Fähigkeiten.
-	* Im Agentic Programming kapseln **Skills** wiederholbare Entscheidungslogik, Engineering-Prinzipien und technische Umsetzungsmuster.
-	* **Nebengesetz:** „Modelle denken, Werkzeuge handeln.“ (Skills erweitern die [Agent Harness](https://www.thoughtworks.com/en-de/insights/blog/machine-learning-and-ai/ai-agent-harness))
+	- Hintergrund: Agent Skills sind als [SKILL.md technisch normiert](https://agentskills.io/specification) und bilden ein eigenes Ökosystem.
+	- Der Wettbewerb verschiebt sich von der Implementierung einzelner Funktionen zur Gestaltung wiederverwendbarer Fähigkeiten.
+	- Im Agentic Programming kapseln **Skills** wiederholbare Entscheidungslogik, Engineering-Prinzipien und technische Umsetzungsmuster.
+	- **Nebengesetz:** „Modelle denken, Werkzeuge handeln.“ (Skills erweitern die [Agent Harness](https://www.thoughtworks.com/en-de/insights/blog/machine-learning-and-ai/ai-agent-harness))
 
 8.	**„Spezifikation ist die neue Implementierung.“**
-	* In der Agenten-Ära wird fachliche und technische Expertise per GenAI zu Software.
-	* Entscheidend ist die **zusätzliche** Kompetenz, KI-Systeme zielgerichtet zu orchestrieren.
-	* Auf Software-Technik-Ebene verschiebt sich der Schwerpunkt: weniger direkte Syntaxarbeit, mehr Spezifikation, Architektur, Verständnis und Kontrolle.
-	* Disclaimer: Auch Hochsprachen-Code ist letztlich „nur“ eine Spezifikation! Erst Compiler, Laufzeitumgebung, Bibliotheken und die Zielplattform formen daraus ein ausführbares System.
-	* **Nebengesetz:** „Die nächste Generation von Software wird nicht geschrieben - sie wird beschrieben.“
+	- In der Agenten-Ära wird fachliche und technische Expertise per GenAI zu Software.
+	- Entscheidend ist die **zusätzliche** Kompetenz, KI-Systeme zielgerichtet zu orchestrieren.
+	- Auf Software-Technik-Ebene verschiebt sich der Schwerpunkt: weniger direkte Syntaxarbeit, mehr Spezifikation, Architektur, Verständnis und Kontrolle.
+	- Disclaimer: Auch Hochsprachen-Code ist letztlich „nur“ eine Spezifikation! Erst Compiler, Laufzeitumgebung, Bibliotheken und die Zielplattform formen daraus ein ausführbares System.
+	- **Nebengesetz:** „Die nächste Generation von Software wird nicht geschrieben - sie wird beschrieben.“
 
 9.	**„Iteration schlägt Perfektion.“**
-	* Prompting ist Exploration. Gute Ergebnisse entstehen selten im ersten Versuch.
-	* Wichtig: Prompt Engineering folgt einem wissenschaftlichen Zyklus aus **Hypothese, Experiment, Evaluation und Iteration**.
-	* Wann endet der Zyklus? Wenn die Antwort die definierten Qualitätskriterien für den jeweiligen Anwendungsfall erfüllt oder bei **abnehmendem Grenznutzen** weiterer Iterationen, d. h., wenn zusätzliche Versuche keinen wesentlichen Erkenntnis- oder Qualitätsgewinn mehr liefern.
-	* Wissenschaftliche Erkenntnis ist grundsätzlich vorläufig: Eine Hypothese gilt so lange, bis sie durch eine andere mit höherer **Erklärungsleistung** (oder Prognosekraft) ersetzt wird. Dasselbe gilt für Prompt und Kontext: sie werden nicht „wahr“, sondern durch bessere Varianten abgelöst.
-	* **Nebengesetz:** „Jede LLM-Antwort ist eine Hypothese. LLMs erzeugen Antworten auf Grundlage von Wahrscheinlichkeiten, nicht von Gewissheit.“
+	- Prompting ist Exploration. Gute Ergebnisse entstehen selten im ersten Versuch.
+	- Wichtig: Prompt Engineering folgt einem wissenschaftlichen Zyklus aus **Hypothese, Experiment, Evaluation und Iteration**.
+	- Wann endet der Zyklus? Wenn die Antwort die definierten Qualitätskriterien für den jeweiligen Anwendungsfall erfüllt oder bei **abnehmendem Grenznutzen** weiterer Iterationen, d. h., wenn zusätzliche Versuche keinen wesentlichen Erkenntnis- oder Qualitätsgewinn mehr liefern.
+	- Wissenschaftliche Erkenntnis ist grundsätzlich vorläufig: Eine Hypothese gilt so lange, bis sie durch eine andere mit höherer **Erklärungsleistung** (oder Prognosekraft) ersetzt wird. Dasselbe gilt für Prompt und Kontext: sie werden nicht „wahr“, sondern durch bessere Varianten abgelöst.
+	- **Nebengesetz:** „Jede LLM-Antwort ist eine Hypothese. LLMs erzeugen Antworten auf Grundlage von Wahrscheinlichkeiten, nicht von Gewissheit.“
 
 10.	**„Agentic Engineering ist anspruchsvolle Informatik.“**
-	* Benötigt werden methodische und technische Full-Stack-Kompetenzen: "We build a software factory that builds the product. We do not build the product."
-	* Disclaimer: Der Definition nach handelt es sich bei einem **Informationssystem** schon immer um ein **Mensch-/Aufgabe-/Technik-System**.
-	* Dies widerspricht der häufigen Fehlannahme „Jetzt kann jeder Software bauen.“ (Was allerdings jetzt jeder kann ist „[Prompt-and-Pray](https://www.forbes.com/councils/forbestechcouncil/2025/05/06/beyond-prompt-and-pray-why-structured-automation-is-the-future-of-enterprise-ai/)“)
-	* Für einfache Anwendungen genügen Low-Code-Ansätze, aber komplexe Software-Anwendungen bleiben eine Engineering-Disziplin.
+	- Benötigt werden methodische und technische Full-Stack-Kompetenzen: "We build a software factory that builds the product. We do not build the product."
+	- Disclaimer: Der Definition nach handelt es sich bei einem **Informationssystem** schon immer um ein **Mensch-/Aufgabe-/Technik-System**.
+	- Dies widerspricht der häufigen Fehlannahme „Jetzt kann jeder Software bauen.“ (Was allerdings jetzt jeder kann ist „[Prompt-and-Pray](https://www.forbes.com/councils/forbestechcouncil/2025/05/06/beyond-prompt-and-pray-why-structured-automation-is-the-future-of-enterprise-ai/)“)
+	- Für einfache Anwendungen genügen Low-Code-Ansätze, aber komplexe Software-Anwendungen bleiben eine Engineering-Disziplin.
 
 ### Prompt-and-Pray Disclaimer
 
-* Deutungshoheit von „Vibe Coding“ umstritten:
+- Deutungshoheit von „Vibe Coding“ umstritten:
   1) Ursprünglich: Einsatz von LLMs zur KI-gestützten Programmierung durch gelernte Informatiker
   2) Meme-Verselbstständigung: AI-Code-Generierung durch Personen ohne technischen Hintergrund, also Informatik-Laien
 
-* **Im engeren Sinn** basiert die Begriffsbildung von „Prompt-and-Pray“ auf Alan Nichol, CTO of Rasa
-  * Die Bedeutung wird im Forbes-Artikel [Beyond Prompt-And-Pray: Why Structured Automation Is The Future Of Enterprise AI](https://www.forbes.com/councils/forbestechcouncil/2025/05/06/beyond-prompt-and-pray-why-structured-automation-is-the-future-of-enterprise-ai/) zusammengefasst
-  * TL;DR: „Business logic is embedded entirely in LLM prompts, with developers hoping the model will consistently follow instructions. This approach creates fundamentally **unreliable** systems.“
+- **Im engeren Sinn** basiert die Begriffsbildung von „Prompt-and-Pray“ auf Alan Nichol, CTO of Rasa
+  - Die Bedeutung wird im Forbes-Artikel [Beyond Prompt-And-Pray: Why Structured Automation Is The Future Of Enterprise AI](https://www.forbes.com/councils/forbestechcouncil/2025/05/06/beyond-prompt-and-pray-why-structured-automation-is-the-future-of-enterprise-ai/) zusammengefasst
+  - TL;DR: „Business logic is embedded entirely in LLM prompts, with developers hoping the model will consistently follow instructions. This approach creates fundamentally **unreliable** systems.“
 
-* **Im weitesten Sinn** meint „Prompt-and-Pray“ (leicht überspitzt) mittlerweile ein naives Vibe Coding, entweder durch Laien oder durch naive Programmierer ohne Agentic-Engineering-Kompetenz
-  * Das metaphorische Gebet wird i.d.R. problemlos „erhöhrt“ bei SW-Prototypen mit (1) geringem fachlichen Umfang, (2) wenigen externen Abhängigkeiten und (3) konventioneller und homogener Technik
-  * Viele Vibe Coding Live-Demos bewegen sich in einem solchen Sweet-Spot und erhaschen mit erfolgreichem Prompt-and-Pray bei unkritischem Publikum leicht einen Wow-Effekt
-  * Viele Live-Demos sind hochgradig orchestriert und technisches Marketing
-    * vgl. [Technologie-Evangelismus](https://de.wikipedia.org/wiki/Technology_Evangelist) der 2010er in moderner, subtilerer Form
-    * [Survivorship Bias](https://thedecisionlab.com/biases/survivorship-bias): successful subgroup is mistaken as the entire group, due to the invisibility of the failure subgroup
-    * Glaube keiner Live-Demo, die du nicht selbst nachstellen konntest, mit leichter Derivation.
+- **Im weitesten Sinn** meint „Prompt-and-Pray“ (leicht überspitzt) mittlerweile ein naives Vibe Coding, entweder durch Laien oder durch naive Programmierer ohne Agentic-Engineering-Kompetenz
+  - Das metaphorische Gebet wird i.d.R. problemlos „erhöhrt“ bei SW-Prototypen mit (1) geringem fachlichen Umfang, (2) wenigen externen Abhängigkeiten und (3) konventioneller und homogener Technik
+  - Viele Vibe Coding Live-Demos bewegen sich in einem solchen Sweet-Spot und erhaschen mit erfolgreichem Prompt-and-Pray bei unkritischem Publikum leicht einen Wow-Effekt
+  - Viele Live-Demos sind hochgradig orchestriert und technisches Marketing
+    - vgl. [Technologie-Evangelismus](https://de.wikipedia.org/wiki/Technology_Evangelist) der 2010er in moderner, subtilerer Form
+    - [Survivorship Bias](https://thedecisionlab.com/biases/survivorship-bias): successful subgroup is mistaken as the entire group, due to the invisibility of the failure subgroup
+    - Glaube keiner Live-Demo, die du nicht selbst nachstellen konntest, mit leichter Derivation.
 
 
-### Lernpfad Agentic Engineering
+## Lernpfad Agentic Engineering
 
-* (Davor: Prompt Engineering Methoden)
-* Erst: eine Subscription oder ein [lokales Ollama](https://martinfowler.com/articles/exploring-gen-ai/local-models-for-coding-factors.html).
-* Dann [CLAUDE.md/AGENTS.md](https://github.com/multica-ai/andrej-karpathy-skills/blob/main/CLAUDE.md).
-* Dann Skills, bpsw. [ECC](https://github.com/affaan-m/ecc)- oder [AAS](https://aaskills.tech/)-analog.
-* Dann All-In. (Mindset! AI-first. "We build a software factory that builds the product. We do not build the product.")
-* Dann die richtige Echokammer. (bspw. [Simon Willison](https://simonwillison.net/)!)
-* Dann 6GL aka [Natural Language Programming](https://www.cs.utexas.edu/~EWD/transcriptions/EWD06xx/EWD667.html) (Programmier-Ebene)
+- (Prämisse: **[Lernpfad Prompt Engineering](https://roadmap.sh/prompt-engineering)** ⭐, zumindest dessen Basics)
+- Erst: eine Subscription oder ein [lokales Ollama](https://martinfowler.com/articles/exploring-gen-ai/local-models-for-coding-factors.html).
+- Dann [CLAUDE.md/AGENTS.md](https://github.com/multica-ai/andrej-karpathy-skills/blob/main/CLAUDE.md).
+- Dann Skills, bspw. [ECC](https://github.com/affaan-m/ecc)- oder [AAS](https://aaskills.tech/)-analog.
+- Dann All-In. (Mindset! AI-first. "We build a software factory that builds the product. We do not build the product.")
+- Dann die richtige Echokammer. (bspw. [Simon Willison](https://simonwillison.net/)!)
+- Dann 6GL aka [Natural Language Programming](https://www.cs.utexas.edu/~EWD/transcriptions/EWD06xx/EWD667.html) (Programmier-Ebene)
 	- Andrej Karpathy betonte „agentic programming as a tool“, bei der Vibe-Coding-Begriffsbildung
-* Dann [Context Engineering](https://www.covasant.com/glossary-of-agentic-ai/context-engineering) bzw. [Harness Engineering](https://martinfowler.com/articles/harness-engineering.html)
+- Dann [Context Engineering](https://www.covasant.com/glossary-of-agentic-ai/context-engineering) bzw. [Harness Engineering](https://martinfowler.com/articles/harness-engineering.html)
 	- Weitere Infos: Siehe unten bei Lernmaterialien
 	- OBACHT: Wer operationalisiert Context Engineering: Der Mensch oder die Harness? Größtenteils die **Harness** bzw. **Skills** per **runtime curation of context** (auch **operational context engineering**: Tools, Skills, Retrieval, Memory, Compression, Isolation, Feedback // Beispiel: OpenGSD [context engineering per gsd-core](https://github.com/open-gsd/gsd-core/blob/next/docs/explanation/context-engineering.md)) und der Mensch sollte dem v.a. nicht im Weg stehen (**architectural context engineering**: Intent, Policies, Quality Criteria, Accountability)!
-Isolate subtasks
-* Dann Spec-Driven Development (SDD) aka Agentic Engineering (SW-Technik-Ebene)
+- Dann Spec-Driven Development (SDD) aka Agentic Engineering (SW-Technik-Ebene)
 	- SDD-Frameworks:
 		- Lean / Change-Centric: **[OpenSpec](https://openspec.dev/)** ⭐ (Delta-Specs `ADDED`/`MODIFIED`/`REMOVED`)
-		- Multi-Phase Orchestrators: **[OpenGSD](https://opengsd.net/)** ⭐ (65+ Commands, Wave-Execution & UAT), [spec-kit](https://github.com/github/spec-kit), [SpecDD](https://specdd.ai/)
+		- Multi-Phase Orchestrators: **[OpenGSD](https://www.google.com/search?q=https://github.com/opengsd/opengsd)** ⭐ (65+ Commands, Wave-Execution & UAT), [spec-kit](https://github.com/github/spec-kit), [SpecDD](https://specdd.ai/)
 		- Enterprise / Requirement-Centric: **[AI Unified Process](https://unifiedprocess.ai/)** ⭐, [AWS AI-DLC](https://github.com/awslabs/aidlc-workflows)
 	- Spec-Native Harnesses / Platforms:
 		- IDE Harness: [Kiro](https://kiro.dev/) (Agentic IDE mit nativen EARS-Specs)
 		- Spec-as-Source Plattform: [Tessl](https://tessl.io/) (Spec-Registry & Code-Generierung)
 	- Companion Tooling (Task- & Session-Memory, kein SDD-Framework):
 		- **[td](https://github.com/marcus/td/)** ⭐ (CLI Task-Management & Agent-Handoffs)
+- (Ausführlicherer **Lernpfad Agentic Engineering**? roadmap.sh [AI Agents](https://roadmap.sh/ai-agents))
 
 Vibe Coding Referenzprojekt für Einsteiger mit kleinen Projekten (ca. 1-wöchige SW-Prototypen)?
 
-* bspw. mein Modul Webanwendungsentwicklung, studentisches Team DeadLock: [CLAUDE.md](https://github.com/CycleByte/WAE-2026SS-TeamBlau-DeadLock/blob/main/CLAUDE.md) ⭐
+- bspw. mein Modul Webanwendungsentwicklung, studentisches Team DeadLock: [CLAUDE.md](https://github.com/CycleByte/WAE-2026SS-TeamBlau-DeadLock/blob/main/CLAUDE.md) ⭐
+
 
 ### Weitere Anmerkungen
 
-* **Welches Modell passt in meine Grafikkarte?** → Nutzt den **[VRAM Calculator](https://apxml.com/tools/vram-calculator)** ⭐
-  * (Wer die zugrunde liegenden Infos ebenfalls gelesen hat? Natürlich das freundliche Freibier-Frontier-Modell deiner Wahl, d.h. der Bot berät hierzu ebenfalls zuverlässig.)*
+- **Welches Modell passt in meine Grafikkarte?** → Nutzt den **[VRAM Calculator](https://apxml.com/tools/vram-calculator)** ⭐
+  - (Wer die zugrunde liegenden Infos ebenfalls gelesen hat? Natürlich das freundliche Freibier-Frontier-Modell deiner Wahl, d.h. der Bot berät hierzu ebenfalls zuverlässig.)*
 
-* **„DeepSeek als Alternative zu Claude Code oder GitHub Copilot?“ ist die falsche Fragestellung.**
+- **„DeepSeek als Alternative zu Claude Code oder GitHub Copilot?“ ist die falsche Fragestellung.**
   Die eigentliche Einordnung ist:
 
-  * **Frontier-Modelle**: 3T+ Parameter, typischerweise Cloud-Modelle der Big-Tech-Anbieter
-  * **Mid-Tier-Modelle**: lokal nutzbar mit sehr viel Speicher (z. B. 128+ GB RAM, etwa auf Geräten wie [NVIDIA DGX Spark](https://www.nvidia.com/de-de/products/workstations/dgx-spark/) oder [Ryzen AI 395-Systemen](https://frame.work/de/de/desktop))
-  * **Edge-Modelle**: abhängig von verfügbarer Hardware – von Desktop-GPUs bis Smartphones
+  - **Frontier-Modelle**: 3T+ Parameter, typischerweise Cloud-Modelle der Big-Tech-Anbieter
+  - **Mid-Tier-Modelle**: lokal nutzbar mit sehr viel Speicher (z. B. 128+ GB RAM, etwa auf Geräten wie [NVIDIA DGX Spark](https://www.nvidia.com/de-de/products/workstations/dgx-spark/) oder [Ryzen AI 395-Systemen](https://frame.work/de/de/desktop))
+  - **Edge-Modelle**: abhängig von verfügbarer Hardware – von Desktop-GPUs bis Smartphones
 
   NVIDIA DGX Spark bzw. Ryzen AI 395-Systemen könnte man entsprechend auch als **Premium-AI-Edge** bezeichnen.
 
@@ -234,12 +237,12 @@ Vibe Coding Referenzprojekt für Einsteiger mit kleinen Projekten (ca. 1-wöchig
   
   Weitere nennenswerte FOSS Open Weight Frontier-Modelle sind **[DeepSeek V4 pro](https://huggingface.co/deepseek-ai/DeepSeek-V4-Pro)** mit 1.6T (Non-Vision/rein Text) und **[Kimi K3](https://platform.kimi.ai/docs/guide/kimi-k3-quickstart)** mit 2.8T (Vision-fähig) sowie auch das etwas kleinere Z.ai [GLM](https://huggingface.co/zai-org) bspw. GLM 5.3 mit 753B (Non-Vision/rein Text) und das besagte [Mistral](https://huggingface.co/mistralai) bzpw. Le Chonk mit 1T (Vision-fähig). Mit "T" für deutsche Billionen. Kimi K3 belegt im nativen MXFP4-Format ca. 1½ TB an Speicherplatz und benötigt ein GPU-Cluster mit mindestens 1680GB VRAM. (Ab OpenAI GPT-3.5 sowie für alle Anthropic Claude-Modelle wurden keine offiziellen Anzahlen an Parametern mehr für die Cloud-Modelle der amerikanischen Big-Tech-Anbieter veröffentlicht.)
 
-* **Modelmaxxing als Kostenoptimierung**
+- **Modelmaxxing als Kostenoptimierung**
 
   Der bewusste Wechsel zwischen Modellklassen etabliert sich zunehmend als *modelmaxxing*:
 
-  * Planung mit einem High-End-Modell
-  * Implementierung mit einem günstigeren Mid-Tier-Modell
+  - Planung mit einem High-End-Modell
+  - Implementierung mit einem günstigeren Mid-Tier-Modell
 
   Gerade Studierende profitieren davon, weil Kosten eine zentrale Rolle spielen.
 
@@ -248,12 +251,19 @@ Vibe Coding Referenzprojekt für Einsteiger mit kleinen Projekten (ca. 1-wöchig
 
 Gutes Preis/Leistungsverhältnis:
 
-* Kostenlos?
+- Kostenlos?
+	- Für Studierende (und ggf. Lehrende)
+		- GitHub Copilot via [GitHub Student Developer Pack](https://education.github.com/pack)
+		- Google Gemini und agy/Antigravity via [Plus-Abo for Students](https://gemini.google/students/)
+		- Microsoft Copilot via [Student Advantage Benefit Program](https://www.microsoft.com/en/education/products/office) (am Bsp. [OTH-AW](https://www.oth-aw.de/hochschule/services/online-services/microsoft-produkte/))
 	- Für Wissenschaftler mit Zugriff auf nationale Forschungsinfrastruktur:
 		- BY: [FAU](https://hpc.fau.de/request-llm-api-key/#models) (Teil der BayernKI)
 		- DE: [GDWG](https://docs.hpc.gwdg.de/services/ai-services/chat-ai/models/index.html) oder Jülich [Blablador](https://blablador.fz-juelich.de/)
 		- OBACHT: Allerdings i.d.R. nur Mid-Tier-Modelle, keine Frontier-Modelle!
-* Preisgünstig?
+	- International:
+		- Anthropic [Claude Team Plan für Wissenschaftler](https://claude.com/de/programs/team-plan-for-scientists#pricing)
+		- [lmptfy](https://www.perplexity.ai/search/new?q=Welche+großen+LLM+anbieter+(Google%2C+Microsoft%2C+GitHub%2C+OpenAI%2C+Anthropic%2C+xAI%2C+Meta%2C+NVIdia)+haben+kostenlose+Angebote+für+(auch+deutsche)+Studierende+und%2Foder+Professoren+(Dozenten%2FWissenschaftler)%3F)
+- Preisgünstig?
 	- [Open Code Go](https://opencode.ai/de/go) Subscription (~€10/m)
 	- Internationale Subscriptions (bspw. indischen Ursprungs)
 		- Warnhinweis: [Ist die regionsübergreifende Weitergabe ein Verstoß gegen die Nutzungsbedingungen der Anbieter?](https://www.perplexity.ai/search/new?q=Beim+Kauf+internationaler+Subscriptions+(bspw.+indischen+Ursprungs)%3A+Ist+eine+reine+regionale+Umgehung+ein+Verstoß+gegen+deutsches+Recht%3F+Ist+es+ein+Verstoß+gegen+Googles+Nutzungsbedingungen%3F+Sind+Googles+Nutzungsbedingungen+in+Deutschland+in+der+bestehenden+Form+überhaupt+rechtswirksam%3F)
@@ -275,15 +285,6 @@ Exemplarische **Top-10-Liste** relevanter Slash-Commands, am Beispiel agy / anti
 | `/export`                 | Export the session to Antigravity 2.0 to continue in the GUI.                             |
 | `/schedule`               | Schedule loops, i.e. recurring cron-style runs, or one-time tasks up to 15 minutes ahead. |
 
-Nützliches pwsh Snippet für lokale Automatisierungen (exemplarisch für agy):
-```pwsh
-agy models |
-    Where-Object { $_.Trim() } |
-    ForEach-Object {
-        "`$Prompt | agy --model `"$($_)`" --dangerously-skip-permissions"
-    }
-```
-
 ## Agentic Education Manifest
 
 \[ aka: 10 nützliche Glaubenssätze nach Neumann \]
@@ -296,41 +297,47 @@ agy models |
 4. **„Kleine Schritte führen weiter als große Vorsätze.“** → Täglich 30 Minuten sind mehr wert als einmal im Monat zehn Stunden..
 5. **„Lerne nicht allein – viele kämpfen mit denselben Herausforderungen.“** → Austausch und Gemeinschaft helfen mehr als Einzelkämpfertum (Lerngruppen!)
 6. **„Suchmaschinen sind kein Ersatz für Verstehen – aber ein guter Anfang.“**
-    * Recherchieren ist eine Kompetenz, kein Trick!
-    * Obacht: Das Internet ist teils eine digitale Müllhalde. Und es ist sogar teils monströs.
-    * Wichtig: Quellen müssen bewertet, verglichen und kritisch hinterfragt werden.
+    - Recherchieren ist eine Kompetenz, kein Trick!
+    - Obacht: Das Internet ist teils eine digitale Müllhalde. Und es ist sogar teils monströs.
+    - Wichtig: Quellen müssen bewertet, verglichen und kritisch hinterfragt werden.
 7. **„Ein Chatbot als KI-Lerntutor ist kein Ersatz für Verstehen – aber ein guter Anfang.“** ⭐
-    * Prompting ist eine Kompetenz, kein Trick!
-    * Obacht: LLMs teils mit Halluzinationen und Bias / Recherche für Faktencheck weiterhin benötigt.
+    - Prompting ist eine Kompetenz, kein Trick!
+    - Obacht: LLMs teils mit Halluzinationen und Bias / Recherche für Faktencheck weiterhin benötigt.
 8. **„LLMs sind (auch) Musterlösungsgeneratoren.“** ⭐
-    * Das bloße Lesen einer Musterlösung ist passives Lernen, ohne substanzielle Retention Rate.
-    * Zur Erinnerung: Musterlösungen gab es schon immer – in Lehrbüchern, Vorlesungsskripten und Lösungssammlungen.
-    * Sprachmodelle erzeugen Musterlösungen schneller, individueller und dialogfähig.
-    * Wichtig: Ein LLM kann dir den Lösungsweg zeigen, aber nicht den Lernprozess abnehmen.
+    - Das bloße Lesen einer Musterlösung ist passives Lernen, ohne substanzielle Retention Rate.
+    - Zur Erinnerung: Musterlösungen gab es schon immer – in Lehrbüchern, Vorlesungsskripten und Lösungssammlungen.
+    - Sprachmodelle erzeugen Musterlösungen schneller, individueller und dialogfähig.
+    - Wichtig: Ein LLM kann dir den Lösungsweg zeigen, aber nicht den Lernprozess abnehmen.
 9. **„Wer anderen beim Lernen hilft, lernt selbst am tiefsten.“** → Wer etwas wirklich verstanden hat, kann es in eigenen Worten erklären.
-    * Referenz: [Feynman-Methode](https://karrierebibel.de/feynman-methode/)
+    - Referenz: [Feynman-Methode](https://karrierebibel.de/feynman-methode/)
 10. **„Bildung bedeutet, selbstständig denken zu können.“** ⭐
-    * Ziel des Lernens ist nicht das Sammeln von Fakten, sondern Urteilsfähigkeit.
-    * Wissen entfaltet seinen Wert erst durch Anwendung und kritisches Denken.
-    * Wichtig: Gute Bildung beantwortet nicht nur Fragen – sie erzeugt bessere Fragen.
-    * Nebengesetz: „Der größte Lernerfolg ist geistige Selbstständigkeit.“
+    - Ziel des Lernens ist nicht das Sammeln von Fakten, sondern Urteilsfähigkeit.
+    - Wissen entfaltet seinen Wert erst durch Anwendung und kritisches Denken.
+    - Wichtig: Gute Bildung beantwortet nicht nur Fragen – sie erzeugt bessere Fragen.
+    - Nebengesetz: „Der größte Lernerfolg ist geistige Selbstständigkeit.“
 
-### Lernpfad
+## Lernpfad Agentic Education
 
+- (Prämisse: **[Lernpfad Prompt Engineering](https://roadmap.sh/prompt-engineering)** ⭐, zumindest dessen Basics)
 - Erst: [Effektives Prompting in der Pädagogik](https://promptkatalog.eldshort.de/prompten.html)
 - Dann: Agentic Skill [mattpocock teach](https://www.skills.sh/mattpocock/skills/teach)
 - Dann: **[The Diamond Age](https://www.amazon.de/dp/0241953197/)** von Neal Stephenson (AI Learning Tutor: „Young Lady's Illustrated Primer: a Propædeutic Enchiridion“)
 
 ### Lernphilosophie
 
-* Talentmythos → Growth Mindset
-* Prüfungsorientierung → nachhaltiges Lernen
-* Fragen → aktive Wissenskonstruktion
-* Gewohnheiten → langfristige Entwicklung
-* Gemeinschaft → soziale Dimension
-* Informationskompetenz  → Recherche & Quellenkritik
-* KI-Kompetenz → Die Kunst Fragen zu stellen & kritischer KI-Einsatz
-* Lernkompetenz → Urteilsfähigkeit & Kritisches Denken
+- Talentmythos → Growth Mindset
+- Prüfungsorientierung → nachhaltiges Lernen
+- Fragen → aktive Wissenskonstruktion
+- Gewohnheiten → langfristige Entwicklung
+- Gemeinschaft → soziale Dimension
+- Informationskompetenz  → Recherche & Quellenkritik
+- KI-Kompetenz → Die Kunst Fragen zu stellen & kritischer KI-Einsatz
+- Lernkompetenz → Urteilsfähigkeit & Kritisches Denken
+
+### Hochschullehre vs. AI Exposure
+
+- DE: Wissenschaftsrat
+	- [Intellektuelle Souveränität: Empfehlungen für die Hochschulbildung in Zeiten von generativer KI](https://www.wissenschaftsrat.de/download/2026/3319-26.pdf) ([kurz](https://www.wissenschaftsrat.de/download/2026/3319-26_K.pdf))
 
 ## Lernmaterialien
 
@@ -381,8 +388,31 @@ agy models |
 			- Levels of authority: Root » System Prompt » Developer Prompt » User Prompt » Guideline Prompt » Message Prompt
 			- AI Agent Levels of Authority: Instruction Prompt » Message Prompt (however: agent instructions are also known as agent system prompt!)
 	- Weiterführende Quellen: roadmap.sh [Prompt Engineering](https://roadmap.sh/prompt-engineering), [Awesome Prompt Engineering](https://github.com/promptslab/Awesome-Prompt-Engineering) | reddit-Liste [Useful Prompt Engineering tools and resources](https://www.reddit.com/r/StableDiffusion/comments/xcrm4d/useful_prompt_engineering_tools_and_resources/) | lablab [AI Tutorials](https://lablab.ai/t) | [Awesome Text-to-Image](https://github.com/Yutong-Zhou-cv/Awesome-Text-to-Image)
+- Agentic Workflows
+	- Begriff & Einordnung: Umgangssprachlich AI Flows; präziser: KI-gestützte Multi-Step-Automatisierung, häufig umgesetzt über Low-Code-Plattformen (Visuelle Agent-Builder) oder Code-Frameworks.
+	- Wegbereiter: [Wirtschaftsinformatik](https://www.amazon.de/s?k=Wirtschaftsinformatik+Peter+Mertens) (Prozessmodellierung, EPK), RAD ([Rapid Application Development](https://github.com/cyberlytics/awesome-software-engineering-tools#rapid-application-development)), [Low-Code](https://github.com/cyberlytics/awesome-bdccai-tools#low-code--no-code)
+	- Fundament (Gemeinsamkeiten mit klassischem Low-Code):
+		- Deterministische Ablaufsteuerung (Trigger, Filter, Verzweigungen/`If`/`Switch`, Schleifen/`Loops`, Error-Workflows).
+		- Technische Integration via JSON-Datenstrukturen, REST-APIs und Webhooks.
+		- Betriebsanforderungen wie Kostenkontrolle, Monitoring, Datenschutz (DSGVO) und Governance.
+	- AI-spezifische Erweiterungen:
+		- Daten & Kontext: Verarbeitung unstrukturierter Daten (Text, Audio, PDF, Bilder) sowie Wissensanbindung via RAG (Chunking, Embeddings, Vektordatenbanken).
+		- Kognition & Autonomie: Prompt Chaining, dynamisches Routing und eigenständige Entscheidungsfindung (mit Restrisiko durch die Probabilistik von LLMs).
+		- Agenten-Kernbausteine: Nutzung externer Werkzeuge (Tool Use / Function Calling z.B. via MCP), Kurz- und Langzeitgedächtnis (Memory) sowie [AI-Low-Code-Bausteine](https://blog.n8n.io/ai-agentic-workflows/#key-components-of-ai-agentic-workflows).
+		- Sicherheit & Steuerung: Human-in-the-Loop (HITL) für kritische Freigaben, Guardrails und Token-/Latenz-Management.
+	- Architektur-Spektrum (Workflows vs. Agents):
+		- Prompt Chaining & Routing: Feste Pfade, bei denen das LLM nur Inhalte transformiert oder den nächsten Zweig wählt (vorhersagbar, gut wartbar).
+		- Autonome Agents: Das LLM plant selbstständig Schritte in einer Schleife (ReAct-Muster), bis ein Ziel erreicht ist (flexibel, aber schwerer zu debuggen).
+	- Referenzarchitektur und Best Practices:
+		- [AI agentic workflows: A practical guide for n8n automation](https://blog.n8n.io/ai-agentic-workflows/)
+		- [What You Need to Know Before Taking n8n to Production: 10 Rules from a Real Project](https://medium.com/@kadriyemacit/what-you-need-to-know-before-taking-n8n-to-production-10-rules-from-a-real-project-08eab3ec26d7)
+	- Blaupausen & Templates: [n8n Workflow Automation Templates](https://n8n.io/workflows/)
+	- Grenzen & Best Practices:
+	- Visuelle Builder stoßen bei komplexer Zustandsverwaltung (State), Versionierung (Git) und Testing schnell an Grenzen
+	- Artikel [I Built a 50-Node AI Pipeline in n8n. I Wouldn’t Do It Again.](https://medium.com/@danielschwartzer/i-built-a-50-node-ai-pipeline-in-n8n-i-wouldnt-do-it-again-a1b2d820ff30)
+	- Artikel [Why n8n Is No Longer Enough for AI Automation in 2026](https://growwstacks.com/blog/why-n8n-is-no-longer-enough-for-ai-automation)
 - Context Engineering bzw. Harness Engineering:
-	- Context Engineering: [Glossar/Einführung](https://www.covasant.com/glossary-of-agentic-ai/context-engineering) ([Bild](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4NzAgNDAwIiB3aWR0aD0iODcwIiBoZWlnaHQ9IjQwMCIgcm9sZT0iaW1nIiBhcmlhLWxhYmVsbGVkYnk9InQgZCIgZm9udC1mYW1pbHk9IkludGVyLCAtYXBwbGUtc3lzdGVtLCBCbGlua01hY1N5c3RlbUZvbnQsICdTZWdvZSBVSScsIFJvYm90bywgSGVsdmV0aWNhLCBBcmlhbCwgc2Fucy1zZXJpZiI+CiAgPHRpdGxlIGlkPSJ0Ij5UaGUgY29udGV4dCB3aW5kb3cgYXMgYSBmaW5pdGUgYnVkZ2V0PC90aXRsZT4KICA8ZGVzYyBpZD0iZCI+QSBob3Jpem9udGFsIGJhciBzaG93cyBhIGNvbnRleHQgd2luZG93IGRpdmlkZWQgYmV0d2VlbiBjb21wZXRpbmcgY2xhaW1hbnRzOiBzeXN0ZW0gaW5zdHJ1Y3Rpb25zLCB0b29sIGRlZmluaXRpb25zLCByZXRyaWV2ZWQgZG9jdW1lbnRzLCBjb252ZXJzYXRpb24gaGlzdG9yeSwgYW5kIG1lbW9yeS4gUmV0cmlldmVkIGRvY3VtZW50cyBhbmQgaGlzdG9yeSBhcmUgc2hvd24gYXMgdW5ib3VuZGVkIGFuZCBleHBhbmRpbmcsIHNxdWVlemluZyB0aGUgb3RoZXJzLiBCZWxvdywgYSBjdXJ2ZSBzaG93cyBhY2N1cmFjeSBkZWNsaW5pbmcgYXMgdG9rZW4gY291bnQgcmlzZXMsIGxhYmVsbGVkIGNvbnRleHQgcm90LCB3aXRoIGEgbWFya2VyIHNob3dpbmcgdGhhdCBtYXRlcmlhbCBpbiB0aGUgbWlkZGxlIG9mIGEgbG9uZyBjb250ZXh0IGlzIHJlY2FsbGVkIHdvcnN0LjwvZGVzYz4KICA8ZGVmcz4KICAgIDxtYXJrZXIgaWQ9InNxIiB2aWV3Qm94PSIwIDAgMTAgMTAiIHJlZlg9IjgiIHJlZlk9IjUiIG1hcmtlcldpZHRoPSI2IiBtYXJrZXJIZWlnaHQ9IjYiIG9yaWVudD0iYXV0by1zdGFydC1yZXZlcnNlIj48cGF0aCBkPSJNIDAgMCBMIDEwIDUgTCAwIDEwIHoiIGZpbGw9IiNDODkwMDAiLz48L21hcmtlcj4KICA8L2RlZnM+CiAgPHJlY3Qgd2lkdGg9Ijg3MCIgaGVpZ2h0PSI0MDAiIGZpbGw9IiNGN0Y5RkQiLz4KICA8dGV4dCB4PSI0MCIgeT0iMjgiIGZvbnQtc2l6ZT0iMTAuNSIgZm9udC13ZWlnaHQ9IjcwMCIgbGV0dGVyLXNwYWNpbmc9IjIuNiI+PHRzcGFuIGZpbGw9IiMxMjI1NzIiPlRIRSBDT05URVhUIFdJTkRPVyBJUyBBIEJVREdFVDwvdHNwYW4+PHRzcGFuIGZpbGw9IiM4QTkzQTgiIGR4PSIxMCI+JiMxODM7IE5PVCBBIENPTlRBSU5FUjwvdHNwYW4+PC90ZXh0PgoKICA8IS0tIHRoZSBiYXIgLS0+CiAgPHRleHQgeD0iNDAiIHk9IjY2IiBmb250LXNpemU9IjExIiBmb250LXdlaWdodD0iNjAwIiBmaWxsPSIjNTU2MDdBIj5PbmUgZmluaXRlIHdpbmRvdywgZml2ZSBjbGFpbWFudHM8L3RleHQ+CiAgPHJlY3QgeD0iNDAiIHk9Ijc4IiB3aWR0aD0iNzkwIiBoZWlnaHQ9IjUyIiByeD0iOCIgZmlsbD0iI0ZGRkZGRiIgc3Ryb2tlPSIjRTRFOEYyIi8+CiAgPHJlY3QgeD0iNDIiIHk9IjgwIiB3aWR0aD0iOTYiIGhlaWdodD0iNDgiIHJ4PSI2IiBmaWxsPSIjRThFRkZEIi8+CiAgPHRleHQgeD0iOTAiIHk9IjEwOSIgZm9udC1zaXplPSIxMCIgZm9udC13ZWlnaHQ9IjYwMCIgZmlsbD0iIzEyMjU3MiIgdGV4dC1hbmNob3I9Im1pZGRsZSI+aW5zdHJ1Y3Rpb25zPC90ZXh0PgogIDxyZWN0IHg9IjE0MCIgeT0iODAiIHdpZHRoPSI4NiIgaGVpZ2h0PSI0OCIgcng9IjYiIGZpbGw9IiNDQkQ2RUYiLz4KICA8dGV4dCB4PSIxODMiIHk9IjEwOSIgZm9udC1zaXplPSIxMCIgZm9udC13ZWlnaHQ9IjYwMCIgZmlsbD0iIzEyMjU3MiIgdGV4dC1hbmNob3I9Im1pZGRsZSI+dG9vbCBkZWZzPC90ZXh0PgogIDxyZWN0IHg9IjIyOCIgeT0iODAiIHdpZHRoPSIzMDAiIGhlaWdodD0iNDgiIHJ4PSI2IiBmaWxsPSIjRkZCOTFEIi8+CiAgPHRleHQgeD0iMzc4IiB5PSIxMDMiIGZvbnQtc2l6ZT0iMTAuNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzhBNjEwMCIgdGV4dC1hbmNob3I9Im1pZGRsZSI+cmV0cmlldmVkIGRvY3VtZW50czwvdGV4dD4KICA8dGV4dCB4PSIzNzgiIHk9IjExOCIgZm9udC1zaXplPSI5IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjOEE2MTAwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj5VTkJPVU5ERUQ8L3RleHQ+CiAgPHJlY3QgeD0iNTMwIiB5PSI4MCIgd2lkdGg9IjIxNiIgaGVpZ2h0PSI0OCIgcng9IjYiIGZpbGw9IiNGRkI5MUQiIG9wYWNpdHk9Ii43MiIvPgogIDx0ZXh0IHg9IjYzOCIgeT0iMTAzIiBmb250LXNpemU9IjEwLjUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiM4QTYxMDAiIHRleHQtYW5jaG9yPSJtaWRkbGUiPmhpc3Rvcnk8L3RleHQ+CiAgPHRleHQgeD0iNjM4IiB5PSIxMTgiIGZvbnQtc2l6ZT0iOSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzhBNjEwMCIgdGV4dC1hbmNob3I9Im1pZGRsZSI+R1JPV1MgRVZFUlkgVFVSTjwvdGV4dD4KICA8cmVjdCB4PSI3NDgiIHk9IjgwIiB3aWR0aD0iODAiIGhlaWdodD0iNDgiIHJ4PSI2IiBmaWxsPSIjRThFRkZEIi8+CiAgPHRleHQgeD0iNzg4IiB5PSIxMDkiIGZvbnQtc2l6ZT0iMTAiIGZvbnQtd2VpZ2h0PSI2MDAiIGZpbGw9IiMxMjI1NzIiIHRleHQtYW5jaG9yPSJtaWRkbGUiPm1lbW9yeTwvdGV4dD4KCiAgPCEtLSBzcXVlZXplIGFycm93cyAtLT4KICA8bGluZSB4MT0iMzAwIiB5MT0iMTQ4IiB4Mj0iMjI4IiB5Mj0iMTQ4IiBzdHJva2U9IiNDODkwMDAiIHN0cm9rZS13aWR0aD0iMS42IiBtYXJrZXItZW5kPSJ1cmwoI3NxKSIvPgogIDxsaW5lIHgxPSI2MjAiIHkxPSIxNDgiIHgyPSI3NDgiIHkyPSIxNDgiIHN0cm9rZT0iI0M4OTAwMCIgc3Ryb2tlLXdpZHRoPSIxLjYiIG1hcmtlci1lbmQ9InVybCgjc3EpIi8+CiAgPHRleHQgeD0iNDYwIiB5PSIxNTIiIGZvbnQtc2l6ZT0iMTEiIGZvbnQtd2VpZ2h0PSI2MDAiIGZpbGw9IiM4QTYxMDAiIHRleHQtYW5jaG9yPSJtaWRkbGUiPnRoZXNlIHR3byBzcXVlZXplIGV2ZXJ5dGhpbmcgZWxzZSBvdXQ8L3RleHQ+CgogIDwhLS0gY29udGV4dCByb3QgY3VydmUgLS0+CiAgPHRleHQgeD0iNDAiIHk9IjE5NiIgZm9udC1zaXplPSIxMSIgZm9udC13ZWlnaHQ9IjYwMCIgZmlsbD0iIzU1NjA3QSI+QW5kIHRoZSB3aW5kb3cgZGVncmFkZXMgYXMgaXQgZmlsbHM8L3RleHQ+CiAgPGxpbmUgeDE9Ijc2IiB5MT0iMjIyIiB4Mj0iNzYiIHkyPSIzMzAiIHN0cm9rZT0iI0U0RThGMiIgc3Ryb2tlLXdpZHRoPSIxLjUiLz4KICA8bGluZSB4MT0iNzYiIHkxPSIzMzAiIHgyPSI4MzAiIHkyPSIzMzAiIHN0cm9rZT0iI0U0RThGMiIgc3Ryb2tlLXdpZHRoPSIxLjUiLz4KICA8dGV4dCB4PSI1OCIgeT0iMjMwIiBmb250LXNpemU9IjEwIiBmaWxsPSIjOEE5M0E4IiB0ZXh0LWFuY2hvcj0iZW5kIj5oaWdoPC90ZXh0PgogIDx0ZXh0IHg9IjU4IiB5PSIzMzAiIGZvbnQtc2l6ZT0iMTAiIGZpbGw9IiM4QTkzQTgiIHRleHQtYW5jaG9yPSJlbmQiPmxvdzwvdGV4dD4KICA8dGV4dCB4PSI0NiIgeT0iMjc4IiBmb250LXNpemU9IjEwIiBmb250LXdlaWdodD0iNjAwIiBmaWxsPSIjNTU2MDdBIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiB0cmFuc2Zvcm09InJvdGF0ZSgtOTAgNDYgMjc4KSI+YWNjdXJhY3k8L3RleHQ+CiAgPHRleHQgeD0iNDUzIiB5PSIzNTIiIGZvbnQtc2l6ZT0iMTAuNSIgZm9udC13ZWlnaHQ9IjYwMCIgZmlsbD0iIzU1NjA3QSIgdGV4dC1hbmNob3I9Im1pZGRsZSI+aW5wdXQgdG9rZW5zICYjODU5NDs8L3RleHQ+CgogIDxwYXRoIGQ9Ik0gNzYgMjM0IEMgMjIwIDIzOCwgMzQwIDI1NCwgNDYwIDI4MCBDIDU4MCAzMDYsIDcwMCAzMTgsIDgzMCAzMjQiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI0VDNDQzMCIgc3Ryb2tlLXdpZHRoPSIyLjQiLz4KICA8dGV4dCB4PSI2NDAiIHk9IjMwMCIgZm9udC1zaXplPSIxMS41IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjRUM0NDMwIj5jb250ZXh0IHJvdDwvdGV4dD4KCiAgPCEtLSBtaWRkbGUtb2YtY29udGV4dCBtYXJrZXIgLS0+CiAgPGxpbmUgeDE9IjQ1MyIgeTE9IjIyMiIgeDI9IjQ1MyIgeTI9IjMzMCIgc3Ryb2tlPSIjOEE5M0E4IiBzdHJva2Utd2lkdGg9IjEuMyIgc3Ryb2tlLWRhc2hhcnJheT0iNCA0Ii8+CiAgPGNpcmNsZSBjeD0iNDUzIiBjeT0iMjgwIiByPSI1IiBmaWxsPSIjRUM0NDMwIi8+CiAgPHRleHQgeD0iNDUzIiB5PSIyMTIiIGZvbnQtc2l6ZT0iMTAuNSIgZm9udC13ZWlnaHQ9IjYwMCIgZmlsbD0iIzU1NjA3QSIgdGV4dC1hbmNob3I9Im1pZGRsZSI+dGhlIG1pZGRsZSBpcyByZWNhbGxlZCB3b3JzdDwvdGV4dD4KCiAgPHRleHQgeD0iNDAiIHk9IjM4MiIgZm9udC1zaXplPSIxMi41IiBmb250LXdlaWdodD0iNjAwIiBmaWxsPSIjMUMyNDM4Ij5BZGRpbmcgcmVsZXZhbnQgY29udGVudCBjYW4gc3RpbGwgbWFrZSB0aGUgb3V0cHV0IHdvcnNlLCBieSBkaXNwbGFjaW5nIHNvbWV0aGluZyB0aGF0IG1hdHRlcmVkIG1vcmUuPC90ZXh0Pgo8L3N2Zz4K))
+	- Context Engineering: **[Glossar/Einführung](https://www.covasant.com/glossary-of-agentic-ai/context-engineering)** ⭐
 	- Harness Engineering: [Ursprung OpenAI](https://openai.com/index/harness-engineering/), [Begriffsbildung](https://martinfowler.com/articles/harness-engineering.html), [Bild](https://miro.medium.com/v2/1*HwXogc5iVUSLXXuVuitMFQ.png)
 	- Context Management Core Operations: (1) **write** context out to storage, (2) **select** the slice each step needs, (3) **compress** what remains, and (4) **isolate** work into separate windows
 	- Methodenkoffer: @2: Favor agentic SKILLs over AGENTS.md (wegen [progressive disclosure](https://agentskills.io/home#how-do-agent-skills-work)). @3: Compress tool output. @3: Compact the history. @4: Isolate subtasks.
@@ -540,7 +570,7 @@ agy models |
 - Cowork / Desktop Assistants / Always-on Agents / Autonomer Digitaler Mitarbeiter
 	- Vorbild [OpenClaw](https://openclaw.ai/) von Peter Steinberger: Omnichannel-Anbindung, Autonome Trigger, Learning from behaviour, Allround-Assistenz und System-Automatisierung
 	- Marktführer (Commercial/Vendor-lock-in):
-		- Meta [Muse](https://ai.meta.com/muse/) (+HW = [Charm](https://www.meta.com/de/muse-charm/)), xAI [Grok Bot](https://x.ai/bot), OpenAI [Dots](https://chatgpt.com/dots), Google [Gemini Tasks](https://gemini.google/overview/apps/) (früher: Gemini Spark), Anthropic [Claude Duet](https://claude.com/product/claude-duet)
+		- Meta [Muse](https://ai.meta.com/muse/) (+HW = [Charm](https://www.meta.com/de/muse-charm/)), xAI [Grok Bot](https://x.ai/bot), OpenAI [Dots](https://chatgpt.com/dots), Google [Gemini Tasks](https://gemini.google/overview/apps/) (früher: Gemini Spark), Anthropic [Claude Duet](https://claude.com/product/claude-duet), Microsoft [Autopilot](https://learn.microsoft.com/copilot/autopilot/overview) (früher MS Scout)
 		- Holographic AI Companions: Razer [AVA](https://www.razer.com/razer-ava) (Weitere: [Gatebox](https://www.gatebox.ai/), [Code27](https://www.code27.co/), Desktop-Roboter wie [Loona](https://keyirobot.com/) oder [Emo](https://living.ai/))
 	- GUI: **[Eigent](https://www.eigent.ai/)** ⭐, **[EasyClaw](https://easyclaw.com/)** ⭐, [OpenClaw](https://openclaw.ai/), [PicoClaw](https://picoclaw.io/download/)
 		- Alle haben umfangreiche Connectoren auf Cloud-Dienste
@@ -669,8 +699,8 @@ agy models |
 	- Long-Term Memory / Agents that learn and improve over time (Selberbau-Bausteine):
 		- Stateful Agent-Frameworks: **[Letta](https://github.com/letta-ai/letta)** ⭐ (Nachfolger von [MemGPT](https://memgpt.ai/); Agent verwaltet Core-, Recall- & Archival-Memory selbst per Kontext-Editierung & Agent-GUI)
 		- Drop-in Memory-Layer: **[mem0](https://github.com/mem0ai/mem0)** ⭐ (hybrider Vektor+Graph-Layer für Fakten-Extraktion & Deduplizierung), [Zep](https://www.getzep.com/) / [Graphiti](https://github.com/getzep/graphiti) (temporaler Knowledge Graph für zeitliche Änderungen), [LangMem](https://github.com/langchain-ai/langmem) (Procedural Memory zur Prompt-/Regel-Selbstoptimierung), [Cognee](https://github.com/topoteretes/cognee) (modularer Python-Graph-+Vektor-Baustein)
-	- Visuelle Agent-Builder & Orchestrierungs-Plattformen (Low-Code AI):
-		- Commercial / Vendor-lock-in: [Lindy](https://www.lindy.ai/) (proaktive „AI Employees“ mit Multi-Layer-Memory), [Zapier Agents](https://zapier.com/agents) / [Make AI Agents](https://www.make.com/) (event-getrieben mit 10.000+ SaaS-App-Triggern), [Relevance AI](https://relevanceai.com/) (Multi-Agent-Teams), [Gumloop](https://www.gumloop.com/) (Scraping- & Research-Pipelines), [Coze](https://www.coze.com/) (ByteDance; 1-Klick-Social-Bots & Memory)
+	- AI Flows: Low-Code AI und Visuelle Agent-Builder
+		- Commercial / Vendor-lock-in: [Microsoft Copilot Studio](https://copilotstudio.microsoft.com/), [Lindy](https://www.lindy.ai/) (proaktive „AI Employees“ mit Multi-Layer-Memory), [Zapier Agents](https://zapier.com/agents) / [Make AI Agents](https://www.make.com/) (event-getrieben mit 10.000+ SaaS-App-Triggern), [Relevance AI](https://relevanceai.com/) (Multi-Agent-Teams), [Gumloop](https://www.gumloop.com/) (Scraping- & Research-Pipelines), [Coze](https://www.coze.com/) (ByteDance; 1-Klick-Social-Bots & Memory)
 		- BYOK / Local-AI: [Dify](https://github.com/langgenius/dify) ⭐ (LLMOps-Plattform mit RAG, Tool-Calling & API/Webhooks), [n8n](https://github.com/n8n-io/n8n) (400+ App-Trigger & proaktive Agent-Nodes), [Flowise](https://github.com/FlowiseAI/Flowise) / [Langflow](https://github.com/langflow-ai/langflow) (Drag-&-Drop-Flows mit Ollama/LocalAI, mem0 & Zep)
 	- Game Engineering:
 		- Unity ⭐ (C#): mit In-Editor AI Assistant, MCP Server, Agent Plugin, Skills
@@ -755,6 +785,7 @@ agy models |
 	- Further Reading: [Awesome Scientific Skills](https://github.com/InternScience/Awesome-Scientific-Skills)
 - Token Efficiency / Cost Optimization
 	- [Graphify](https://graphify.net/)
+- Microsoft Skills Ökosystem? [CAT Agent Skills](https://microsoft.github.io/cat-agent-skills/) (inkl. Community Skills) sowie ausschließlich [Built-By-Microsoft Agent Skills](https://microsoft.github.io/skills/)
 
 
 ## Vibe Testing Werkzeuge
@@ -893,6 +924,15 @@ Selbst wenn de Verwendung von generativer KI zur Text-Erstellung Ihrer Abschluss
 	- Weiterführende Quellen: [Awesome **ChatGPT Prompts**](https://github.com/f/awesome-chatgpt-prompts)
 - Weiterführende Quellen
 	- Werkzeugsammlungen: **[FutureTools](https://www.futuretools.io)** | [Awesome AI Tools](https://tools.awesomechatgpt.com) #1 | [Awesome AI Tools](https://github.com/mahseema/awesome-ai-tools) #2 | Altern [Awesome AI Tools](https://github.com/mahseema/awesome-ai-tools) #3 | [Awesome Generative AI](https://github.com/steven2358/awesome-generative-ai) #1 | [Awesome Generative AI](https://github.com/filipecalegario/awesome-generative-ai) #2 | [Awesome AGI](https://github.com/EmbraceAGI/Awesome-AGI) | [Awesome GPT](https://github.com/formulahendry/awesome-gpt) | [Awesome GPT-4](https://gpt4.tools) | [Awesome Bots](https://github.com/DopplerHQ/awesome-bots)
+- LLM-Anbieter mit Query-Web-API (q=%s):
+	- Incognito / ohne Anmeldung:
+		- Perplexity:       https://www.perplexity.ai/search?q=%s
+		- ChatGPT:          https://chatgpt.com/?q=%s
+		- Grok (xAI):       https://grok.com/?q=%s
+		- Scira:            https://scira.ai/?q=%s
+	- Nur angemeldet:
+		- Claude:           https://claude.ai/new?q=%s
+		- Mistral Le Chat:  https://chat.mistral.ai/chat?q=%s
 
 ## Bildmaterialien Werkzeuge
 
