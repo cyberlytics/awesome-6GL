@@ -17,11 +17,13 @@ Dies ist sowohl eine Tool-Sammlung als auch ein digitaler Ressourcen-Pool mit ko
 
 - [Prelude](#prelude)
 - [Agentic Engineering Manifest](#agentic-engineering-manifest)
+- [Lernpfad Agentic Engineering](#lernpfad-agentic-engineering)
 - [Agentic Education Manifest](#agentic-education-manifest)
+- [Lernpfad Agentic Education](#lernpfad-agentic-education)
 - [Lernmaterialien](#lernmaterialien)
 - [Ethik](#ethik)
 - [KI-Modelle](#ki-modelle)
-- [Office Automation](#office-automation)
+- [Personal AI Agent](#personal-ai-agent)
 - [Vibe Coding Werkzeuge](#vibe-coding-werkzeuge)
 - [Prompting Recipies](#prompting-recipies)
 - [Agent Context File](#agent-context-file)
@@ -32,6 +34,7 @@ Dies ist sowohl eine Tool-Sammlung als auch ein digitaler Ressourcen-Pool mit ko
 - [Vibe Science Werkzeuge](#vibe-science-werkzeuge)
 - [Prompting Werkzeuge](#prompting-werkzeuge)
 - [Bildmaterialien Werkzeuge](#bildmaterialien-werkzeuge)
+- [Sprach-Werkzeuge](#sprach-werkzeuge)
 - [AI Detectors / High-Tech Plagiarism](#ai-detectors--high-tech-plagiarism)
 - [Slash-Commands und Skills](#slash-commands-und-skills)
 - [Vergleichbare Review- und Verify-Workflows](#vergleichbare-review--und-verify-workflows)
@@ -928,8 +931,8 @@ Selbst wenn de Verwendung von generativer KI zur Text-Erstellung Ihrer Abschluss
 	- Incognito / ohne Anmeldung:
 		- Perplexity:       https://www.perplexity.ai/search?q=%s
 		- ChatGPT:          https://chatgpt.com/?q=%s
-		- Grok (xAI):       https://grok.com/?q=%s
 		- Scira:            https://scira.ai/?q=%s
+		- Grok/xAI:       https://grok.com/?q=%s
 	- Nur angemeldet:
 		- Claude:           https://claude.ai/new?q=%s
 		- Mistral Le Chat:  https://chat.mistral.ai/chat?q=%s
