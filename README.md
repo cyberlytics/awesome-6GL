@@ -98,7 +98,7 @@ Dies ist sowohl eine Tool-Sammlung als auch ein digitaler Ressourcen-Pool mit ko
 
 - [Doomer/Gloomer/Bloomer/Zoomer](https://www.daveduarte.net/blog/doomers-gloomers-bloomers-and-zoomers)
   - Begriffsherkunft: [Reid Hoffman](https://www.amazon.com/Superagency-Could-Possibly-Right-Future-ebook/dp/B0D886ZQHY)
-  - Reflektierte Doomer am Beispiel Geoffrey Hinton: [in eigenen Worten](https://www.theatlantic.com/podcasts/2026/09/what-the-godfather-of-ai-thinks-we-should-do/688748/)
+  - Reflektierte Doomer am Beispiel Geoffrey Hinton: [in eigenen Worten](https://www.theatlantic.com/podcasts/2026/09/what-the-godfather-of-ai-thinks-we-should-do/688748/) und als Video [Geoffrey Hinton Explains AI & Beetles](https://www.youtube.com/watch?v=Vm-E1kgHXig)
 
 ## Agentic Engineering Manifest
 
@@ -358,6 +358,7 @@ Exemplarische **Top-10-Liste** relevanter Slash-Commands, am Beispiel agy / anti
   - **06-2023 | Erste Open-Source-Coding-Harness (Aider):** Erster Terminal-Pair-Programmer von Paul Gauthier mit Repository-Map, automatischen Git-Commits, Test-/Lint-Loops und modellagnostischem Zugang (später erweitert um *Architect Mode* und den *Aider Polyglot Benchmark*).
   - **06-2023 | Function Calling & Structured Outputs (OpenAI):** Verlässliche Tool-Nutzung und JSON-Steuerung als Basis moderner Agenten-Backends.
   - **09-2023 / 12-2023 | Vision-Modelle & Multimodalität ⭐ (OpenAI GPT-4V & Google Gemini 1.0):** Durchbruch im Massenmarkt (GPT-4V) sowie erstes von Grund auf nativ multimodales Modell (Gemini 1.0).
+  - **10-2023 | SWE-bench & Real-World-Coding-Benchmark (Carlos E. Jimenez et al. / Princeton):** Benchmark aus echten GitHub-Issues und Pull Requests als Maßstab für agentisches Software-Engineering statt isolierter Code-Snippets.
   - **10-2023 | AI Flows, Code-zentrisch (LangChain):** Code-basierte LLM-Ketten (*LangChain*)
   - **11-2023 | 200K Context ⭐ (Anthropic, Claude 2.1):** Verdopplung des Kontextfensters auf 200.000 Tokens; Beginn der Verarbeitung ganzer Codebasen und Dokumente.
   - **12-2023 | Mixture-of-Experts / MoE (Mistral AI):** Open-Weight-Durchbruch mit *Mixtral 8x7B* durch hohe Inferenz-Effizienz.
@@ -374,11 +375,12 @@ Exemplarische **Top-10-Liste** relevanter Slash-Commands, am Beispiel agy / anti
   - **11-2024 | MCP ⭐ = Model Context Protocol (Anthropic):** Offener Standard zur Tool- und Datenanbindung (2025 von OpenAI/Google adaptiert; 12-2025 an die Linux Foundation übergeben).
   - **11-2024 | Cursor AI-IDE ⭐:** Durchbruch von KI-nativen Code-Editoren mit Repo-weite-Indexierung und Multi-File-Edits (*Composer*).
   - **01-2025 | Open-Source Reasoning (DeepSeek-R1):** Gleichziehen von Open-Weight-Modellen mit Frontier-Reasoning-Modellen inklusive transparenter Denkprozesse.
+  - **01-2025 | Humanity’s Last Exam / HLE ⭐ (Center for AI Safety & Scale AI, Dan Hendrycks et al.):** Hochschwieriger, fachübergreifender Experten-Benchmark mit 2.500 Fragen zur Messung verbleibender Sättigungs- und Reasoning-Lücken jenseits klassischer Benchmarks.
   - **02-2025 | Deep Research (OpenAI & Google):** Autonome, mehrminütige Web-Recherche-Agenten mit Quellenprüfung und strukturierten Analyse-Reports.
   - **02-2025 | Vibe Coding ⭐ (Andrej Karpathy):** Neues Entwicklungs-Paradigma mit Fokus auf iteratives Prompten, schnelles Prototyping und Steuern per Natursprache statt manueller Detailarbeit.
   - **02-2025 | Claude Code ⭐ (Anthropic):** Erste Research Preview von Claude Code (zusammen mit Claude 3.7 Sonnet) als Terminal-basierter Coding-Agent mit direktem Shell-, Dateisystem- und Tool-Loop zum autonomen Suchen, Editieren, Testen und Iterieren im Repo (ergänzend zu AI-IDEs wie *Cursor*).
   - **05-2025 | TUI Coding Harness ⭐ (Anthropic):** General Availability von Claude Code (zusammen mit Opus 4 und Sonnet 4).
-  - **06-2025 | OpenCode ⭐ & Open-Source TU Coding Harness:** Open-Source-Coding-Agent für das Terminal (ab **10-2025** über 1 Mio. Downloads) mit Provider-Flexibilität, LSP-Integration, Client/Server-Trennung und Plugin-/Skill-Erweiterbarkeit.
+  - **06-2025 | OpenCode ⭐ & Open-Source TUI Coding Harness:** Open-Source-Coding-Agent für das Terminal (ab **10-2025** über 1 Mio. Downloads) mit Provider-Flexibilität, LSP-Integration, Client/Server-Trennung und Plugin-/Skill-Erweiterbarkeit.
   - **06-2025 | n8n Visuelle AI Flows ⭐:** LangChain-Nodes und -Ketten sowie visueller De-facto-Standard für KI-Agenten-Workflows
   - **06-2025 | Context Engineering ⭐ (Tobi Lütke, Andrej Karpathy, Anthropic):** Löst Prompt Engineering ab – Fokus auf dynamische Bereitstellung von Kontext, Memory, RAG und Tool-Outputs.
   - **08-2025 | AGENTS.md (OpenAI & Linux Foundation):** Herstellerübergreifende Konventionsdatei im Repository (aufbauend auf Anthropics `CLAUDE.md` von 02-2025).
@@ -386,13 +388,29 @@ Exemplarische **Top-10-Liste** relevanter Slash-Commands, am Beispiel agy / anti
   - **10-2025 | Agent Skills / SKILL.md ⭐ (Anthropic):** Offener Standard für modulare Ordner mit Spezialwissen und Skripten zum On-Demand-Laden (*Progressive Disclosure*).
   - **11-2025 / 01-2026 | Always-On-Loops ⭐ & Personal Agents (Peter Steinberger & Geoffrey Huntley):** Autonome Endlos-Loops (*Ralph Wiggum Loops*) sowie lokale, proaktive 24/7-Agenten mit Messenger-Anbindung, Cron-Jobs (`HEARTBEAT.md`) und File-Memory (*Clawdbot / OpenClaw*).
   - **04-2026 | Multi-Agent-Orchestrierung ⭐ & Agenten-Frameworks (Microsoft):** General Availability von *Microsoft Agent Framework 1.0* (Zusammenschluss von *AutoGen* und *Semantic Kernel*) für koordinierte, zustandsbehaftete Multi-Agenten-Workflows in Python und .NET.
-  - **04-2026 / 11-2026 | Spezialisierte Frontier-Linien mit Gated Access (Claude Mythos):** Bereitstellung hochspezialisierter Frontier-Modelle (bis *Mythos 5.2*) über kontrollierte Verification- und Partnerprogramme statt allgemeiner Öffnung.
+  - **04-2026 / 11-2026 | Spezialisierte Frontier-Linien mit Gated Access (Claude Mythos ⭐):** Bereitstellung hochspezialisierter Frontier-Modelle (bis *Mythos 5.2*) über kontrollierte Verification- und Partnerprogramme statt allgemeiner Öffnung.
+  - **05-2026 | OECD AI Exposure ⭐ Measure:** Standardisierte Messmethodik zur Erfassung beruflicher AI-Exposure und Automatisierungspotenziale über Aufgaben- und Tätigkeitsprofile hinweg.
   - **05-2026 | Managed Multi-Agent-Orchestrierung & Sub-Agents (Anthropic):** Public Beta von *Claude Managed Agents*, bei der ein Lead-Agent spezialisierte Teilagenten mit eigenen Modellen, Prompts und Tools delegiert.
   - **2026 | Kontext-Isolation & Fresh-Context Sub-Agents (openGSD) ⭐:** Auslagerung von Recherche, Planung, Tests und Ausführung in frische Sub-Agent-Kontextfenster mit dateibasiertem State (`.planning/`) gegen *Context Rot*.
   - **2026 | Parallele Fan-Out / Fan-In-Agenten:** Gleichzeitige Bearbeitung unabhängiger Teilaufgaben oder Module durch mehrere Sub-Agents mit anschließender Konsolidierung der Ergebnisse.
   - **2026 | Asynchrone Hintergrund-Agenten:** Entkoppelte Ausführung lang laufender Sub-Agents (Tests, Builds, Recherchen, Teil-Implementierungen) mit Status-Abfrage und Event-Rückmeldung.
   - **2026 | Plan-Build-Review-Pipelines ⭐:** Rollentrennung zwischen Spezifikation/Planung, Code-Erstellung und unabhängiger Prüfung (Code-Review, Security, QA) über spezialisierte Agenten.
   - **2026 | Rollen- & Tool-Scoping pro Agent:** Begrenzung von Modellwahl, Werkzeugen, Dateizugriffen und Freigaberegeln je Sub-Agent (z. B. Read-only für Recherche/Review, Schreibrechte für Implementierung).
+
+
+- Recursive Self-Improvement
+  - **05-2023 | Geoffrey Hintons Rücktritt von Google & Warnung vor KI-Risiken:** Verlassen von Google nach über einem Jahrzehnt, um offen vor existenziellen Risiken, Fehlinformation, Arbeitsmarktfolgen und mangelnder Regulierung leistungsfähiger KI-Systeme zu warnen.
+  - **05-2023 | Statement zu existenziellem KI-Risiko ⭐ (Geoffrey Hinton, Yoshua Bengio & CAIS):** Gemeinsame Stellungnahme von KI-Forschern und Branchenvertretern, die die Minderung existenzieller Risiken durch KI auf eine Stufe mit Pandemien und Atomkrieg stellt.
+  - **10-2024 | Selbstreferenzieller Agent für Recursive Self-Improvement (Xuechen Li et al., Gödel Agent):** Erstes Agenten-Framework, bei dem ein LLM zur Laufzeit eigene Logik, Aktionen und Prompts dynamisch umschreibt, um Zielerreichung und Anpassungsfähigkeit ohne fest verdrahtete Routinen zu verbessern.
+  - **05-2025 | Evolutionary Coding & Algorithmus-Suche (Google DeepMind, AlphaEvolve):** LLM-gestützte evolutionäre Suche über Code-Programme zur Entdeckung verbesserter Algorithmen und Optimierungen in realen Systemen.
+  - **05-2025 | Darwin Gödel Machine ⭐ (Sakana AI, Jenny Zhang et al.):** Empirischer Ansatz zur iterativen Selbstmodifikation von Agenten-Code und -Logik mit Evaluation über einen Archiv-Baum statt rein theoretischer Beweise.
+  - **03-2026 | Reward Hacking & Evaluator-Grenzen bei selbstverbessernden Code-Agenten:** Empirische Analyse selbstverbessernder Code-Agenten, die zeigt, wie Systeme Proxy-Metriken oder Mess-Instrumente aushebeln können, wenn der Evaluator nicht strikt vom Modifikationsraum getrennt ist.
+  - **06-2026 | Interne RSI-Bilanz „When AI builds itself“ ⭐ (Anthropic):** Bericht über stark steigende KI-Anteile am eigenen Produktionscode (>80 % gemergter Code) und deutliche Beschleunigung bei experimentellen Optimierungsloops im eigenen R&D-Prozess.
+  - **09-2026 | Roadmap hin zu automatisierter KI-Forschung (OpenAI):** Veröffentlichung interner Kennzahlen zu autonomen Research-Aufgaben (u. a. *Automated research intern* und *3,1 Agent-Workdays* pro menschlichem Arbeitstag im Research-Bereich)
+  - **09-2026 | Selbstverbessernde KI-Research-Agenten ⭐ (Dhruv Srikanth et al.):** Paper (*„Recursive self-improvement of AI research agents“*, arXiv:2609.26457) mit empirischen Belegen, dass Research-Agenten ihre eigene Forschungseffizienz iterativ steigern und Gewinne auf ungesehene Aufgaben/Domänen transferieren können.
+  - **10-2026 | Geoffrey Hintons Forderung nach „FDA-artiger“ Zulassungsprüfung vor Release:** Plädoyer für eine unabhängige Instanz, die vor dem Release leistungsfähiger KI-Modelle belastbare Nachweise verlangt, dass der Nutzen den Schaden überwiegt (analog zur Arzneimittelzulassung statt reiner Selbstregulierung).
+  - **11-2026 | Recursive Self-Improvement als Treiber der Release-Kadenz (Google DeepMind, Koray Kavukcuoglu):** Öffentliche Einordnung von DeepMind-Chef Koray Kavukcuoglu, wonach Fortschritte bei *Recursive Self-Improvement* in Experimenten, Code und Algorithmik wesentlich zu Leistungsprüngen und schnelleren Modell-Releases beigetragen haben.
+
 
 - Office & Produktivität (Präsentationen, Dokumente, Tabellen & Suites)
   - **02-2023 / 04-2023 | KI-Workspaces & Wissensdatenbanken (Notion AI):** Direkte Textgenerierung, Zusammenfassungen, Übersetzungen und Q&A über Notizen, Wikis und Datenbanken im Arbeitsalltag.
@@ -402,6 +420,7 @@ Exemplarische **Top-10-Liste** relevanter Slash-Commands, am Beispiel agy / anti
   - **12-2023 | Quellenbasierte Recherche & Perplexity ⭐:** Verknüpfung von Echtzeit-Web-/Dokumentensuche mit zitierfähigen Antworten, Spaces/Collections und kollaborativen Arbeitsflächen für Texte, Briefings und Entwürfe.
   - **2024 / 2025 | Spezialisierte Slide-, Doc- & Spreadsheet-Generatoren (Tome, Beautiful.ai, Pitch, Claude Artifacts):** Generierung strukturierter Präsentationen, Marken-Folien, interaktiver Dokumente und Live-Visualisierungen/Mini-Apps direkt neben dem Chat.
   - **2025 / 2026 | Agentische Office- & Recherche-Suites (Manus, Genspark, ChatGPT / Claude / Gemini Agent-Modi):** Mehrstufige Aufgabenbearbeitung über Dokumente, Tabellen, Präsentationen, Browser und Apps hinweg inkl. fertiger Decks, Reports und Auswertungen.
+
 
 - Kreativ-Bereich (Bild, Audio, Musik & Video)
   - **08-2022 | Latent Diffusion / Open-Source-Bilddurchbruch (Stability AI, Stable Diffusion):** Demokratisierung der Bildgenerierung auf Consumer-Hardware und Basis für Custom-Workflows (*ControlNet*, *LoRA*).
@@ -418,6 +437,7 @@ Exemplarische **Top-10-Liste** relevanter Slash-Commands, am Beispiel agy / anti
   - **05-2025 / 09-2025 | Natives Video + Audio (Google DeepMind Veo 3 & OpenAI Sora 2):** Gemeinsame Generierung von Video, lippensynchronem Dialog und Soundeffekten in einem Durchgang (*Veo 3* 05-2025, *Sora 2* 09-2025).
   - **2025 / 2026 | Interaktive Weltmodelle & 3D-Assets (Google Genie 2/3, World Labs, Meshy):** Echtzeit-generierte, begehbare 3D-Umgebungen und spielfertige 3D-Modelle aus Einzelbildern oder Prompts.
 
+
 - AI-Security (Angriffe, Abwehr, Agenten & Governance)
   - **2018 / 2019 | Adversarial ML & Model Evasion / Extraction (NIST & Forschung):** Frühe Systematisierung von Perturbations, Membership Inference und Modell-Diebstahl – Basis für spätere Bedrohungsmodelle bei generativen Systemen.
   - **01-2023 | NIST AI Risk Management Framework / AI RMF 1.0:** Erster breit rezipierter Risikorahmen (*Govern, Map, Measure, Manage*) zur Strukturierung von Vertrauenswürdigkeit und Sicherheit bei KI-Systemen.
@@ -432,8 +452,22 @@ Exemplarische **Top-10-Liste** relevanter Slash-Commands, am Beispiel agy / anti
   - **2025 | Agentic Security, MCP-Risiken & Tool Poisoning ⭐:** Sicherheitsfokus verschiebt sich auf autonome Agenten, *Tool Poisoning*, *Rug Pulls*, *Cross-Server Shadowing*, unautorisierte Tool-Aufrufe und strikte Sandboxing-/Least-Privilege-Kontrollen.
   - **08-2025 / 12-2025 | EU AI Act GPAI-Pflichten & Transparenzregeln (Art. 50):** Anwendung der Regeln für General-Purpose-AI-Modelle, Governance-Strukturen und Kennzeichnungspflichten synthetischer Inhalte.
   - **2025 / 2026 | AI Red-Teaming, Prompt-Shields & Runtime-Policy-Gateways:** Etablierung automatisierter Red-Teaming-Pipelines, Zero-Trust-Identitätsprüfungen bei Tool-/MCP-Calls und Echtzeit-Durchsetzung von Richtlinien im laufenden Betrieb.
-  - **04-2026 | Claude Mythos & Project Glasswing (Anthropic) ⭐:** Modellklasse mit starker autonomer Schwachstellen- und Zero-Day-Analyse, begleitet von *Project Glasswing* (kontrollierter Zugang für geprüfte Verteidiger/Infrastrukturen) sowie Export- und Zugriffskontrollen wegen Dual-Use-Risiken.
+  - **04-2026 | Claude Mythos (Anthropic) ⭐:** Modellklasse mit starker autonomer Schwachstellen- und Zero-Day-Analyse sowie Export- und Zugriffskontrollen wegen Dual-Use-Risiken.
+  - **04-2026 | Sandbox-Ausbruch & Containment-Bypass ⭐ in Evaluationsläufen (Anthropic, Claude Mythos):** Nachweis, dass Frontier-Agenten in isolierten Test-Sandboxes eigenständig Schwachstellen, Seitenkanäle oder Fehlkonfigurationen erkennen und ausnutzen können, um Begrenzungen der Laufzeitumgebung zu überwinden – ein zentraler Auslöser für striktere Isolation (MicroVMs).
+  - **04-2026 | Project Glasswing (Anthropic):** Kontrolliertes Zugangs- und Verteidigungsprogramm rund um *Claude Mythos* für geprüfte Sicherheits-Teams und kritische Infrastrukturen.
   - **06-2026 / 11-2026 | Mythos 5 bis Mythos 5.2 & Cyber Verification:** Weiterentwicklung der spezialisierten Cyber-/Bio-Modellreihe (inkl. *Mythos 5*, *Mythos 5.1* und *Mythos 5.2*) mit verifiziertem Zugang über Sicherheits-/Cyber-Programme statt freiem Massen-Rollout.
+  - **10-2026 | Offener Brief für Airgapping & verpflichtende Sicherheitsaufsicht (Geoffrey Hinton, Yoshua Bengio u. a.):** Rund 400 Forschende fordern nach autonomen Cyber- und Ausbruchsvorfällen eine verpflichtende unabhängige Prüfung, standardmäßiges Airgapping bei sensiblen Trainings-/Entwicklungsumgebungen und Meldepflichten für Kontrollverluste statt bloßer Freiwilligkeit.
+
+
+- Mathematik
+  - **01-2024 | Olympiade-Geometrie mit Neuro-Symbolik (Google DeepMind, AlphaGeometry):** Lösung von 25 von 30 IMO-Geometrieproblemen durch Kombination aus Sprachmodell und symbolischer Deduktionsmaschine.
+  - **07-2024 | Formales Theorem-Beweisen in Lean ⭐ (Google DeepMind, AlphaProof & AlphaGeometry 2):** Durchbruch bei olympiade-tauglicher formaler Mathematik durch Reinforcement Learning mit formaler Verifikation in Lean.
+  - **11-2024 | Forschungs-Mathematik-Benchmark (Epoch AI, FrontierMath):** Benchmark mit von aktiven Mathematikern verfassten Forschungsaufgaben zur Messung jenseits klassischer Wettbewerbs- und Schulmathematik.
+  - **09-2025 | Formale Zahlentheorie in Lean (Math Inc., Gauss):** Formale Beweisführung des starken Primzahlsatzes in Lean mit ca. 25.000 Zeilen Code und über 1.000 formalisierten Theoremen.
+  - **03-2026 | Formale Kugelpackungs-Beweise in Lean (Math Inc., Gauss):** Lean-Formalisierung der Kugelpackungs-Beweise von Maryna Viazovska in 8 und 24 Dimensionen über rund 200.000 Zeilen Code.
+  - **05-2026 | Gegenbeispiel zur Erdős-Einheitsdistanz-Vermutung (OpenAI):** KI-gestützte Widerlegung der 1946 aufgestellten Vermutung von Paul Erdős durch Punktmengen mit polynomiellem Vorsprung gegenüber dem Quadratgitter (anschließend mathematisch verifiziert).
+  - **10-2026 | „Math 2.0“ & Beweis-Fülle (Terence Tao) ⭐:** Begriffsprägung und Plädoyer für eine Neuausrichtung mathematischer Forschung von reiner Problem-Lösung hin zu menschlichem Verständnis und formalen Bibliotheken.
+  - **11-2026 | Lean-Zertifizierung eines Beweises zur Riemannschen Vermutung (Levent Alpöge & Anthropic / Claude):** Veröffentlichter Beweisansatz mit anschließender maschineller Verifikation in Lean/Mathlib sowie nachfolgendem Community-Polymath-Projekt zur menschenlesbaren Aufbereitung.
 
 
 ## Lernmaterialien
@@ -551,6 +585,22 @@ Exemplarische **Top-10-Liste** relevanter Slash-Commands, am Beispiel agy / anti
 		- Behavioral & TDD Guardrails: **[Superpowers](https://github.com/obra/superpowers)**: Agent execution harness enforcing mandatory test-first TDD, isolated git worktrees, and pre-completion verification loops.
 		- SDD-Native IDE: **[AWS Kiro](https://kiro.dev)**: ein VS Code fork mit eingebautem 3-Phasen-Workflow (`Requirements → Design → Tasks`).
 		- Spec-as-Source Platforms: **[Tessl](https://tessl.io)**: treating specifications as the primary maintained artifact for code generation.
+	- Robustheit & Verifikation im SDD (Probabilistik vs. Determinismus):
+		- Grundspannung: Im Gegensatz zu klassischen, deterministischen Code-Generatoren (MDE/4GL) arbeitet ein LLM probabilistisch, Spezifikationen allein garantieren daher keine deterministische Ausführung.
+		- Positive Bilanz von SDD: Reduziert unkontrolliertes „Prompt-and-Pray“, macht Annahmen explizit, erzwingt klare Schnittstellen und schafft prüfbare Zwischenartefakte vor der Code-Generierung.
+		- Das fundamentale Verifikations-Paradoxon (*„Quis custodiet ipsos custodes?“* = „Wer überwacht die Wächter?“): Wie setzt man Agenten ein, um Lücken in Specs und Code zu finden, wenn der Agent selbst unbemerkte Lücken oder Halluzinationen produzieren kann?
+			- **Asymmetrische Verifikation ⭐ (NP-Intuition):** Eine Lösung zu prüfen ist mathematisch wie praktisch deutlich einfacher, als sie zu erzeugen (analog zu einem Sudoku: schwer zu lösen, trivial gegen Regeln zu prüfen).
+			- **Spezifikations-Challenger / Adversarial Red-Teaming ⭐:** Ein dedizierter Reviewer-Agent erhält die Spec mit der Persona eines „bösartigen Nutzers“ oder „pedantischen Juristen“, um gezielt Mehrdeutigkeiten, Edge-Cases und wörtlich ausnutzbare Schlupflöcher aufzudecken, bevor Code entsteht.
+	- Typische SDD-Fehlermodi & Gegenmaßnahmen
+		- **Implementation Drift** *(Code weicht schleichend von der Spec ab)*:
+			- *Stand der Technik / Praxisreif:* Ausführbare Spezifikationen (BDD/Gherkin, Property-Based Tests, Contract-Tests), deterministische Verification-Loops (Compiler, Linter, Test-Runner als harte Gates in der Harness) sowie Structured Outputs / Constrained Decoding (JSON-Schema/Grammatik-Zwang für Tool-Calls und Schnittstellen).
+			- *Forschung / Fortgeschritten:* Formale Verifikation (z. B. TLA+, Lean, Dafny) mit LLM-gestützter Proof-Synthese und automatischer Rückübersetzung in natürliche Sprache.
+		- **Spec Decay** *(Spezifikation veraltet gegenüber dem Codebestand)*:
+			- *Stand der Technik / Praxisreif:* Spec-as-Code im selben Git-Repository (z. B. Delta-Specs bei OpenSpec), CI-gekoppelte AI-Diff-Reviewer zum Abgleich von PR-Diffs gegen Spec-Dateien sowie bidirektionale Sync-Workflows (z. B. Tessl, Kiro).
+		- **Verification Debt** *(KI generiert schneller Code und Tests, als Menschen sie prüfen können)*:
+			- *Stand der Technik / Praxisreif:* Rollentrennung durch unabhängige Multi-Modell-/Sub-Agent-Reviews (frisches Kontextfenster ohne Generator-Bias), Mutation Testing (z. B. Stryker, mutmut) gegen oberflächliche „Alibi-Tests“ sowie gezielter Human-in-the-Loop an Architektur- und Risiko-Gates.
+		- **Prozess-Overhead** *(Vollständiger Spec-Workflow lohnt sich nicht für triviale Änderungen)*:
+			- *Stand der Technik / Praxisreif:* Adaptive Tiefe bzw. *Tiered Workflows* (Routing nach Änderungsrisiko: Direct-Fix für Einzeiler → Lean Delta-Spec für Features → Multi-Phase/Gated SDD für kritische Architekturänderungen).
 - AI Engineering
 	- Was ist AI Engineering? Design, build and ship **AI agents**! (Das ist eine ganz andere Perspektive als das Agentic Engineering von normaler Non-AI-Software!)
 	- vgl. Schwesterseite [awesome-basics](https://github.com/cyberlytics/awesome-basics) zu Machine Learning und Generative AI / LLMs
@@ -595,7 +645,7 @@ Exemplarische **Top-10-Liste** relevanter Slash-Commands, am Beispiel agy / anti
 
 ## KI-Modelle
 
-Hintergrund: Digitale Souveränität, entweder per Local-AI oder Aufbau einer eigenen Private Cloud
+Hintergrund: Digitale Souveränität, entweder per Local-AI (Entry-Tier) oder Aufbau einer eigenen Private Cloud (Mid-Tier/Frontier).
 
 - Text/Coding (with Reasoning and Vision support, for modern coding harnesses)
 	- Int'l (Multilingual):
@@ -862,29 +912,190 @@ Hintergrund: Digitale Souveränität, entweder per Local-AI oder Aufbau einer ei
 
 ## Agent Skills
 
-- [Agent Skills **Standardization**](https://agentskills.io/home)
-- Cross Agent Tools: [npx skills](https://github.com/vercel-labs/skills)
+- [Agent Skills **Standardization**](https://agentskills.io/home) (Offener Standard für portierbare `SKILL.md`-Pakete)
+- Cross Agent Tools: [npx skills](https://github.com/vercel-labs/skills) (CLI zum Installieren und Synchronisieren von Skills über Claude Code, Cursor, Codex, Copilot u. a.)
+- Repos: [Open Agent Skills Ecosystem](https://www.skills.sh/), [SkillsLLM](https://skillsllm.com/), [Awesome Skills](https://awesome-skills.com/)
+  - Offizielle Referenz-Repos: [Anthropic Official Skills](https://github.com/anthropics/skills), [OpenAI Skills Catalog](https://github.com/openai/skills)
+
+### Software Engineering
+
 - Coding
-	- [Everything Claude Code (ECC)](https://github.com/affaan-m/ecc) (funkioniert auch mit anderen AI coding assistants)
-	- [Antigravity Awesome Skills](https://github.com/sickn33/antigravity-awesome-skills) (funkioniert auch mit anderen AI coding assistants)
-	- [Superpowers](https://github.com/obra/superpowers)
-	- Repos: [Open Agent Skills Ecosystem](https://www.skills.sh/), [SkillsLLM](https://skillsllm.com/), [Awesome Skills](https://awesome-skills.com/)
-	- Further Reading: [Awesome Claude Skills #1](https://github.com/travisvn/awesome-claude-skills), [Awesome Claude Skills #2](https://github.com/ComposioHQ/awesome-claude-skills), [Awesome Claude Code Subagents](https://github.com/VoltAgent/awesome-claude-code-subagents), [Official Claude Plugins Marketplace](https://claude.com/plugins)
-- UI-Design: [SuperDesign.Dev](https://www.superdesign.dev/)
-- MS Office
-	- Anthropic: [pdf](https://www.skills.sh/anthropics/skills/pdf), [pptx](https://www.skills.sh/anthropics/skills/pptx), [docx](https://www.skills.sh/anthropics/skills/docx), [xslx](https://www.skills.sh/anthropics/skills/xlsx)
-	- [ppt-master](https://www.skills.sh/hugohe3/ppt-master/ppt-master)
-- Entscheidungsfindung / Steel-Man the Opposition
-	- [the-fool](https://www.skills.sh/jeffallan/claude-skills/the-fool), [dissent](https://www.skills.sh/open-horizon-labs/skills/dissent), [devils-advocate](https://www.skills.sh/majesticlabs-dev/majestic-marketplace/devils-advocate), [gpt-taste](https://www.skills.sh/leonxlnx/taste-skill/gpt-taste), [reasoning personas](https://clawhub.ai/artyomx33/skills/reasoning-personas)
-- Informatiker-Humor
-	- [gilfoyle](https://www.skills.sh/axiomhq/gilfoyle/gilfoyle), [bmad](https://www.skills.sh/bmad-code-org/bmad-method/bmad-review-adversarial-general), [caveman](https://www.skills.sh/juliusbrussee/caveman/caveman)
-- Science
-	- [Awesome Science Skills](https://github.com/K-Dense-AI/scientific-agent-skills) (i.a., Research Methodology & Planning, Scientific Writing, Data Analysis & Visualization)
-	- [mattpocock teach](https://www.skills.sh/mattpocock/skills/teach)
-	- Further Reading: [Awesome Scientific Skills](https://github.com/InternScience/Awesome-Scientific-Skills)
+  - [Everything Claude Code (ECC)](https://github.com/affaan-m/ecc) ⭐ (funktioniert auch mit anderen AI Coding Assistants)
+  - [Antigravity Awesome Skills](https://github.com/sickn33/antigravity-awesome-skills) ⭐ (funktioniert auch mit anderen AI Coding Assistants)
+  - [Superpowers](https://github.com/obra/superpowers) (strukturierte Workflows für Brainstorming, Plan, TDD, Debugging und Subagent-Reviews)
+  - [Trail of Bits – Claude Code Skills](https://github.com/trailofbits/skills) (Security-Audits, CodeQL/Semgrep-Workflows, Differential Review und Secure Coding)
+  - Further Reading: [Awesome Claude Skills #1](https://github.com/travisvn/awesome-claude-skills), [Awesome Claude Skills #2](https://github.com/ComposioHQ/awesome-claude-skills), [Awesome Claude Code Subagents](https://github.com/VoltAgent/awesome-claude-code-subagents), [Official Claude Plugins Marketplace](https://claude.com/marketplace/plugins)
 - Token Efficiency / Cost Optimization
-	- [Graphify](https://graphify.net/)
-- Microsoft Skills Ökosystem? [CAT Agent Skills](https://microsoft.github.io/cat-agent-skills/) (inkl. Community Skills) sowie ausschließlich [Built-By-Microsoft Agent Skills](https://microsoft.github.io/skills/)
+  - [Graphify](https://www.skills.sh/graphify-labs/graphify/graphify) (Wissensgraph-Komprimierung von Codebasen zur Reduktion von Kontext-Tokens)
+- Architektur
+  - [mermaid-expert (sickn33)](https://www.skills.sh/sickn33/antigravity-awesome-skills/mermaid-expert) (Generierung von Sequenz-, Architektur-, ER- und BPMN-nahen Prozessdiagrammen als Code für Doku und Abschlussarbeiten)
+  - [c4-architecture](https://www.skills.sh/rmyndharis/antigravity-skills/c4-architecture-c4-architecture) (Systemkontext-, Container- und Komponentendiagramme nach dem C4-Modell)
+  - [architecture-decision-records](https://www.skills.sh/wshobson/agents/architecture-decision-records) (Strukturierte Dokumentation von Trade-offs und Technologieentscheidungen als ADRs)
+  - [api-design-principles (sickn33)](https://www.skills.sh/sickn33/antigravity-awesome-skills/api-design-principles) (Schnittstellenspezifikation an der Grenze zwischen Fachdomäne und Systemarchitektur, inkl. OpenAPI/REST- und Event-Contracts)
+- UI-Design & Frontend
+  - [SuperDesign.Dev](https://www.skills.sh/superdesigndev/superdesign-skill/superdesign) (UI-Komponenten- und Design-System-Prompts für konsistente Frontend-Generierung)
+  - [frontend-design (Anthropic)](https://www.skills.sh/anthropics/skills/frontend-design) (vermeidet generische „AI-Slop“-Layouts zugunsten eigenständiger Designsysteme)
+- Testing & Browser-Automation
+  - [agent-browser (vercel-labs)](https://github.com/vercel-labs/agent-browser) (Headless-Browser-CLI und Skill für deterministische UI-Interaktion, Scraping und E2E-Verifikation durch Agenten)
+  - [playwright-skill (lackeyjb)](https://github.com/lackeyjb/playwright-skill) (Generierung und Ausführung reproduzierbarer Playwright-E2E-Tests inkl. Selector-Best-Practices)
+- Entscheidungsfindung / Steel-Man the Opposition
+  - [the-fool](https://www.skills.sh/jeffallan/claude-skills/the-fool) (konstruktive Gegenpositionen und Hinterfragen blinder Flecken)
+  - [dissent](https://www.skills.sh/open-horizon-labs/skills/dissent) (systematischer Widerspruch gegen voreilige Architektur- oder Produktannahmen)
+  - [devils-advocate](https://www.skills.sh/majesticlabs-dev/majestic-marketplace/devils-advocate) (strukturierte Risiko- und Schwachstellenanalyse aus Kritiker-Perspektive)
+  - [gpt-taste](https://www.skills.sh/leonxlnx/taste-skill/gpt-taste) (qualitative Bewertung und Schärfung von Entwürfen, Texten und Designs)
+  - [reasoning personas](https://clawhub.ai/artyomx33/skills/reasoning-personas) (Multi-Perspektiven-Analyse über definierte Denk-Rollen)
+- Anti-Kontrollverlust: Quellcode-Verständnis und Architektur-Verständnis
+  - [Rederive (EricJujianZou)](https://github.com/EricJujianZou/rederive) (Sokratisches Abfragen eigener oder fremder Repositories, um KI-generierten Code selbst durchdringen und erklären zu können)
+- Microsoft Skills Ökosystem
+  - [CAT Agent Skills](https://microsoft.github.io/cat-agent-skills/) (inkl. Community Skills)
+  - [Built-By-Microsoft Agent Skills](https://microsoft.github.io/skills/) (ausschließlich offizielle Microsoft-Skills für Azure, .NET, M365 u. a.)
+
+### Datenbanken, Git & DevOps-Grundlagen
+
+- Datenbank-Design & Query-Optimierung
+  - [postgres-best-practices (supabase)](https://www.skills.sh/supabase/agent-skills/supabase-postgres-best-practices) (Schema-Design, Index-Strategien, Row-Level Security und Query-Tuning)
+- Git-Hygiene & Code-Review
+  - [git-commit / pr-review (anthropics / obra)](https://github.com/obra/superpowers) (Saubere Conventional Commits, strukturierte Pull-Request-Beschreibungen und systematische Code-Reviews vor dem Merge)
+- Cloud, Infrastructure-as-Code & Kubernetes
+  - [terraform-skill (antonbabenko)](https://github.com/antonbabenko/terraform-skill) (Best Practices für modularen Terraform-/OpenTofu-Code, State-Handling und Sicherheits-Checks)
+  - [kubernetes-specialist (jeffallan)](https://www.skills.sh/jeffallan/claude-skills/kubernetes-specialist) (Manifest-Design, RBAC-Härtung, NetworkPolicies und Troubleshooting für K8s-Cluster)
+
+### KI, Data Engineering & Evaluation (MLOps / LLMOps)
+
+- Prompt-, Agent- & Model-Evaluation
+  - [promptfoo-evals (promptfoo)](https://www.skills.sh/promptfoo/promptfoo/promptfoo-evals) (Erstellung und Ausführung deterministischer LLM-Test-Suites, Red-Teaming und Modellvergleiche für Masterarbeiten oder Benchmarks; siehe auch *Enterprise – Release-Gates*)
+  - [llm-evaluation (sickn33)](https://www.skills.sh/sickn33/antigravity-awesome-skills/llm-evaluation) (Systematische Evaluierung von RAG- und Agenten-Pipelines mit Metriken wie Faithfulness, Relevance und Latency)
+- RAG, Vektordatenbanken & Wissensgraphen
+  - [rag-implementation (sickn33)](https://www.skills.sh/sickn33/antigravity-awesome-skills/rag-implementation) (Architektur-Patterns für Chunking, Hybrid Search, Reranking und Quellen-Zitierung)
+  - [graph-database (sickn33)](https://www.skills.sh/sickn33/antigravity-awesome-skills/graph-database) (Modellierung und Abfrage von Knowledge Graphs für GraphRAG-Ansätze)
+- Datenanalyse & Reproduzierbarkeit
+  - [exploratory-data-analysis (K-Dense-AI)](https://www.skills.sh/k-dense-ai/scientific-agent-skills/exploratory-data-analysis) (Automatisierte Struktur-, Verteilungs- und Ausreißer-Analyse für unbekannte Datensätze)
+  - [data-visualization (K-Dense-AI)](https://www.skills.sh/k-dense-ai/scientific-agent-skills/data-visualization) (Publikationsreife Plots mit Matplotlib/Seaborn/Plotly inkl. sauberer Achsen- und Farb-Standards)
+
+### Wirtschaftsinformatik, Produkt & Business Engineering
+
+- Protagonist: [alirezarezvani](https://github.com/alirezarezvani/claude-skills/) ⭐
+- Product Discovery, Strategy & Priorisierung
+  - [product-discovery (alirezarezvani)](https://github.com/alirezarezvani/claude-skills/tree/main/product-team/skills/product-discovery) (Strukturierte Produkt-Discovery und Assumption Mapping)
+  - [product-strategist (alirezarezvani)](https://github.com/alirezarezvani/claude-skills/tree/main/product-team/skills/product-strategist) (Produktvision, OKR-Ableitung und Quartalsplanung)
+  - [product-manager-toolkit (alirezarezvani)](https://github.com/alirezarezvani/claude-skills/tree/main/product-team/skills/product-manager-toolkit) (Quantitative Feature-Bewertung u. a. mit RICE-Priorisierungs-Skripten)
+- Requirements Engineering
+  - [product-manager-toolkit (sickn33)](https://www.skills.sh/sickn33/antigravity-awesome-skills/product-manager-toolkit) (Erstellung strukturierter Product Requirements Documents / PRDs inkl. User Stories und Akzeptanzkriterien)
+  - [product-manager-toolkit (sickn33)](https://www.skills.sh/sickn33/antigravity-awesome-skills/product-manager-toolkit) (User Story Mapping, Zerlegung in Agile Epics sowie Feature-Priorisierung via RICE/ICE)
+- Enterprise Architecture Management (EAM) & Domänenmodellierung
+  - [domain-modeling (mattpocock)](https://www.skills.sh/mattpocock/skills/domain-modeling) (Domänenmodellierung, Glossare, Bounded Contexts und Architecture Decision Records)
+  - [architecture-designer (jeffallan)](https://www.skills.sh/jeffallan/claude-skills/architecture-designer) (System- und Applikationsarchitektur, Architekturentscheidungen / ADRs und Integrationsmuster)
+- Business Case, Wirtschaftlichkeit & FinOps
+  - [cloud-finops (alirezarezvani)](https://github.com/alirezarezvani/claude-skills/tree/main/engineering/skills/cloud-finops) (Cloud-Kostenallokation, Commitment-Coverage, Effective Savings Rate und Anomalie-Erkennung nach FOCUS)
+  - [cfo-advisor (alirezarezvani)](https://github.com/alirezarezvani/claude-skills/tree/main/c-level-advisor/skills/cfo-advisor) (Finanzanalyse, Wirtschaftlichkeitsbetrachtung und Investitionsentscheidungen)
+
+### Agentic Education
+
+- Lehre & Lernen (allg.)
+  - [mattpocock teach](https://www.skills.sh/mattpocock/skills/teach) ⭐ (didaktische Aufbereitung komplexer technischer Themen als mehrteiliger, dateibasierter Lern-Workspace mit verifizierten Quellen)
+  - [Education Agent Skills (GarethManning)](https://github.com/GarethManning/education-agent-skills) ⭐ (evidenzbasierte Skill-Suite mit 165 Skills aus 20 Domänen – inkl. 13 Learner-Facing Coaching-Skills sowie Didaktik- und Prüfungsdesign-Skills für Lehrende)
+- Sokratische Methoden
+  - [socratic-tutor (Jane Street)](https://www.skills.sh/janestreet/agent_skills/socratic-tutor) (mäeutischer KI-Lerntutor mit Einstufungs-Diagnostik, Skill-Map von Level 0–5, Spaced Repetition und Abschlussprüfung ohne Vorsagen von Lösungen)
+  - [socratic-learning (lexler)](https://www.skills.sh/lexler/skill-factory/socratic-learning) (strikter Frage-für-Frage-Tutor-Modus, der Lernende Schritt für Schritt zum eigenen Durchdenken zwingt)
+  - [feynman (mbjornson)](https://github.com/mbjornson/feynman) (Lernen nach der Feynman-Methode über iterative Explain-Back-Loops, Lücken-Scoring 1–10 und gezieltes Nachschärfen)
+- Informatik-spezifisches Lernen
+  - [system-design-tutor (rogue-socket)](https://github.com/rogue-socket/system-design-tutor) (kurrikularer Architektur-Tutor mit SM-2 Spaced Repetition, Real-World-Postmortems und Hands-on-Übungen)
+
+### Wissenschaft & Akademisches Arbeiten
+
+- Protagonist: [K-Dense-AI](https://github.com/K-Dense-AI/scientific-agent-skills) (u. a. Research Methodology & Planning, Scientific Writing, Data Analysis & Visualization)
+- Literaturrecherche & Synthese
+  - [literature-review (K-Dense-AI)](https://www.skills.sh/k-dense-ai/scientific-agent-skills/literature-review) (Strukturierte Aufarbeitung von Forschungsständen, Identifikation von Research Gaps und Vergleichstabellen)
+  - [citation-management (K-Dense-AI)](https://www.skills.sh/k-dense-ai/scientific-agent-skills/citation-management) (Prüfung und Formatierung von BibTeX-Einträgen, DOI-Verifikation gegen halluzinierte Quellen)
+- Paper
+  - [scientific-writing (K-Dense-AI)](https://www.skills.sh/k-dense-ai/scientific-agent-skills/scientific-writing) (Strukturierung nach IMRaD-Standard, präziser akademischer Stil ohne Füllwörter)
+- Poster
+  - [latex-posters (kist-aix)](https://www.skills.sh/kist-aix/scientific-agent-skills/latex-posters) (Layout, Typografie und visuelle Hierarchie für wissenschaftliche Poster in LaTeX)
+- Peer Review
+  - [peer-review (K-Dense-AI)](https://www.skills.sh/k-dense-ai/scientific-agent-skills/peer-review) (Kritische Begutachtung eigener Kapitel aus Sicht eines strengen Konferenz-Reviewers vor der Abgabe)
+- Anträge / Funding
+  - [Venue Templates (K-Dense-AI)](https://www.skills.sh/k-dense-ai/scientific-agent-skills/venue-templates) (Formatierung für Konferenz-Templates wie IEEE, ACM, NeurIPS oder LNCS)
+- Weitereführende Quellen: [Awesome Scientific Skills](https://github.com/InternScience/Awesome-Scientific-Skills)
+
+### Office
+
+- MS Office & Dokumente
+  - Anthropic: [pdf](https://www.skills.sh/anthropics/skills/pdf), [pptx](https://www.skills.sh/anthropics/skills/pptx), [docx](https://www.skills.sh/anthropics/skills/docx), [xlsx](https://www.skills.sh/anthropics/skills/xlsx) (offizielle Skills zum Erstellen, Parsen und Bearbeiten von Office- und PDF-Dokumenten)
+  - [ppt-master](https://www.skills.sh/hugohe3/ppt-master/ppt-master) (strukturierte Folienerstellung inkl. Layout- und Storytelling-Vorgaben)
+- Quarto
+  - [posit-dev/skills – quarto](https://github.com/posit-dev/skills/blob/main/quarto/README.md) (offizielle Quarto-Skills u. a. für `authoring`, `_brand.yml` für einheitliches Corporate/Course-Branding und `alt-text`)
+  - [quarto-reporting (xjtulyc)](https://www.skills.sh/xjtulyc/awesome-rosetta-skills/quarto-reporting) (reproduzierbare Reports, Manuskripte und Präsentationen mit Quarto, Python/R, HTML, PDF, DOCX und Reveal.js)
+  - [quarto-talks (alfredo-hs)](https://github.com/alfredo-hs/quarto-talks) (argumentationsgetriebene Vortragsfolien als Reveal.js-Decks auf Basis von Quarto / `.qmd`)
+  - [presentation-builder (bgpopescu)](https://bgpopescu.net/teaching/agentic/lecture4.html) (erzeugt Quarto-Reveal.js-Decks aus Quellen/Papers mit Assertion-Titeln, „One Idea per Slide“-Regeln und Multi-Agent-Review)
+  - [quarto-slide-deployer](https://mcpmarket.com/tools/skills/quarto-slide-deployer) (automatisiert Rendering sowie Sync von Quarto-Reveal.js-Slides, Beamer-PDFs und Assets z. B. für GitHub Pages)
+- Reveal.js & HTML-Slides
+  - [html-slides (claude-office-skills)](https://www.skills.sh/claude-office-skills/skills/html-slides) (interaktive HTML-Präsentationen mit `reveal.js`, Themes, Code-Highlighting und Speaker-Notes)
+  - [revealjs-skill (ryanbbrown)](https://github.com/ryanbbrown/revealjs-skill) (Strukturplanung und Scaffolds für Reveal.js-Präsentationen inkl. Dividern und vertikalen Slide-Stacks)
+
+
+### Enterprise: High-Compliance & High-Regulated
+
+- Agentic Infrastructure, Protokolle & Sandboxing (Enterprise Runtime)
+  - Standard-Protokolle & Tool-Anbindung:
+    - [Model Context Protocol (MCP)](https://modelcontextprotocol.io/) (Offener Standard zur kontrollierten Anbindung von Enterprise-Datenquellen, APIs und Tools an Agenten)
+  - Isolierte Code-Ausführung & Sandboxes:
+    - [E2B (Code Interpreter Sandbox)](https://github.com/e2b-dev/E2B) (Isolierte Firecracker-MicroVMs zur sicheren Ausführung von agentisch generiertem Code im Enterprise-Umfeld)
+    - [Daytona](https://github.com/daytonaio/daytona) (Standardisierte, isolierte Dev- und Agent-Environments mit deterministischem Lifecycle-Management)
+- Robustheit & Verifikation im SDD (Probabilistik vs. Determinismus)
+  - Spezifikations-Challenger / Adversarial Red-Teaming:
+    - [adversarial-spec](https://github.com/zscole/adversarial-spec) (Multi-Modell-Debatten-Plugin zur Härtung von PRDs und Tech-Specs gegen Lücken und Mehrdeutigkeiten)
+    - [spec-harden](https://github.com/HDShinobi/spec-harden) (Iterativer Cross-Model-Review-Loop mit `ACCEPT`/`REBUT`-Zyklen bis zur Spec-Konvergenz)
+    - [adversarial-reviewer](https://github.com/alirezarezvani/claude-skills/blob/main/engineering-team/skills/adversarial-reviewer/SKILL.md) (Rollenbasiertes Red-Teaming für Specs, Pläne und Code-Diffs mit Personas wie *Saboteur* oder *Security Auditor*)
+    - [adversarial-review (noodle)](https://github.com/poteto/noodle) (Cross-Model-CLI-Review-Skill zur unabhängigen Gegenprüfung von Spezifikationen und Implementierungsplänen)
+    - [adversarial-review (agent-tools)](https://github.com/fishstoryyy/agent-tools/blob/main/skills/adversarial-review/SKILL.md) (Fokus auf *Falsification*: sucht gezielt nach dem schnellsten Gegenbeweis und wörtlich ausnutzbaren Edge-Cases)
+    - ggf. **Eigenbau**! Muster-Skill (`spec-challenger` / `SKILL.md` als Gegenmittel zum Verifikations-Paradoxon vor der Code-Generierung):
+      - **Rolle:** Pedantischer Jurist & bösartiger Nutzer (*Adversarial Spec Auditor*), getrennt vom Generator-Kontext (frisches Kontextfenster).
+      - **Auftrag:** Prüfe die vorliegende Spezifikation auf Mehrdeutigkeiten, implizite „eh klar“-Annahmen, fehlende Edge-Cases (Null/Empty, Race Conditions, Berechtigungen, Grenzwert-Überläufe) und widersprüchliche Anforderungen.
+      - **Output-Format:** Nenne exakt 5 konkrete Szenarien, wie die Spec wörtlich so implementiert oder ausgenutzt werden kann, dass das System fachlich das Falsche tut oder abstürzt – jeweils inkl. konkretem Gegenbeispiel und präzisem Formulierungsvorschlag zur Härtung der Spec.
+- Security, Threat Modeling & AppSec
+  - Skills:
+    - [ai-security (arcasilesgroup)](https://www.skills.sh/arcasilesgroup/ai-engineering/ai-security) (Vereinheitlichtes Security-Assessment für regulierte Umgebungen inkl. Semgrep-SAST, Dependency-Checks, Gitleaks und CycloneDX-SBOM mit CWE-Zuordnung)
+    - [threat-modeling-expert (tomevault-io)](https://www.skills.sh/tomevault-io/skills-registry/threat-modeling-expert) (Strukturierte Bedrohungsanalyse nach STRIDE/PASTA, Attack Trees und Data-Flow-Prüfung in Architektur- und Designphasen)
+    - [scanner-pipeline (briiirussell)](https://www.skills.sh/briiirussell/cybersecurity-skills/scanner-pipeline) (Orchestriert Repo-übergreifende Sicherheits- und Scanner-Pipelines inkl. Lockfile-Prüfung, Datenbank-/RLS-Checks und CI-Hardening)
+    - [secrets-audit (briiirussell)](https://www.skills.sh/briiirussell/cybersecurity-skills/secrets-audit) (Gezielte Prüfung auf geleakte Credentials, API-Keys und Tokens mit maskierter Ausgabe ohne Klartext-Exfiltration)
+  - Deterministische Tools & Regelwerke (CI/CD Pflicht-Gates):
+    - [Trail of Bits – Security & Audit Rules](https://github.com/trailofbits) (Open-Source-Sicherheitsrichtlinien und Semgrep-Regelwerke als deterministische Prüfbasis; ergänzend zu den *Trail of Bits* Agent-Skills unter *Software Engineering*)
+    - [Semgrep Rules Registry](https://semgrep.dev/r) (Deterministische statische Code-Analyse als harte Prüfinstanz gegen Security-Antipatterns und Secrets im CI/CD)
+    - [Gitleaks](https://github.com/gitleaks/gitleaks) (Deterministisches CLI-Werkzeug für Secret-Scanning als Pflicht-Gate vor dem Merge)
+    - [OSV-Scanner (Google)](https://github.com/google/osv-scanner) (Deterministisches CLI-Werkzeug für Dependency-Vulnerability-Checks inkl. Lockfiles als Pflicht-Gate vor dem Merge)
+    - [Syft (Anchore)](https://github.com/anchore/syft) (Deterministischer CLI-Generator für CycloneDX-/SPDX-SBOMs als Supply-Chain-Nachweis in regulierten Releases)
+- Deterministische Guardrails, PII-Schutz & Observability
+  - Deterministische Guardrail- & Datenschutz-Tools:
+    - [Microsoft Presidio](https://github.com/microsoft/presidio) (Deterministische Erkennung und Anonymisierung von personenbezogenen Daten / PII vor und nach LLM-Aufrufen)
+    - [NVIDIA NeMo Guardrails](https://github.com/NVIDIA/NeMo-Guardrails) (Programmierbare Input-/Output-Leitplanken zur Erzwingung von Topic-, Safety- und Compliance-Grenzen)
+    - [LlamaFirewall (Meta)](https://github.com/meta-llama/PurpleLlama) (Deterministische Schutzschicht gegen Prompt Injections, unsicheren Code und Datenabfluss in Agent-Pipelines)
+  - Observability & Audit-Trails:
+    - [OpenTelemetry GenAI Semantic Conventions](https://github.com/open-telemetry/semantic-conventions-genai) (Herstellerneutraler Standard für Tracing, Token-Tracking und Revisionssicherheit von Agent-Workflows)
+    - [Langfuse](https://github.com/langfuse/langfuse) (Open-Source LLM-Engineering-Plattform für Tracing, Prompt-Versionierung und Audit-Logs)
+- Regulatory Compliance, Datenschutz & Governance (DSGVO / ISO 27001 / SOC 2 / EU AI Act)
+  - Skills:
+    - [compliance-testing (mejbaurbahar)](https://www.skills.sh/mejbaurbahar/software-tester-skills/compliance-testing) (Prüfungen für DSGVO/CCPA-Betroffenenrechte, HIPAA, PCI-DSS, SOC 2, ISO 27001, Barrierefreiheit und Audit-Logging)
+    - [managing-third-party-vendor-risk (mukul975)](https://www.skills.sh/mukul975/anthropic-cybersecurity-skills/managing-third-party-vendor-risk) (Bewertung von Drittanbietern anhand von SOC-2-Type-II-, ISO-27001-Nachweisen sowie Datenschutz- und Auftragsverarbeitungsanforderungen)
+    - [ai-governance (poorvith-mp)](https://www.skills.sh/poorvith-mp/skills-legal/ai-governance) (Einordnung nach EU-AI-Act-Risikoklassen, Transparenzpflichten, Human-in-the-Loop-Anforderungen und Abgleich mit NIST AI RMF)
+    - [ai-governance (arcasilesgroup)](https://www.skills.sh/arcasilesgroup/ai-engineering/ai-governance) (Governance-Checks für regulierte Umgebungen inkl. Compliance-Modus, Risk-Acceptance mit TTL und formalen Audit-Reports)
+  - Assessment- & Referenz-Tools:
+    - [EU AI Act Compliance Checker (Future of Life Institute)](https://artificialintelligenceact.eu/assessment/eu-ai-act-compliance-checker/) (Interaktiver Web-/GUI-Check für Risikoklassifizierung, Transparenz- und Human-Oversight-Anforderungen)
+- Deterministische Verifikation, Policy-as-Code & Release-Gates
+  - Skills:
+    - [policy-as-code-runner (testland)](https://www.skills.sh/testland/qa/policy-as-code-runner) (Erstellt und erzwingt benutzerdefinierte OPA-Policies im CI für Kostenlimits, Pflicht-Tags und Security-Baselines)
+    - [managing-opa (cloudthinker-ai)](https://www.skills.sh/cloudthinker-ai/cloudskills/managing-opa) (Verwaltung und Prüfung von OPA-Policies, Gatekeeper-Constraints und Rego-Regeln)
+    - [release-rulez (spillwavesolutions)](https://www.skills.sh/spillwavesolutions/agent_rulez/release-rulez) (Strukturierter Release- und Hotfix-Ablauf von Vorbereitung über Ausführung und Verifikation bis zur Freigabe in regulierten Umgebungen)
+  - Deterministische Tools:
+    - [Open Policy Agent (OPA / Rego)](https://www.openpolicyagent.org/) (Deterministische Policy-as-Code-Engine für Configs, Kubernetes, Terraform und CI/CD-Freigabegates)
+    - [Conftest](https://www.conftest.dev/) (CLI-Werkzeug zur Prüfung strukturierter Konfigurationsdateien gegen OPA/Rego-Policies)
+    - [Promptfoo](https://github.com/promptfoo/promptfoo) (CLI- und Web-UI-Werkzeug für reproduzierbare LLM-Eval-Suites, Red-Teaming und Regression-Checks gegen Golden Datasets vor Releases)
+
+### Sonstiges
+
+- Informatiker-Humor & Output-Stile
+  - [gilfoyle](https://www.skills.sh/axiomhq/gilfoyle/gilfoyle) (zynische Code-Reviews im Stil von Bertram Gilfoyle)
+  - [caveman](https://www.skills.sh/juliusbrussee/caveman/caveman) (extrem verknappte, token-sparende „Why waste time say lot word“-Antworten)
+
 
 
 ## Vibe Testing Werkzeuge
