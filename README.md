@@ -20,6 +20,7 @@ Dies ist sowohl eine Tool-Sammlung als auch ein digitaler Ressourcen-Pool mit ko
 - [Lernpfad Agentic Engineering](#lernpfad-agentic-engineering)
 - [Agentic Education Manifest](#agentic-education-manifest)
 - [Lernpfad Agentic Education](#lernpfad-agentic-education)
+- [Meilensteine in GenAI](#meilensteine-in-genai)
 - [Lernmaterialien](#lernmaterialien)
 - [Ethik](#ethik)
 - [KI-Modelle](#ki-modelle)
@@ -198,6 +199,7 @@ Dies ist sowohl eine Tool-Sammlung als auch ein digitaler Ressourcen-Pool mit ko
 - Dann Skills, bspw. [ECC](https://github.com/affaan-m/ecc)- oder [AAS](https://aaskills.tech/)-analog.
 - Dann All-In. (Mindset! AI-first. "We build a software factory that builds the product. We do not build the product.")
 - Dann die richtige Echokammer. (bspw. [Simon Willison](https://simonwillison.net/)!)
+	- Selbstcheck: "Inwiefern sind bei dir [Meilensteine](#meilensteine-in-genai) zeitnah angekommen?" (Multimodal (Vision/Gemini), CoT, Reasoning/o1, Mixture-of-Experts/DeepSeek, 200Ks-Context/Sonnet), Agents/Actions, Flows/n8n, TUI Coding Harness, AGENTS.md, MCP, Whisper/STT, Loops/Always-On/Claw, Skills, Context Engineering, 1T+ Modelle, 1M Context, etc. pp.)
 - Dann 6GL aka [Natural Language Programming](https://www.cs.utexas.edu/~EWD/transcriptions/EWD06xx/EWD667.html) (Programmier-Ebene)
 	- Andrej Karpathy betonte „agentic programming as a tool“, bei der Vibe-Coding-Begriffsbildung
 - Dann [Context Engineering](https://www.covasant.com/glossary-of-agentic-ai/context-engineering) bzw. [Harness Engineering](https://martinfowler.com/articles/harness-engineering.html)
@@ -341,6 +343,98 @@ Exemplarische **Top-10-Liste** relevanter Slash-Commands, am Beispiel agy / anti
 
 - DE: Wissenschaftsrat
 	- [Intellektuelle Souveränität: Empfehlungen für die Hochschulbildung in Zeiten von generativer KI](https://www.wissenschaftsrat.de/download/2026/3319-26.pdf) ([kurz](https://www.wissenschaftsrat.de/download/2026/3319-26_K.pdf))
+
+## Meilensteine in GenAI
+
+- GenAI-Architektur, Skalierung, Agenten
+  - **06-2017 | Transformer-Architektur (Google Brain):** Fundament moderner LLMs durch Self-Attention (*„Attention Is All You Need“*).
+  - **05-2020 | RAG – Retrieval-Augmented Generation (Lewis et al.):** Paper-Grundlage für externe Wissensabfrage zur Reduktion von Halluzinationen GraphRAG und Agentic Retrieval).
+  - **06-2020 | GPT-3 (OpenAI):** 175B-Parameter-Modell; Nachweis von Few-Shot-Learning durch reine Skalierung (noch kein Consumer-Produkt).
+  - **09-2022 | Whisper (OpenAI):** Durchbruch bei robuster, mehrsprachiger Open-Source-Spracherkennung (STT).
+  - **11-2022 | ChatGPT ⭐ / GPT-3.5 (OpenAI):** Gesellschaftlicher Durchbruch der GPT-Architektur durch RLHF und ein zugängliches Chat-Interface.
+  - **12-2022 | Echtzeit-Web-RAG & Perplexity ⭐:** Pionier für quellenverankerte Such-Antworten mit Inline-Zitaten und Live-Web-Index statt reiner Chat-Antworten aus Trainingsdaten.
+  - **03-2023 | Agents & Actions (AutoGPT & BabyAGI):** Erste virale autonome Agenten-Loops mit Zielzerlegung und Selbst-Prompting.
+  - **03-2023 | 1T+ Modelle ⭐ (OpenAI, GPT-4):** Erstes kommerzielles Frontier-Modell im Billionen-Parameter-Bereich (inoffiziell ~1,8T MoE).
+  - **06-2023 | Erste Open-Source-Coding-Harness (Aider):** Erster Terminal-Pair-Programmer von Paul Gauthier mit Repository-Map, automatischen Git-Commits, Test-/Lint-Loops und modellagnostischem Zugang (später erweitert um *Architect Mode* und den *Aider Polyglot Benchmark*).
+  - **06-2023 | Function Calling & Structured Outputs (OpenAI):** Verlässliche Tool-Nutzung und JSON-Steuerung als Basis moderner Agenten-Backends.
+  - **09-2023 / 12-2023 | Vision-Modelle & Multimodalität ⭐ (OpenAI GPT-4V & Google Gemini 1.0):** Durchbruch im Massenmarkt (GPT-4V) sowie erstes von Grund auf nativ multimodales Modell (Gemini 1.0).
+  - **10-2023 | AI Flows, Code-zentrisch (LangChain):** Code-basierte LLM-Ketten (*LangChain*)
+  - **11-2023 | 200K Context ⭐ (Anthropic, Claude 2.1):** Verdopplung des Kontextfensters auf 200.000 Tokens; Beginn der Verarbeitung ganzer Codebasen und Dokumente.
+  - **12-2023 | Mixture-of-Experts / MoE (Mistral AI):** Open-Weight-Durchbruch mit *Mixtral 8x7B* durch hohe Inferenz-Effizienz.
+  - **2023 | Enterprise- & Vektor-RAG-Systeme ⭐ (u. a. Pinecone, Weaviate, Milvus, LangChain & LlamaIndex):** Breite Praxis-Etablierung des 2020 vorgestellten RAG-Prinzips über Embeddings, Vektordatenbanken und Such-Pipelines für Unternehmensdaten.
+  - **12-2023 | NotebookLM ⭐ (Google):** Quellenverankerte Analyse eigener Materialien ohne eigenes RAG-Setup (aus *Project Tailwind*; später erweitert u. a. um *Audio Overviews* `09-2024`).
+  - **02-2024 | 1M Context (Google DeepMind, Gemini 1.5 Pro):** Durchbruch bei Kontextfenstern auf 1 Million (später 2 Mio.) Tokens mit stabilem *Needle-in-a-Haystack*-Recall.
+  - **05-2024 | Feingranulares MoE ⭐ & DeepSeek-Schock:** Effizienz-Revolution bei Trainings- und Inferenzkosten sowie Multi-Head Latent Attention (*DeepSeek-V2* 05-2024 & *V3* 12-2024).
+  - **06-2024 | Open-Source-Code-Agenten mit Shell & Browser (OpenHands / OpenDevin):** Frühe Open-Source-Agenten-Plattform für autonomes Software-Engineering mit Sandbox-Execution, Shell-Zugriff, Code-Edits und Browser-Interaktion.
+  - **07-2024 | IDE-Coding-Agenten als Open Source (Cline):** Erweiterung für VS Code/IDEs mit human-in-the-loop-Freigaben, Terminal-Ausführung, Datei-Edits und MCP-Unterstützung.
+  - **09-2024 | Reasoning ⭐ / Test-Time Compute (OpenAI, o1-preview):** Trainiertes internes Denken (RL + Test-Time Compute) statt reinem Prompt-Chain-of-Thought.
+  - **09-2024 | Audio Overviews (Google NotebookLM):** Viraler Durchbruch durch KI-generierte Podcast-Diskussionen auf Basis eigener Quellen.
+  - **10-2024 | Computer Use / GUI-Agenten (Anthropic, Claude 3.5 Sonnet):** Erste native Steuerung von Desktop-Oberflächen per Screenshot-Analyse, Mausklicks und Tastatureingaben.
+  - **10-2024 / 01-2025 | KI-gestützte Browser & Agentic Browsing ⭐ (Arc Max / Dia, Perplexity Comet, Operator):** Browser mit integrierter Seiten-/Tab-Synthese, Natursprach-Navigation und autonomen Web-Aktionen (Formulare, Buchungen, Recherche-Flows) direkt im Browserkontext.
+  - **11-2024 | MCP ⭐ = Model Context Protocol (Anthropic):** Offener Standard zur Tool- und Datenanbindung (2025 von OpenAI/Google adaptiert; 12-2025 an die Linux Foundation übergeben).
+  - **11-2024 | Cursor AI-IDE ⭐:** Durchbruch von KI-nativen Code-Editoren mit Repo-weite-Indexierung und Multi-File-Edits (*Composer*).
+  - **01-2025 | Open-Source Reasoning (DeepSeek-R1):** Gleichziehen von Open-Weight-Modellen mit Frontier-Reasoning-Modellen inklusive transparenter Denkprozesse.
+  - **02-2025 | Deep Research (OpenAI & Google):** Autonome, mehrminütige Web-Recherche-Agenten mit Quellenprüfung und strukturierten Analyse-Reports.
+  - **02-2025 | Vibe Coding ⭐ (Andrej Karpathy):** Neues Entwicklungs-Paradigma mit Fokus auf iteratives Prompten, schnelles Prototyping und Steuern per Natursprache statt manueller Detailarbeit.
+  - **02-2025 | Claude Code ⭐ (Anthropic):** Erste Research Preview von Claude Code (zusammen mit Claude 3.7 Sonnet) als Terminal-basierter Coding-Agent mit direktem Shell-, Dateisystem- und Tool-Loop zum autonomen Suchen, Editieren, Testen und Iterieren im Repo (ergänzend zu AI-IDEs wie *Cursor*).
+  - **05-2025 | TUI Coding Harness ⭐ (Anthropic):** General Availability von Claude Code (zusammen mit Opus 4 und Sonnet 4).
+  - **06-2025 | OpenCode ⭐ & Open-Source TU Coding Harness:** Open-Source-Coding-Agent für das Terminal (ab **10-2025** über 1 Mio. Downloads) mit Provider-Flexibilität, LSP-Integration, Client/Server-Trennung und Plugin-/Skill-Erweiterbarkeit.
+  - **06-2025 | n8n Visuelle AI Flows ⭐:** LangChain-Nodes und -Ketten sowie visueller De-facto-Standard für KI-Agenten-Workflows
+  - **06-2025 | Context Engineering ⭐ (Tobi Lütke, Andrej Karpathy, Anthropic):** Löst Prompt Engineering ab – Fokus auf dynamische Bereitstellung von Kontext, Memory, RAG und Tool-Outputs.
+  - **08-2025 | AGENTS.md (OpenAI & Linux Foundation):** Herstellerübergreifende Konventionsdatei im Repository (aufbauend auf Anthropics `CLAUDE.md` von 02-2025).
+  - **08-2025 | Pi Coding Agent & SDK (Mario Zechner / Earendil):** Minimalistischer, hoch erweiterbarer Open-Source-Coding-Harness mit SDK-Einbettung, Custom Tools und Extensions; großer Bekanntheitsschub ab **01-2026** als Agent-Kern von *OpenClaw* (Repository-Wechsel zu *Earendil* **04-2026**).
+  - **10-2025 | Agent Skills / SKILL.md ⭐ (Anthropic):** Offener Standard für modulare Ordner mit Spezialwissen und Skripten zum On-Demand-Laden (*Progressive Disclosure*).
+  - **11-2025 / 01-2026 | Always-On-Loops ⭐ & Personal Agents (Peter Steinberger & Geoffrey Huntley):** Autonome Endlos-Loops (*Ralph Wiggum Loops*) sowie lokale, proaktive 24/7-Agenten mit Messenger-Anbindung, Cron-Jobs (`HEARTBEAT.md`) und File-Memory (*Clawdbot / OpenClaw*).
+  - **04-2026 | Multi-Agent-Orchestrierung ⭐ & Agenten-Frameworks (Microsoft):** General Availability von *Microsoft Agent Framework 1.0* (Zusammenschluss von *AutoGen* und *Semantic Kernel*) für koordinierte, zustandsbehaftete Multi-Agenten-Workflows in Python und .NET.
+  - **04-2026 / 11-2026 | Spezialisierte Frontier-Linien mit Gated Access (Claude Mythos):** Bereitstellung hochspezialisierter Frontier-Modelle (bis *Mythos 5.2*) über kontrollierte Verification- und Partnerprogramme statt allgemeiner Öffnung.
+  - **05-2026 | Managed Multi-Agent-Orchestrierung & Sub-Agents (Anthropic):** Public Beta von *Claude Managed Agents*, bei der ein Lead-Agent spezialisierte Teilagenten mit eigenen Modellen, Prompts und Tools delegiert.
+  - **2026 | Kontext-Isolation & Fresh-Context Sub-Agents (openGSD) ⭐:** Auslagerung von Recherche, Planung, Tests und Ausführung in frische Sub-Agent-Kontextfenster mit dateibasiertem State (`.planning/`) gegen *Context Rot*.
+  - **2026 | Parallele Fan-Out / Fan-In-Agenten:** Gleichzeitige Bearbeitung unabhängiger Teilaufgaben oder Module durch mehrere Sub-Agents mit anschließender Konsolidierung der Ergebnisse.
+  - **2026 | Asynchrone Hintergrund-Agenten:** Entkoppelte Ausführung lang laufender Sub-Agents (Tests, Builds, Recherchen, Teil-Implementierungen) mit Status-Abfrage und Event-Rückmeldung.
+  - **2026 | Plan-Build-Review-Pipelines ⭐:** Rollentrennung zwischen Spezifikation/Planung, Code-Erstellung und unabhängiger Prüfung (Code-Review, Security, QA) über spezialisierte Agenten.
+  - **2026 | Rollen- & Tool-Scoping pro Agent:** Begrenzung von Modellwahl, Werkzeugen, Dateizugriffen und Freigaberegeln je Sub-Agent (z. B. Read-only für Recherche/Review, Schreibrechte für Implementierung).
+
+- Office & Produktivität (Präsentationen, Dokumente, Tabellen & Suites)
+  - **02-2023 / 04-2023 | KI-Workspaces & Wissensdatenbanken (Notion AI):** Direkte Textgenerierung, Zusammenfassungen, Übersetzungen und Q&A über Notizen, Wikis und Datenbanken im Arbeitsalltag.
+  - **03-2023 | Office-Copiloten in Suite & Tabellen (Microsoft 365 Copilot & Google Duet AI / Gemini for Workspace):** Integration von LLMs in Word, PowerPoint, Excel, Outlook und Docs/Sheets/Gmail zur Erstellung von Entwürfen, Folien, Formeln und E-Mail-Zusammenfassungen.
+  - **08-2023 | KI-Präsentationen & Slide Decks ⭐ (Gamma):** Durchbruch bei prompt- und outline-basierten Slide Decks, interaktiven Karten/Web-Layouts und automatischem Design-Layouting als Alternative zu klassischer Folienarbeit.
+  - **10-2023 | Visuelles Design & Präsentations-Suites im Massenmarkt (Canva Magic Studio):** KI-gestützte Folien-, Bild- und Layout-Generierung (*Magic Design*, *Magic Switch*) direkt in einem kollaborativen Design-Workflow.
+  - **12-2023 | Quellenbasierte Recherche & Perplexity ⭐:** Verknüpfung von Echtzeit-Web-/Dokumentensuche mit zitierfähigen Antworten, Spaces/Collections und kollaborativen Arbeitsflächen für Texte, Briefings und Entwürfe.
+  - **2024 / 2025 | Spezialisierte Slide-, Doc- & Spreadsheet-Generatoren (Tome, Beautiful.ai, Pitch, Claude Artifacts):** Generierung strukturierter Präsentationen, Marken-Folien, interaktiver Dokumente und Live-Visualisierungen/Mini-Apps direkt neben dem Chat.
+  - **2025 / 2026 | Agentische Office- & Recherche-Suites (Manus, Genspark, ChatGPT / Claude / Gemini Agent-Modi):** Mehrstufige Aufgabenbearbeitung über Dokumente, Tabellen, Präsentationen, Browser und Apps hinweg inkl. fertiger Decks, Reports und Auswertungen.
+
+- Kreativ-Bereich (Bild, Audio, Musik & Video)
+  - **08-2022 | Latent Diffusion / Open-Source-Bilddurchbruch (Stability AI, Stable Diffusion):** Demokratisierung der Bildgenerierung auf Consumer-Hardware und Basis für Custom-Workflows (*ControlNet*, *LoRA*).
+  - **01-2023 | Voice Cloning & Emotional TTS (ElevenLabs):** Durchbruch bei realistischer Sprachsynthese und Zero-Shot-Stimmklonen.
+  - **03-2023 / 12-2023 | Bild-Photorealismus & Typografie (Midjourney V5/V6, DALL·E 3, Ideogram):** Überwindung von Anatomie-Artefakten (V5) und erste verlässlich lesbare Schrift im Bild (Ideogram, DALL·E 3, V6).
+  - **03-2023 | Erste kommerzielle Text-to-Video-Tools (Runway Gen-2 & Pika):** Erste nutzbare KI-Videoclips (3–4 Sek.) aus Text- oder Bildprompts.
+  - **12-2023 / 04-2024 | Komplette KI-Songs (Suno AI & Udio):** Radiotaugliche Musik inkl. mehrstimmigem Gesang und Songstruktur aus Textprompts (*Suno v3* 03-2024, *Udio* 04-2024).
+  - **02-2024 / 12-2024 | Diffusion Transformers / DiT (OpenAI Sora):** 3D-Konsistenz und erstes Physik-Verständnis durch Spacetime-Patches (Ankündigung 02-2024, Release 12-2024).
+  - **05-2024 | Echtzeit-Sprachdialog (OpenAI GPT-4o Voice):** Native Audio-to-Audio-Verarbeitung im Millisekundenbereich inkl. Emotionen, Tonfall und Unterbrechungen.
+  - **06-2024 | 1080p-Video & Kamerasteuerung (Kling AI & Luma Dream Machine):** Produktreife Videomodelle mit realistischer Physik und gezielter Kameraführung.
+  - **08-2024 | Open-Weight-Bildstandard (Black Forest Labs, FLUX.1):** Neuer Open-Source-Maßstab für Bildqualität, Prompt-Treue und Anatomie nach Stable Diffusion.
+  - **10-2024 / 03-2025 | Charakter-Konsistenz & Motion Capture (Runway Act-One & Gen-4):** Webcam-Facial-Capture und konsistente Figuren/Sets über mehrere Kameraeinstellungen hinweg.
+  - **03-2025 | Native Multimodale Bildgenerierung (OpenAI GPT-4o & Google Gemini):** Direkte, dialogbasierte Bildgenerierung und -editierung im Chat statt isolierter Diffusions-Pipelines.
+  - **05-2025 / 09-2025 | Natives Video + Audio (Google DeepMind Veo 3 & OpenAI Sora 2):** Gemeinsame Generierung von Video, lippensynchronem Dialog und Soundeffekten in einem Durchgang (*Veo 3* 05-2025, *Sora 2* 09-2025).
+  - **2025 / 2026 | Interaktive Weltmodelle & 3D-Assets (Google Genie 2/3, World Labs, Meshy):** Echtzeit-generierte, begehbare 3D-Umgebungen und spielfertige 3D-Modelle aus Einzelbildern oder Prompts.
+
+- AI-Security (Angriffe, Abwehr, Agenten & Governance)
+  - **2018 / 2019 | Adversarial ML & Model Evasion / Extraction (NIST & Forschung):** Frühe Systematisierung von Perturbations, Membership Inference und Modell-Diebstahl – Basis für spätere Bedrohungsmodelle bei generativen Systemen.
+  - **01-2023 | NIST AI Risk Management Framework / AI RMF 1.0:** Erster breit rezipierter Risikorahmen (*Govern, Map, Measure, Manage*) zur Strukturierung von Vertrauenswürdigkeit und Sicherheit bei KI-Systemen.
+  - **02-2023 | Indirect Prompt Injection (Greshake et al.):** Nachweis, dass externe Inhalte (Webseiten, E-Mails, Dokumente) LLM-Kontexte fremdsteuern und Daten abfließen lassen können.
+  - **07-2023 | OWASP Top 10 for LLM Applications (2023) ⭐:** Erster Branchenstandard zu LLM-Schwachstellen mit *Prompt Injection*, *Insecure Output Handling*, *Training Data Poisoning* und *Excessive Agency* als Leitbegriffen.
+  - **10-2023 | MITRE ATLAS für LLMs & KI-Supply-Chain:** Erweiterung der adversarialen Taktiken und Techniken auf Sprachmodelle, Vektor-Datenbanken, Plugins und Modell-Lieferketten.
+  - **03-2024 | Input/Output Guardrails & NeMo Guardrails / Llama Guard:** Durchbruch programmierbarer Leitplanken, Topic-/Jailbreak-Filter und spezialisierter Safety-Klassifikatoren vor und nach dem Modellaufruf.
+  - **07-2024 | NIST AI RMF Generative AI Profile (NIST AI 600-1) ⭐:** Spezifisches Risikoprofil für GenAI mit 12 Risiko-Kategorien, Red-Teaming-Fokus und *Content Provenance* (Wasserzeichen, C2PA, Metadaten).
+  - **08-2024 | EU AI Act Inkrafttreten (Verordnung (EU) 2024/1689):** Start des gestaffelten EU-Rechtsrahmens mit Risikoklassen, Transparenzpflichten und Vorgaben für General-Purpose-AI-Modelle.
+  - **11-2024 | OWASP Top 10 for LLM Applications (2025) ⭐:** Aktualisierung mit stärkerem Fokus auf *Sensitive Information Disclosure*, *Supply Chain*, *System Prompt Leakage*, *Vector & Embedding Weaknesses* sowie *Unbounded Consumption* inkl. *Denial of Wallet*.
+  - **02-2025 | EU AI Act Verbote & AI Literacy:** Geltungsbeginn unzulässiger KI-Praktiken (Art. 5) und der Pflicht zur KI-Kompetenz (Art. 4) in Unternehmen.
+  - **2025 | Agentic Security, MCP-Risiken & Tool Poisoning ⭐:** Sicherheitsfokus verschiebt sich auf autonome Agenten, *Tool Poisoning*, *Rug Pulls*, *Cross-Server Shadowing*, unautorisierte Tool-Aufrufe und strikte Sandboxing-/Least-Privilege-Kontrollen.
+  - **08-2025 / 12-2025 | EU AI Act GPAI-Pflichten & Transparenzregeln (Art. 50):** Anwendung der Regeln für General-Purpose-AI-Modelle, Governance-Strukturen und Kennzeichnungspflichten synthetischer Inhalte.
+  - **2025 / 2026 | AI Red-Teaming, Prompt-Shields & Runtime-Policy-Gateways:** Etablierung automatisierter Red-Teaming-Pipelines, Zero-Trust-Identitätsprüfungen bei Tool-/MCP-Calls und Echtzeit-Durchsetzung von Richtlinien im laufenden Betrieb.
+  - **04-2026 | Claude Mythos & Project Glasswing (Anthropic) ⭐:** Modellklasse mit starker autonomer Schwachstellen- und Zero-Day-Analyse, begleitet von *Project Glasswing* (kontrollierter Zugang für geprüfte Verteidiger/Infrastrukturen) sowie Export- und Zugriffskontrollen wegen Dual-Use-Risiken.
+  - **06-2026 / 11-2026 | Mythos 5 bis Mythos 5.2 & Cyber Verification:** Weiterentwicklung der spezialisierten Cyber-/Bio-Modellreihe (inkl. *Mythos 5*, *Mythos 5.1* und *Mythos 5.2*) mit verifiziertem Zugang über Sicherheits-/Cyber-Programme statt freiem Massen-Rollout.
+
 
 ## Lernmaterialien
 
@@ -500,6 +594,8 @@ Exemplarische **Top-10-Liste** relevanter Slash-Commands, am Beispiel agy / anti
 		- [COPE Focus on Artificial Intelligence](https://publicationethics.org/cope-focus/artificial-intelligence), Kuratierte Linksammlung [OWID – Gute wissenschaftliche Praxis & KI](https://ombudsgremium.de/12365/gute-wissenschaftliche-praxis-und-kuenstliche-intelligenz/)
 
 ## KI-Modelle
+
+Hintergrund: Digitale Souveränität, entweder per Local-AI oder Aufbau einer eigenen Private Cloud
 
 - Text/Coding (with Reasoning and Vision support, for modern coding harnesses)
 	- Int'l (Multilingual):
