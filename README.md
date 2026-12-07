@@ -40,6 +40,7 @@ Dies ist sowohl eine Tool-Sammlung als auch ein digitaler Ressourcen-Pool mit ko
 - [Slash-Commands und Skills](#slash-commands-und-skills)
 - [Vergleichbare Review- und Verify-Workflows](#vergleichbare-review--und-verify-workflows)
 - [Bonus: Live-Übersetzung Hörsäle unds Konferenzen](#bonus-live-ubersetzung-horsale-unds-konferenzen)
+- [Agentic Engineering Nachrichten](#agentic-engineering-nachrichten)
 - [Anhang: Schwesterseiten](#anhang-schwesterseiten)
 - [Footer](#footer)
 
@@ -198,7 +199,7 @@ Dies ist sowohl eine Tool-Sammlung als auch ein digitaler Ressourcen-Pool mit ko
 - Dann [CLAUDE.md/AGENTS.md](https://github.com/multica-ai/andrej-karpathy-skills/blob/main/CLAUDE.md).
 - Dann Skills, bspw. [ECC](https://github.com/affaan-m/ecc)- oder [AAS](https://aaskills.tech/)-analog.
 - Dann All-In. (Mindset! AI-first. "We build a software factory that builds the product. We do not build the product.")
-- Dann die richtige Echokammer. (bspw. [Simon Willison](https://simonwillison.net/)!)
+- Dann die richtige Echokammer. (bspw. [Simon Willison](https://simonwillison.net/), sowie Maxi Contieris [AI Coding Tips](https://maximilianocontieri.com/ai-coding-tips))
 	- Selbstcheck: "Inwiefern sind bei dir [Meilensteine](#meilensteine-in-genai) zeitnah angekommen?" (Multimodal (Vision/Gemini), CoT, Reasoning/o1, Mixture-of-Experts/DeepSeek, 200Ks-Context/Sonnet), Agents/Actions, Flows/n8n, TUI Coding Harness, AGENTS.md, MCP, Whisper/STT, Loops/Always-On/Claw, Skills, Context Engineering, 1T+ Modelle, 1M Context, etc. pp.)
 - Dann 6GL aka [Natural Language Programming](https://www.cs.utexas.edu/~EWD/transcriptions/EWD06xx/EWD667.html) (Programmier-Ebene)
 	- Andrej Karpathy betonte „agentic programming as a tool“, bei der Vibe-Coding-Begriffsbildung
@@ -226,6 +227,8 @@ Vibe Coding Referenzprojekt für Einsteiger mit kleinen Projekten (ca. 1-wöchig
 
 - **Welches Modell passt in meine Grafikkarte?** → Nutzt den **[VRAM Calculator](https://apxml.com/tools/vram-calculator)** ⭐
   - (Wer die zugrunde liegenden Infos ebenfalls gelesen hat? Natürlich das freundliche Freibier-Frontier-Modell deiner Wahl, d.h. der Bot berät hierzu ebenfalls zuverlässig.)*
+  - Speed-Simulation [llmspeed.dev](https://llmspeed.dev/)
+  - Community [LocalMaxxing](https://www.localmaxxing.com/)
 
 - **„DeepSeek als Alternative zu Claude Code oder GitHub Copilot?“ ist die falsche Fragestellung.**
   Die eigentliche Einordnung ist:
@@ -647,6 +650,8 @@ Exemplarische **Top-10-Liste** relevanter Slash-Commands, am Beispiel agy / anti
 
 Hintergrund: Digitale Souveränität, entweder per Local-AI (Entry-Tier) oder Aufbau einer eigenen Private Cloud (Mid-Tier/Frontier).
 
+- Nennenswerte Einführungen
+	- Hackernoon [The 20 Best Local LLMs of 2026: A Complete Guide for Enterprises and Power Users](https://hackernoon.com/the-20-best-local-llms-of-2026-a-complete-guide-for-enterprises-and-power-users) (inkl. Hintergrundwissen über Quantisierung)
 - Text/Coding (with Reasoning and Vision support, for modern coding harnesses)
 	- Int'l (Multilingual):
 		- Entry-Tier/Lightweight: Alibaba [Qwen](https://huggingface.co/Qwen), Google [gemma](https://huggingface.co/google)
@@ -719,7 +724,7 @@ Hintergrund: Digitale Souveränität, entweder per Local-AI (Entry-Tier) oder Au
 - Cowork / Desktop Assistants / Always-on Agents / Autonomer Digitaler Mitarbeiter
 	- Vorbild [OpenClaw](https://openclaw.ai/) von Peter Steinberger: Omnichannel-Anbindung, Autonome Trigger, Learning from behaviour, Allround-Assistenz und System-Automatisierung
 	- Marktführer (Commercial/Vendor-lock-in):
-		- Meta [Muse](https://ai.meta.com/muse/) (+HW = [Charm](https://www.meta.com/de/muse-charm/)), xAI [Grok Bot](https://x.ai/bot), OpenAI [Dots](https://chatgpt.com/dots), Google [Gemini Tasks](https://gemini.google/overview/apps/) (früher: Gemini Spark), Anthropic [Claude Duet](https://claude.com/product/claude-duet), Microsoft [Autopilot](https://learn.microsoft.com/copilot/autopilot/overview) (früher MS Scout)
+		- Meta [Muse](https://ai.meta.com/muse/) (+HW = [Charm](https://www.meta.com/de/muse-charm/)), xAI [Grok Bot](https://x.ai/bot), OpenAI [Dots](https://chatgpt.com/dots), Google [Gemini Tasks](https://gemini.google/overview/apps/) (früher: Gemini Spark), Anthropic [Claude Duet](https://claude.com/product/claude-duet), Perplexity [Computer](https://www.perplexity.ai/products/computer), Microsoft [Autopilot](https://learn.microsoft.com/copilot/autopilot/overview) (früher MS Scout)
 		- Holographic AI Companions: Razer [AVA](https://www.razer.com/razer-ava) (Weitere: [Gatebox](https://www.gatebox.ai/), [Code27](https://www.code27.co/), Desktop-Roboter wie [Loona](https://keyirobot.com/) oder [Emo](https://living.ai/))
 	- GUI: **[Eigent](https://www.eigent.ai/)** ⭐, **[EasyClaw](https://easyclaw.com/)** ⭐, [OpenClaw](https://openclaw.ai/), [PicoClaw](https://picoclaw.io/download/)
 		- Alle haben umfangreiche Connectoren auf Cloud-Dienste
@@ -1399,6 +1404,22 @@ Stand Oktober 2026
 		- [Azure AI Speech](https://azure.microsoft.com/en-us/products/ai-services/speech-to-text) - Integriertes Speech-Translation-SDK mit EU-Rechenzentren, Custom-Speech-Training für Fachtermini und bestehenden Hochschul-Rahmenverträgen.
 		- [Gemini Multimodal Live API](https://ai.google.dev/) - Direkte Audio-zu-Audio-Schnittstelle ohne getrennte ASR/TTS-Pipeline für minimale Ende-zu-Ende-Latenz.
 		- [OpenAI Realtime API](https://platform.openai.com/) - WebRTC-/WebSocket-basierte Speech-to-Speech-API für direkte Echtzeit-Audioübersetzung.
+
+## Agentic Engineering Nachrichten
+
+\[ Die folgende Liste erhebt keinen Anspruch auf Vollständigkeit; sie soll nur einen Impuls setzen, damit Sie ab Beginn eines Bachelorstudiums bereits entsprechende Nachrichten mitverfolgen. \]
+
+- Vibe Coding / Agentic Engineering / AI-SDLC:
+	- Thought Leaders: **[Andrej Karpathy](https://karpathy.ai/)** ⭐, **[Simon Willison](https://simonwillison.net/)** ⭐
+		- Weitere: [Steve Yegge](https://yegge.ai/), [Addy Osmani](https://addyosmani.com/blog/), [Peter Steinberger](https://steipete.me/)
+	- Practitioner, Engineering-Blogger: **[Maxi Contieri AI Coding Tips](https://maximilianocontieri.com/ai-coding-tips)** ⭐, **[Thomas Cherikal](https://hackernoon.com/u/thomascherickal)** ⭐
+		- Weitere: [Geoffrey Huntley](https://ghuntley.com/), [Armin Ronacher](https://lucumr.pocoo.org/), [Mitchell Hashimoto](https://mitchellh.com/writing), [Gene Kim](https://www.itrevolution.com/), [swyx (Shawn Wang)](https://www.latent.space/)
+	- AI Labs
+		- US: [Meta AI](https://ai.meta.com/blog/), [Google AI](https://blog.google/technology/ai/), [xAI](https://x.ai/news), [NVidia Deep Learning](https://blogs.nvidia.com/blog/category/deep-learning/), [Microsoft Research](https://www.microsoft.com/en-us/research/blog/)
+		- CN: [DeepSeek](https://api-docs.deepseek.com/news), [Alibaba Qwen](https://qwen.ai/research), [Moonshot AI](https://platform.moonshot.ai/blog), [Z.ai GLM](https://z.ai/) (unter der Link "Tech Blog"), [MiniMax](https://www.minimax.io/news), Tencent [Hunyuan](https://cloud.tencent.com/developer/article)
+		- FR/EU: [Mistral](https://mistral.ai/news/)
+		- DE: Black Forest Labs (BFL) [FLUX](https://bfl.ai/blog), Aleph Alpha [Kolibri](https://aleph-alpha.com/news/), [Soofi Consortium](https://www.soofi.info/presse-and-events/)
+- Weitere Themengebiete: Schwesterseite [Awesome Basics » Informatik Nachrichten](https://github.com/cyberlytics/awesome-basics#informatik-nachrichten)
 
 ## Anhang: Schwesterseiten
 
