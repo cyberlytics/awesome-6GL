@@ -37,6 +37,7 @@ Dies ist sowohl eine Tool-Sammlung als auch ein digitaler Ressourcen-Pool mit ko
 - [Bildmaterialien Werkzeuge](#bildmaterialien-werkzeuge)
 - [Sprach-Werkzeuge](#sprach-werkzeuge)
 - [AI Detectors / High-Tech Plagiarism](#ai-detectors--high-tech-plagiarism)
+- [GenAI-Rechenzentren](#genai-rechenzentren)
 - [Slash-Commands und Skills](#slash-commands-und-skills)
 - [Vergleichbare Review- und Verify-Workflows](#vergleichbare-review--und-verify-workflows)
 - [Bonus: Live-Übersetzung Hörsäle unds Konferenzen](#bonus-live-ubersetzung-horsale-unds-konferenzen)
@@ -718,53 +719,6 @@ Hintergrund: Digitale Souveränität, entweder per Local-AI (Entry-Tier) oder Au
 	- AI-Coder Model-Benchmark: [Eval Plus](https://evalplus.github.io/leaderboard.html)
 	- Text-to-Image: Artificial Analysis [Image AI Model & Provider Leaderboard](https://artificialanalysis.ai/text-to-image) | [Benchmarking-Awesome-Diffusion-Models](https://github.com/Schuture/Benchmarking-Awesome-Diffusion-Models)
 
-
-
-### Enterprise GenAI-Rechenzentren in DE und EU
-
-- Web-basierte UI (Chat-Oberflächen & Workspaces):
-	- DE: **[CompanyGPT (innFactory)](https://innfactory.ai/de/leistungen/companygpt/)** ⭐, [Aleph Alpha (PhariaAI)](https://aleph-alpha.com/)
-	- DE aber keine eigenen Rechenzentren: [Langdock](https://www.langdock.com/), [meinGPT](https://meingpt.com/), [nele.ai](https://www.nele.ai/)
-	- DE aber Huawei-Stack: [DeutschlandGPT](https://dialog.deutschlandgpt.de/) (via Open Telekom Cloud)
-	- FR: [Mistral AI (Team / Enterprise)](https://chat.mistral.ai/), [LightOn](https://www.lighton.ai/)
-	- CH: Infomaniak [Euria](https://www.infomaniak.com/de/euria) [kSuite Pro](https://www.infomaniak.com/de/ksuite/ksuite-pro)
-
-- API-first (Managed Inference & Modelle):
-	- DE: **[noris AI (nAI)](https://noris.cloud/nai/)** ⭐, [IONOS AI Model Hub](https://cloud.ionos.de/managed/ai-model-hub), [Aleph Alpha API](https://aleph-alpha.com/)
-	- DE (Bildgenerierung): [Black Forest Labs](https://bfl.ai/) = FLUX
-	- DE aber Huawei-Stack: [DeutschlandGPT API](https://www.deutschlandgpt.de/plattform/api) (via Open Telekom Cloud)
-	- FR: [Mistral AI – La Plateforme](https://console.mistral.ai/)
-	- CH: [Infomaniak AI Tools API](https://www.infomaniak.com/de/hosting/ai-services), [Swisscom](https://www.swisscom.ch/), [Exoscale](https://www.exoscale.com/)
-
-- Cloud IaaS (Dedizierte GPU- & TPU-Rechenzentren):
-	- DE: [Northern Data / Taiga Cloud](https://northerndata.de/), [partimus GPU Cloud](https://partimus.com/leistungen/gpu-cloud/), [Hetzner Dedicated GPU](https://www.hetzner.com/dedicated-rootserver/), [STACKIT](https://www.stackit.de/), [IONOS Cloud](https://cloud.ionos.de/)
-	- DE aber Huawei-Stack: [T Cloud Public / Open Telekom Cloud](https://www.open-telekom-cloud.com/)
-	- FR: [Scaleway](https://www.scaleway.com/en/gpu-instances/), [OVHcloud](https://www.ovhcloud.com/de/public-cloud/gpu/), [Mistral Compute](https://mistral.ai/cloud/compute/)
-	- NL & Nordics: [Nebius](https://nebius.com/), [UpCloud](https://upcloud.com/), [DataCrunch / Verda](https://verda.com/)
-	- CH & AT: [Exoscale GPU](https://www.exoscale.com/gpu/), [Infomaniak](https://www.infomaniak.com/)
-	- DE/EU (Sovereign Clouds mit US-Hyperscaler-Tech): [Delos Cloud](https://www.deloscloud.de/), [T-Systems Sovereign Cloud](https://www.t-systems.com/), [AWS European Sovereign Cloud](https://aws.amazon.com/de/compliance/europe-digital-sovereignty/), [Google Cloud (inkl. Cloud TPUs)](https://cloud.google.com/tpu)
-	- US-Neoclouds mit EU-Standorten: [CoreWeave](https://www.coreweave.com/)
-
-### Privatnutzer GenAI-Cloud in DE und EU
-
-- Web-basierte UI (Direkt nutzbare Chat- & Kreativ-Apps):
-	- DE (ohne Huawei): «niemand» 😔 (daher: [Mistral](https://chat.mistral.ai/) oder [Euria](https://euria.infomaniak.com/))
-	- DE aber Huawei-Stack: [DeutschlandGPT](https://dialog.deutschlandgpt.de/) (via Open Telekom Cloud)
-	- DE (Bildgenerierung): [Black Forest Labs – FLUX Playground](https://playground.bfl.ai/)
-	- FR: **[Mistral AI](https://chat.mistral.ai/)** ⭐
-	- CH: Infomaniak **[Euria](https://euria.infomaniak.com/)** ⭐ sowie [my kSuite](https://www.infomaniak.com/de/ksuite/myksuite)
-
-- API-first (Pay-as-you-go ohne Enterprise-Vertrag):
-	- DE: [IONOS AI Model Hub](https://cloud.ionos.de/managed/ai-model-hub), [Black Forest Labs API](https://bfl.ai/)
-	- FR: [Mistral AI API](https://console.mistral.ai/)
-	- CH: [Infomaniak AI Tools API](https://www.infomaniak.com/de/hosting/ai-services)
-
-- On-Demand GPU-Instanzen (Self-Hosting & Training):
-	- DE: [Hetzner](https://www.hetzner.com/)
-	- FR: [Scaleway GPU Instances](https://www.scaleway.com/en/gpu-instances/), [OVHcloud Public Cloud GPU](https://www.ovhcloud.com/de/public-cloud/gpu/)
-	- NL: [Nebius AI Cloud](https://nebius.com/)
-
-
 ## Personal AI Agent
 
 - Cowork / Desktop Assistants / Always-on Agents / Autonomer Digitaler Mitarbeiter
@@ -1375,6 +1329,54 @@ Selbst wenn de Verwendung von generativer KI zur Text-Erstellung Ihrer Abschluss
 	- **[Google SynthID Detector](https://synthid.com/)** ⭐, [Sightengine AI](https://sightengine.com/detect-ai-generated-videos), [Diopter AI](https://diopter.ai/deepfake-video-detector), [ZeroTrue](https://zerotrue.app/detectors/video-deepfake), [DeepfakeDetection.io](https://deepfakedetection.io/deepfake-video-detection), [Isgen AI Video Detector](https://isgen.ai/ai-video-detector), [BitMind](https://bitmind.ai/detect), …
 	- (€:) [Hive Detect](https://hivedetect.ai/), [Detect Video AI](https://detectvideo.ai/), …
 	- Forschung/Hochschulen: [InVID](https://www.invid-project.eu/), [TrueMedia.org](https://www.truemedia.org/)
+
+## GenAI-Rechenzentren
+
+Schwerpunkt: in DE und EU sowie Schweiz!
+
+### Enterprise GenAI-Rechenzentren
+
+- Web-basierte UI (Chat-Oberflächen & Workspaces):
+	- DE: **[CompanyGPT (innFactory)](https://innfactory.ai/de/leistungen/companygpt/)** ⭐, [Aleph Alpha (PhariaAI)](https://aleph-alpha.com/)
+	- DE aber keine eigenen Rechenzentren: [Langdock](https://www.langdock.com/), [meinGPT](https://meingpt.com/), [nele.ai](https://www.nele.ai/)
+	- DE aber Huawei-Stack: [DeutschlandGPT](https://dialog.deutschlandgpt.de/) (via Open Telekom Cloud)
+	- FR: [Mistral AI (Team / Enterprise)](https://chat.mistral.ai/), [LightOn](https://www.lighton.ai/)
+	- CH: Infomaniak [Euria](https://www.infomaniak.com/de/euria) [kSuite Pro](https://www.infomaniak.com/de/ksuite/ksuite-pro)
+
+- API-first (Managed Inference & Modelle):
+	- DE: **[noris AI (nAI)](https://noris.cloud/nai/)** ⭐, [IONOS AI Model Hub](https://cloud.ionos.de/managed/ai-model-hub), [Aleph Alpha API](https://aleph-alpha.com/)
+	- DE (Bildgenerierung): [Black Forest Labs](https://bfl.ai/) = FLUX
+	- DE aber Huawei-Stack: [DeutschlandGPT API](https://www.deutschlandgpt.de/plattform/api) (via Open Telekom Cloud)
+	- FR: [Mistral AI – La Plateforme](https://console.mistral.ai/)
+	- CH: [Infomaniak AI Tools API](https://www.infomaniak.com/de/hosting/ai-services), [Swisscom](https://www.swisscom.ch/), [Exoscale](https://www.exoscale.com/)
+
+- Cloud IaaS (Dedizierte GPU- & TPU-Rechenzentren):
+	- DE: [Northern Data / Taiga Cloud](https://northerndata.de/), [partimus GPU Cloud](https://partimus.com/leistungen/gpu-cloud/), [Hetzner Dedicated GPU](https://www.hetzner.com/dedicated-rootserver/), [STACKIT](https://www.stackit.de/), [IONOS Cloud](https://cloud.ionos.de/)
+	- DE aber Huawei-Stack: [T Cloud Public / Open Telekom Cloud](https://www.open-telekom-cloud.com/)
+	- FR: [Scaleway](https://www.scaleway.com/en/gpu-instances/), [OVHcloud](https://www.ovhcloud.com/de/public-cloud/gpu/), [Mistral Compute](https://mistral.ai/cloud/compute/)
+	- NL & Nordics: [Nebius](https://nebius.com/), [UpCloud](https://upcloud.com/), [DataCrunch / Verda](https://verda.com/)
+	- CH & AT: [Exoscale GPU](https://www.exoscale.com/gpu/), [Infomaniak](https://www.infomaniak.com/)
+	- DE/EU (Sovereign Clouds mit US-Hyperscaler-Tech): [Delos Cloud](https://www.deloscloud.de/), [T-Systems Sovereign Cloud](https://www.t-systems.com/), [AWS European Sovereign Cloud](https://aws.amazon.com/de/compliance/europe-digital-sovereignty/), [Google Cloud (inkl. Cloud TPUs)](https://cloud.google.com/tpu)
+	- US-Neoclouds mit EU-Standorten: [CoreWeave](https://www.coreweave.com/)
+
+### Privatnutzer GenAI-Cloud
+
+- Web-basierte UI (Direkt nutzbare Chat- & Kreativ-Apps):
+	- DE (ohne Huawei): «niemand» 😔 (daher: [Mistral](https://chat.mistral.ai/) oder [Euria](https://euria.infomaniak.com/))
+	- DE aber Huawei-Stack: [DeutschlandGPT](https://dialog.deutschlandgpt.de/) (via Open Telekom Cloud)
+	- DE (Bildgenerierung): [Black Forest Labs – FLUX Playground](https://playground.bfl.ai/)
+	- FR: **[Mistral AI](https://chat.mistral.ai/)** ⭐
+	- CH: Infomaniak **[Euria](https://euria.infomaniak.com/)** ⭐ sowie [my kSuite](https://www.infomaniak.com/de/ksuite/myksuite)
+
+- API-first (Pay-as-you-go ohne Enterprise-Vertrag):
+	- DE: [IONOS AI Model Hub](https://cloud.ionos.de/managed/ai-model-hub), [Black Forest Labs API](https://bfl.ai/)
+	- FR: [Mistral AI API](https://console.mistral.ai/)
+	- CH: [Infomaniak AI Tools API](https://www.infomaniak.com/de/hosting/ai-services)
+
+- On-Demand GPU-Instanzen (Self-Hosting & Training):
+	- DE: [Hetzner](https://www.hetzner.com/)
+	- FR: [Scaleway GPU Instances](https://www.scaleway.com/en/gpu-instances/), [OVHcloud Public Cloud GPU](https://www.ovhcloud.com/de/public-cloud/gpu/)
+	- NL: [Nebius AI Cloud](https://nebius.com/)
 
 
 ## Slash-Commands und Skills
