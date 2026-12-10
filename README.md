@@ -277,7 +277,6 @@ Gutes Preis/Leistungsverhältnis:
 		- Warnhinweis: [Ist die regionsübergreifende Weitergabe ein Verstoß gegen die Nutzungsbedingungen der Anbieter?](https://www.perplexity.ai/search/new?q=Beim+Kauf+internationaler+Subscriptions+(bspw.+indischen+Ursprungs)%3A+Ist+eine+reine+regionale+Umgehung+ein+Verstoß+gegen+deutsches+Recht%3F+Ist+es+ein+Verstoß+gegen+Googles+Nutzungsbedingungen%3F+Sind+Googles+Nutzungsbedingungen+in+Deutschland+in+der+bestehenden+Form+überhaupt+rechtswirksam%3F)
 		- Angebote u.a. via [driffle](https://driffle.com/de/store?q=Google%20AI%20Pro) oder [kinguin](https://www.kinguin.net/listing?active=1&hideUnavailable=0&type=all&phrase=Google%20AI%20Pro%2018%20months)
 
-
 Exemplarische **Top-10-Liste** relevanter Slash-Commands, am Beispiel agy / antigravity CLI:
 
 | Top-10 Commands           | Semantics                                                                                 |
@@ -715,9 +714,56 @@ Hintergrund: Digitale Souveränität, entweder per Local-AI (Entry-Tier) oder Au
 	- India: Sarvam AI [Sarvam](https://huggingface.co/sarvamai), Ola Krutrim [Krutrim](https://huggingface.co/krutrim-ai-labs), AI4Bharat [Airavata / IndicTrans](https://huggingface.co/ai4bharat)
 - Model Benchmarks:
 	- Open LLM Model-Benchmark: [Open LLM Leaderboard](https://huggingface.co/spaces/open-llm-leaderboard/blog) sowie [MTEB Leaderboard](https://huggingface.co/spaces/mteb/leaderboard)
-	- Closed LLM Model-Benchmark: [BenchLM](https://benchlm.ai/), [Artificial Analysis](https://artificialanalysis.ai/leaderboards/models), …
+	- Closed LLM Model-Benchmark: **[Artificial Analysis](https://artificialanalysis.ai/models)** ⭐, [BenchLM](https://benchlm.ai/), …
 	- AI-Coder Model-Benchmark: [Eval Plus](https://evalplus.github.io/leaderboard.html)
 	- Text-to-Image: Artificial Analysis [Image AI Model & Provider Leaderboard](https://artificialanalysis.ai/text-to-image) | [Benchmarking-Awesome-Diffusion-Models](https://github.com/Schuture/Benchmarking-Awesome-Diffusion-Models)
+
+
+
+### Enterprise GenAI-Rechenzentren in DE und EU
+
+- Web-basierte UI (Chat-Oberflächen & Workspaces):
+	- DE: **[CompanyGPT (innFactory)](https://innfactory.ai/de/leistungen/companygpt/)** ⭐, [Aleph Alpha (PhariaAI)](https://aleph-alpha.com/)
+	- DE aber keine eigenen Rechenzentren: [Langdock](https://www.langdock.com/), [meinGPT](https://meingpt.com/), [nele.ai](https://www.nele.ai/)
+	- DE aber Huawei-Stack: [DeutschlandGPT](https://dialog.deutschlandgpt.de/) (via Open Telekom Cloud)
+	- FR: [Mistral AI (Team / Enterprise)](https://chat.mistral.ai/), [LightOn](https://www.lighton.ai/)
+	- CH: Infomaniak [Euria](https://www.infomaniak.com/de/euria) [kSuite Pro](https://www.infomaniak.com/de/ksuite/ksuite-pro)
+
+- API-first (Managed Inference & Modelle):
+	- DE: **[noris AI (nAI)](https://noris.cloud/nai/)** ⭐, [IONOS AI Model Hub](https://cloud.ionos.de/managed/ai-model-hub), [Aleph Alpha API](https://aleph-alpha.com/)
+	- DE (Bildgenerierung): [Black Forest Labs](https://bfl.ai/) = FLUX
+	- DE aber Huawei-Stack: [DeutschlandGPT API](https://www.deutschlandgpt.de/plattform/api) (via Open Telekom Cloud)
+	- FR: [Mistral AI – La Plateforme](https://console.mistral.ai/)
+	- CH: [Infomaniak AI Tools API](https://www.infomaniak.com/de/hosting/ai-services), [Swisscom](https://www.swisscom.ch/), [Exoscale](https://www.exoscale.com/)
+
+- Cloud IaaS (Dedizierte GPU- & TPU-Rechenzentren):
+	- DE: [Northern Data / Taiga Cloud](https://northerndata.de/), [partimus GPU Cloud](https://partimus.com/leistungen/gpu-cloud/), [Hetzner Dedicated GPU](https://www.hetzner.com/dedicated-rootserver/), [STACKIT](https://www.stackit.de/), [IONOS Cloud](https://cloud.ionos.de/)
+	- DE aber Huawei-Stack: [T Cloud Public / Open Telekom Cloud](https://www.open-telekom-cloud.com/)
+	- FR: [Scaleway](https://www.scaleway.com/en/gpu-instances/), [OVHcloud](https://www.ovhcloud.com/de/public-cloud/gpu/), [Mistral Compute](https://mistral.ai/cloud/compute/)
+	- NL & Nordics: [Nebius](https://nebius.com/), [UpCloud](https://upcloud.com/), [DataCrunch / Verda](https://verda.com/)
+	- CH & AT: [Exoscale GPU](https://www.exoscale.com/gpu/), [Infomaniak](https://www.infomaniak.com/)
+	- DE/EU (Sovereign Clouds mit US-Hyperscaler-Tech): [Delos Cloud](https://www.deloscloud.de/), [T-Systems Sovereign Cloud](https://www.t-systems.com/), [AWS European Sovereign Cloud](https://aws.amazon.com/de/compliance/europe-digital-sovereignty/), [Google Cloud (inkl. Cloud TPUs)](https://cloud.google.com/tpu)
+	- US-Neoclouds mit EU-Standorten: [CoreWeave](https://www.coreweave.com/)
+
+### Privatnutzer GenAI-Cloud in DE und EU
+
+- Web-basierte UI (Direkt nutzbare Chat- & Kreativ-Apps):
+	- DE (ohne Huawei): «niemand» 😔 (daher: [Mistral](https://chat.mistral.ai/) oder [Euria](https://euria.infomaniak.com/))
+	- DE aber Huawei-Stack: [DeutschlandGPT](https://dialog.deutschlandgpt.de/) (via Open Telekom Cloud)
+	- DE (Bildgenerierung): [Black Forest Labs – FLUX Playground](https://playground.bfl.ai/)
+	- FR: **[Mistral AI](https://chat.mistral.ai/)** ⭐
+	- CH: Infomaniak **[Euria](https://euria.infomaniak.com/)** ⭐ sowie [my kSuite](https://www.infomaniak.com/de/ksuite/myksuite)
+
+- API-first (Pay-as-you-go ohne Enterprise-Vertrag):
+	- DE: [IONOS AI Model Hub](https://cloud.ionos.de/managed/ai-model-hub), [Black Forest Labs API](https://bfl.ai/)
+	- FR: [Mistral AI API](https://console.mistral.ai/)
+	- CH: [Infomaniak AI Tools API](https://www.infomaniak.com/de/hosting/ai-services)
+
+- On-Demand GPU-Instanzen (Self-Hosting & Training):
+	- DE: [Hetzner](https://www.hetzner.com/)
+	- FR: [Scaleway GPU Instances](https://www.scaleway.com/en/gpu-instances/), [OVHcloud Public Cloud GPU](https://www.ovhcloud.com/de/public-cloud/gpu/)
+	- NL: [Nebius AI Cloud](https://nebius.com/)
+
 
 ## Personal AI Agent
 
@@ -1120,7 +1166,35 @@ Hintergrund: Digitale Souveränität, entweder per Local-AI (Entry-Tier) oder Au
 
 ## Vibe Science Werkzeuge
 
-- [K-Dense BYOK](https://github.com/K-Dense-AI/k-dense-byok)
+- Vibe Wissensaufbau (Quellengebunden / Academic Mode): **[Perplexity Academic](https://www.perplexity.ai/academic)** ⭐, [SciSpace](https://scispace.com/)
+- Vibe Literaturrecherche: **[Connected Papers](https://www.connectedpapers.com)** ⭐, [ResearchRabbit](https://www.researchrabbit.ai/), [Open Knowledge Maps](https://openknowledgemaps.org/), [Consensus](https://consensus.app/search/), [Undermind](https://www.undermind.ai/)
+- Quellengebundene Wissensbasis & Synthese
+	- Einordnung: high-accuracy retrieval augmented generation (RAG) on PDFs, text files, and office documents
+	- Cloud:
+		- [NotebookLM](https://notebooklm.google.com/)
+	- CLI/TUI:
+		- [PaperQA2](https://github.com/Future-House/paper-qa) – Open-Source-RAG-Agent für wissenschaftliche PDFs mit Fokus auf Zitationspräzision
+- Deep Research Agents
+	- Cloud:
+		- Stanford **[STORM](https://storm.genie.stanford.edu/)** ⭐ (Storm, Co-STORM, Data-STORM)
+	- Skills:
+		- **[GPT Researcher](https://www.skills.sh/assafelovic/gpt-researcher/gpt-researcher)** ⭐: Deep Research
+		- [K-Dense Scientific Agent Skills](https://github.com/k-dense-ai/scientific-agent-skills): validierte wissenschaftliche Skills und Datenbank-Workflows (Biologie, Chemie, Medizin u. a.)
+		- [KalarisLabs Research Agent Skills](https://github.com/kalarislabs/research-agent-skills): Skills für Systematic Reviews, Zitations-Verifikation (Crossref/arXiv) und Journal-Checklisten
+		- [Orchestra AI Research Skills](https://github.com/Orchestra-Research/AI-Research-SKILLs): 98 Open-Source-Skills für autonome ML-/KI-Forschung von Ideation bis LaTeX-Paper
+		- [Academic Deep Research Skill](https://github.com/kesslerio/academic-deep-research-skill): Skill für mehrstufige Tiefenrecherche mit Checkpoints und APA-Zitationen
+	- CLI/TUI:
+		- K-Dense BYOK [Kady](https://github.com/k-dense-ai/k-dense-byok)
+	- Web/Self-Hosted:
+		- [GPT Researcher](https://github.com/assafelovic/gpt-researcher) – Autonomer Deep-Research-Agent (inkl. MCP-Server und Skill-Integration)
+		- Stanford [STORM](https://github.com/stanford-oval/storm) (Storm, Co-STORM, Data-STORM)
+- LaTeX & Typst: [**SciPen Studio**](https://github.com/scipenai/scipen-studio) ⭐ (AI-first academic writing IDE for LaTeX & Typst), [**Texpile**](https://texpile.com/docs/ai-assistant) ⭐ (LaTeX & Typst editor and MCP integration; delegates AI work to existing agents)
+- Weiterführende Quellen:
+	- [awesome lit-review-agent-tools](https://github.com/brycewang-stanford/lit-review-agent-tools)
+	- [Georgetown Univ.-Bib. Liste](https://guides.library.georgetown.edu/ai/tools)
+	- Ithaka S+R [Generative AI Product Tracker](https://sr.ithaka.org/our-work/generative-ai-product-tracker/) (for postsecondary faculty or students, for teaching, learning, or research activities)
+	- Traditionelle Werkzeuge: Schwesterseite [Awesome Thesis » Literaturrecherche & Wissensaufbau](https://github.com/cyberlytics/awesome-thesis-tools#literaturrecherche--wissensaufbau)
+
 
 ## Prompting Werkzeuge
 
