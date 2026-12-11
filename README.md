@@ -218,6 +218,7 @@ Dies ist sowohl eine Tool-Sammlung als auch ein digitaler Ressourcen-Pool mit ko
 	- Companion Tooling (Task- & Session-Memory, kein SDD-Framework):
 		- **[td](https://github.com/marcus/td/)** ⭐ (CLI Task-Management & Agent-Handoffs)
 - (Ausführlicherer **Lernpfad Agentic Engineering**? roadmap.sh [AI Agents](https://roadmap.sh/ai-agents))
+	- Hochschulkurs: Stanford [CS146S: The Modern Software Developer](https://themodernsoftware.dev/)
 
 Vibe Coding Referenzprojekt für Einsteiger mit kleinen Projekten (ca. 1-wöchige SW-Prototypen)?
 
@@ -546,7 +547,7 @@ Exemplarische **Top-10-Liste** relevanter Slash-Commands, am Beispiel agy / anti
 	- Artikel [I Built a 50-Node AI Pipeline in n8n. I Wouldn’t Do It Again.](https://medium.com/@danielschwartzer/i-built-a-50-node-ai-pipeline-in-n8n-i-wouldnt-do-it-again-a1b2d820ff30)
 	- Artikel [Why n8n Is No Longer Enough for AI Automation in 2026](https://growwstacks.com/blog/why-n8n-is-no-longer-enough-for-ai-automation)
 - Context Engineering bzw. Harness Engineering:
-	- Context Engineering: **[Glossar/Einführung](https://www.covasant.com/glossary-of-agentic-ai/context-engineering)** ⭐
+	- Context Engineering: **[Glossar/Einführung](https://www.covasant.com/glossary-of-agentic-ai/context-engineering)** ⭐, [The Context Tax: When to Compact](https://langwatch.ai/blog/context-tax-when-to-compact)
 	- Harness Engineering: [Ursprung OpenAI](https://openai.com/index/harness-engineering/), [Begriffsbildung](https://martinfowler.com/articles/harness-engineering.html), [Bild](https://miro.medium.com/v2/1*HwXogc5iVUSLXXuVuitMFQ.png)
 	- Context Management Core Operations: (1) **write** context out to storage, (2) **select** the slice each step needs, (3) **compress** what remains, and (4) **isolate** work into separate windows
 	- Methodenkoffer: @2: Favor agentic SKILLs over AGENTS.md (wegen [progressive disclosure](https://agentskills.io/home#how-do-agent-skills-work)). @3: Compress tool output. @3: Compact the history. @4: Isolate subtasks.
@@ -564,7 +565,15 @@ Exemplarische **Top-10-Liste** relevanter Slash-Commands, am Beispiel agy / anti
 		- [The End of Software Engineering (as we know it)](https://www.youtube.com/watch?v=j0XukGlEUTc) von Jan Bosch (2025)
 	- State-of-the-Art: [AI Unified Process](https://unifiedprocess.ai/) (Einstieg: [software-architektur.tv](https://software-architektur.tv/2026/01/16/folge298.html), [Video](https://tube.tchncs.de/w/mUmkL5mEFzYXD8dY4ixrTY)) mit Querbezug zu [Self-contained Systems](https://scs-architecture.org/) (SCS) von Innoq
 	- Weiterführende Quellen: roadmap.sh [Vibe Coding](https://roadmap.sh/vibe-coding) sowie [AI Product Builder](https://roadmap.sh/ai-product-builder) (und allg. [Product Design](https://roadmap.sh/product-design))
-- Spec-driven Development (SDD)
+- Agentic Engineering ⭐
+	- Internals & Harnesses: Video [Building a Coding Agent](https://youtube.com/watch?v=s7ZzkdvCMDY), Thread [Lessons from Building Claude Code](https://x.com/trq212/status/2027463795355095314?s=20), Paper [Dive into Claude Code](https://arxiv.org/pdf/2604.14228)
+	- Frameworks & MCP: [Enterprise MCP (Cloudflare)](https://blog.cloudflare.com/enterprise-mcp)
+	- Skills, CLI & Repo-Customizing: [I Still Prefer MCP Over Skills](https://david.coffee/i-still-prefer-mcp-over-skills), [AGENTS.md (Factory Docs)](https://docs.factory.com/harness/agents-md), [Steering Claude Code: Skills, Hooks, Rules, Subagents, and More](https://claude.com/resources/articles/steering-claude-code-skills-hooks-rules-subagents-and-more), [Writing a Good CLAUDE.md](https://hlyr.dev/blog/writing-a-good-claude-md)
+	- Agent-Ready Codebases: Video [Making Codebases Agent Ready](https://www.youtube.com/watch?v=ShuJ_CN6zr4), [Making Ergonomic Repositories](https://x.com/trybasis/status/2056881705269580023)
+	- Agentic Code Review: [Layered Code Review and Risk-Based Human Oversight](https://x.com/addyosmani/status/2114604912520921136), [Coordinating Specialist Review Agents at Scale](https://blog.cloudflare.com/ai-code-review), [Beyond the Diff: Context, Testing, and Model Selection](https://greptile.com/blog/how-to-build-a-code-review-agent)
+	- Background Agents & Software Factory: [Spotify: From Migration Scripts to Agent Fleets](https://engineering.atspotify.com/2025/11/spotifys-background-coding-agent-part-1), [Stripe: From Slack Message to Review-Ready PR](https://stripe.dev/blog/minions-stripes-one-shot-end-to-end-coding-agents), [Ramp: Giving Agents the Tools to Prove Their Work](https://builders.ramp.com/post/why-we-built-our-background-agent)
+	- AI-Native Teams, Costs & Taste: [SlopCodeBench: Measuring Code Quality Over Time](https://scbench.ai/), [Does AI Spending Translate to Faster Shipping?](https://substack.com/home/post/p-221357696), [Steps of AI Adoption](https://claude.ai/artifact/QhDZmzvWmorjQD65d1Emxa), [Uber Engineering: Managing AI Coding Costs](https://x.com/ubereng/status/2093444169037762840?s=43), 
+- Spec-driven Development (SDD) ⭐
 	- Basis von SDD: #1 Requirements Engineering, #2 Model-Driven Engineering, #3a Test-Driven Development und #3b Behavior-Driven Development (zu diesen klassischen Themen: vgl. Schwesterseite [awesome-basics](https://github.com/cyberlytics/awesome-basics))
 	- Einstieg SDD:
 		- Paper [The Impact of GenAI on the Future of Requirements Engineering](https://arxiv.org/abs/2609.05667) (2026)
@@ -717,7 +726,33 @@ Hintergrund: Digitale Souveränität, entweder per Local-AI (Entry-Tier) oder Au
 	- Open LLM Model-Benchmark: [Open LLM Leaderboard](https://huggingface.co/spaces/open-llm-leaderboard/blog) sowie [MTEB Leaderboard](https://huggingface.co/spaces/mteb/leaderboard)
 	- Closed LLM Model-Benchmark: **[Artificial Analysis](https://artificialanalysis.ai/models)** ⭐, [BenchLM](https://benchlm.ai/), …
 	- AI-Coder Model-Benchmark: [Eval Plus](https://evalplus.github.io/leaderboard.html)
+	- Coding Agent Benchmarks: [WarpBench: Evaluating Coding Agents](https://warp.dev/factories/benchmarks/warpbench)
 	- Text-to-Image: Artificial Analysis [Image AI Model & Provider Leaderboard](https://artificialanalysis.ai/text-to-image) | [Benchmarking-Awesome-Diffusion-Models](https://github.com/Schuture/Benchmarking-Awesome-Diffusion-Models)
+
+### Aktiver PII-/Datenschutz-Filter
+
+Fokus: Anonymisierung, Pseudonymisierung & Re-Hydration vor/nach LLM-Calls
+
+- **Gateways, Proxys & Guardrail-Middleware**:
+	- Open Source / Self-Hosted:
+		- **[Microsoft Presidio](https://github.com/data-privacy-stack/presidio)** ⭐ (De-facto-Standard für Erkennung & reversible Maskierung/Re-Hydration; via Docker/Python oder als Sidecar-Engine hinter Gateways)
+		- [LiteLLM Proxy](https://docs.litellm.ai/docs/proxy/guardrails/pii_masking_v2) (zentrales LLM-Gateway mit nativem Presidio- & DataFog-Guardrail für `pre_call`/`post_call` Masking, Blocking & Output-Re-Hydration)
+		- [DataFog](https://github.com/DataFog/datafog-python) (ultra-schnelle, lokale Rust/Python PII-Firewall ohne Sidecar; inkl. DE-Regeln für IBAN/Steuer-ID/PLZ, MCP-Server & Claude-Code-Hook)
+		- [NVIDIA NeMo Guardrails](https://github.com/NVIDIA/NeMo-Guardrails) (programmierbare Dialog- & Policy-Rails mit integrierter Presidio-PII-Erkennung für Input, Output & RAG-Chunks)
+		- [Philter](https://github.com/philterd/philter) (Apache-2.0 API-Engine auf Basis von Phileas für regelbasierte + NLP-gestützte PII/PHI-Redaktion)
+		- *(BEWARE: [Protect AI LLM Guard](https://github.com/protectai/llm-guard) wurde im Juli 2026 archiviert und wird nicht mehr gewartet — für Neuprojekte stattdessen Presidio oder DataFog nutzen)*
+	- Commercial / Enterprise (Self-Hosted Container / Private Cloud möglich):
+		- [Private AI](https://www.private-ai.com/) (Docker-Container für On-Prem/Private Cloud, 50+ PII-Typen in ~50 Sprachen inkl. starkem Deutsch)
+		- [Kong AI Gateway](https://developer.konghq.com/plugins/ai-sanitizer/) (Enterprise-Plugin *AI PII Sanitizer* mit eigenem Docker-Sidecar & optionaler Antwort-Wiederherstellung)
+		- [Skyflow](https://www.skyflow.com/) / [Tonic Textual](https://www.tonic.ai/) / [Protecto](https://www.protecto.ai/) (Data-Privacy-Vaults & LLM-Privacy-Proxys mit deterministischer Tokenisierung)
+- **Dedizierte Open-Weights PII-Detection-Modelle** (für lokale Pipelines, spaCy/Presidio-Backends oder eigene Token-Classification-Services):
+	- Int'l (Multilingual):
+		- [iiiorg/piiranha-v1-detect-personal-information](https://huggingface.co/iiiorg/piiranha-v1-detect-personal-information) (0.3B, DeBERTa-basiert, erkennt 17 PII-Kategorien über EN/DE/FR/ES/IT/NL)
+		- [urchade/gliner_multi_pii-v1](https://huggingface.co/urchade/gliner_multi_pii-v1) / [knowledgator/gliner-pii-large-v1.0](https://huggingface.co/collections/knowledgator/gliner-pii) (Zero-Shot-/Span-NER für flexible PII-Labels ohne starres Schema; unterstützt u. a. DE/EN)
+		- [nvidia/gliner-PII](https://huggingface.co/nvidia/gliner-PII) (0.57B, trainiert auf Nemotron-PII für 55+ PII/PHI-Kategorien; primär EN)
+	- DE (German-optimized):
+		- **[naeyn/nobody-pii-de](https://huggingface.co/naeyn/nobody-pii-de)** ⭐ (0.3B, German-first GLiNER-Modell + deterministischer Layer für deutsche Adressen, Namen, Geburtsdaten, IBAN, Steuer-/Ausweisnummern; Apache-2.0)
+		- [Ar86Bat/multilang-pii-ner](https://huggingface.co/Ar86Bat/multilang-pii-ner) (XLM-RoBERTa-Base Token-Classifier speziell für DE/EN/FR/IT auf OpenPII-500k; MIT)
 
 ## Personal AI Agent
 
@@ -791,6 +826,7 @@ Hintergrund: Digitale Souveränität, entweder per Local-AI (Entry-Tier) oder Au
 			- **Pi** is best as a minimalist, ultra-hackable, bare-metal coding agent harness; strips away hidden system-prompt bloat so you have full transparency and deterministic control over context, tools, and custom extensions.
 			- **omp / Oh-my-Pi** is best when you want Pi plus ergonomics (LSP tools, subagents, curated slash commands, and power-user TUI polish).
 			- **droid** (Factory) is best for headless terminal execution of Factory's specialized engineering agents; ideal for scripted repo migrations, automated PR generation, and background CI/CD code maintenance.
+		- Background Agents & Software Factories: [LangChain Open SWE](https://github.com/langchain-ai/open-swe), [The Software Factory](https://software-factory.dev/), [OpenInspect](https://openinspect.dev/), [Warp Factory SDLC Issue-to-PR Example](https://github.com/warpdotdev/warp-factory-examples/tree/main/examples/02-sdlc-issue-to-pr)
 		- By Language Group / Task:
 			- **Systems & Compiled (`Rust`, `C/C++`, `Go`, `Java`, `C#`):**
 				- GUI: **[OpenCode](https://opencode.ai/)** ⭐, so the agent receives live diagnostics directly from `rust-analyzer`, `clangd`, `gopls`, `jdtls`, or `OmniSharp`/`csharp-ls`.
@@ -924,11 +960,15 @@ Hintergrund: Digitale Souveränität, entweder per Local-AI (Entry-Tier) oder Au
 
 ### Software Engineering
 
+
 - Coding
+  - [Matt Pocock Skills](https://github.com/mattpocock/skills) ⭐
   - [Everything Claude Code (ECC)](https://github.com/affaan-m/ecc) ⭐ (funktioniert auch mit anderen AI Coding Assistants)
   - [Antigravity Awesome Skills](https://github.com/sickn33/antigravity-awesome-skills) ⭐ (funktioniert auch mit anderen AI Coding Assistants)
   - [Superpowers](https://github.com/obra/superpowers) (strukturierte Workflows für Brainstorming, Plan, TDD, Debugging und Subagent-Reviews)
-  - [Trail of Bits – Claude Code Skills](https://github.com/trailofbits/skills) (Security-Audits, CodeQL/Semgrep-Workflows, Differential Review und Secure Coding)
+  - [Trail of Bits](https://github.com/trailofbits/skills) (Security-Audits, CodeQL/Semgrep-Workflows, Differential Review und Secure Coding)
+  - Cursor Plugins:
+  	- [pstack](https://github.com/cursor/plugins/tree/main/pstack)
   - Further Reading: [Awesome Claude Skills #1](https://github.com/travisvn/awesome-claude-skills), [Awesome Claude Skills #2](https://github.com/ComposioHQ/awesome-claude-skills), [Awesome Claude Code Subagents](https://github.com/VoltAgent/awesome-claude-code-subagents), [Official Claude Plugins Marketplace](https://claude.com/marketplace/plugins)
 - Token Efficiency / Cost Optimization
   - [Graphify](https://www.skills.sh/graphify-labs/graphify/graphify) (Wissensgraph-Komprimierung von Codebasen zur Reduktion von Kontext-Tokens)
@@ -943,6 +983,7 @@ Hintergrund: Digitale Souveränität, entweder per Local-AI (Entry-Tier) oder Au
 - Testing & Browser-Automation
   - [agent-browser (vercel-labs)](https://github.com/vercel-labs/agent-browser) (Headless-Browser-CLI und Skill für deterministische UI-Interaktion, Scraping und E2E-Verifikation durch Agenten)
   - [playwright-skill (lackeyjb)](https://github.com/lackeyjb/playwright-skill) (Generierung und Ausführung reproduzierbarer Playwright-E2E-Tests inkl. Selector-Best-Practices)
+  - [browse.sh](https://browse.sh/)
 - Entscheidungsfindung / Steel-Man the Opposition
   - [the-fool](https://www.skills.sh/jeffallan/claude-skills/the-fool) (konstruktive Gegenpositionen und Hinterfragen blinder Flecken)
   - [dissent](https://www.skills.sh/open-horizon-labs/skills/dissent) (systematischer Widerspruch gegen voreilige Architektur- oder Produktannahmen)
@@ -1015,7 +1056,7 @@ Hintergrund: Digitale Souveränität, entweder per Local-AI (Entry-Tier) oder Au
 - Paper
   - [scientific-writing (K-Dense-AI)](https://www.skills.sh/k-dense-ai/scientific-agent-skills/scientific-writing) (Strukturierung nach IMRaD-Standard, präziser akademischer Stil ohne Füllwörter)
 - Poster
-  - [latex-posters (kist-aix)](https://www.skills.sh/kist-aix/scientific-agent-skills/latex-posters) (Layout, Typografie und visuelle Hierarchie für wissenschaftliche Poster in LaTeX)
+  - [latex-posters (K-Dense-AI)](https://www.skills.sh/k-dense-ai/scientific-agent-skills/latex-posters) (Layout, Typografie und visuelle Hierarchie für wissenschaftliche Poster in LaTeX)
 - Peer Review
   - [peer-review (K-Dense-AI)](https://www.skills.sh/k-dense-ai/scientific-agent-skills/peer-review) (Kritische Begutachtung eigener Kapitel aus Sicht eines strengen Konferenz-Reviewers vor der Abgabe)
 - Anträge / Funding
@@ -1339,12 +1380,14 @@ Schwerpunkt: in DE und EU sowie Schweiz!
 - Web-basierte UI (Chat-Oberflächen & Workspaces):
 	- DE: **[CompanyGPT (innFactory)](https://innfactory.ai/de/leistungen/companygpt/)** ⭐, [Aleph Alpha (PhariaAI)](https://aleph-alpha.com/)
 	- DE aber keine eigenen Rechenzentren: [Langdock](https://www.langdock.com/), [meinGPT](https://meingpt.com/), [nele.ai](https://www.nele.ai/)
+		- Aktiver PII-/Datenschutz-Filter: **[Silbury AI](https://www.silbury.com/ai)** ⭐ (PII-Filter & Warnung), [meinGPT](https://meingpt.com/) (PII-Pseudonymisierung), [Omnifact](https://omnifact.ai/) (PII-Pseudonymisierung), [innoGPT](https://www.innogpt.de/) (PII-Anonymisierung)
 	- DE aber Huawei-Stack: [DeutschlandGPT](https://dialog.deutschlandgpt.de/) (via Open Telekom Cloud)
 	- FR: [Mistral AI (Team / Enterprise)](https://chat.mistral.ai/), [LightOn](https://www.lighton.ai/)
 	- CH: Infomaniak [Euria](https://www.infomaniak.com/de/euria) [kSuite Pro](https://www.infomaniak.com/de/ksuite/ksuite-pro)
 
 - API-first (Managed Inference & Modelle):
 	- DE: **[noris AI (nAI)](https://noris.cloud/nai/)** ⭐, [IONOS AI Model Hub](https://cloud.ionos.de/managed/ai-model-hub), [Aleph Alpha API](https://aleph-alpha.com/)
+		- Aktiver PII-/Datenschutz-Filter (Gateways, Proxys & Middleware): [innoGPT API](https://www.innogpt.de/ki-api)
 	- DE (Bildgenerierung): [Black Forest Labs](https://bfl.ai/) = FLUX
 	- DE aber Huawei-Stack: [DeutschlandGPT API](https://www.deutschlandgpt.de/plattform/api) (via Open Telekom Cloud)
 	- FR: [Mistral AI – La Plateforme](https://console.mistral.ai/)
@@ -1362,8 +1405,9 @@ Schwerpunkt: in DE und EU sowie Schweiz!
 ### Privatnutzer GenAI-Cloud
 
 - Web-basierte UI (Direkt nutzbare Chat- & Kreativ-Apps):
-	- DE (ohne Huawei): «niemand» 😔 (daher: [Mistral](https://chat.mistral.ai/) oder [Euria](https://euria.infomaniak.com/))
-	- DE aber Huawei-Stack: [DeutschlandGPT](https://dialog.deutschlandgpt.de/) (via Open Telekom Cloud)
+	- DE (ohne Huawei, dauerhaft kostenlos): «niemand» 😔 (daher: [Mistral](https://chat.mistral.ai/) oder [Euria](https://euria.infomaniak.com/))
+	- DE aber kostenpflichtig: [IONOS GPT](https://www.ionos.de/momentum/ionos-gpt) (aka IONOS Momentum KI; Chat-Interface dann per: https://ai.ionos.de/)
+	- DE aber Huawei-Stack: [DeutschlandGPT](https://www.deutschlandgpt.de/privat) (via Open Telekom Cloud)
 	- DE (Bildgenerierung): [Black Forest Labs – FLUX Playground](https://playground.bfl.ai/)
 	- FR: **[Mistral AI](https://chat.mistral.ai/)** ⭐
 	- CH: Infomaniak **[Euria](https://euria.infomaniak.com/)** ⭐ sowie [my kSuite](https://www.infomaniak.com/de/ksuite/myksuite)
